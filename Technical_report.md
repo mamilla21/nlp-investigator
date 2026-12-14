@@ -134,3 +134,34 @@ Gold labels: 7 sentences sampled from the corpus, labelled by the student (ORG, 
 
 Reading: spaCy is slightly ahead overall and on ORG, BERT is slightly ahead on PER, LOC is equal. With 7 sentences these differences are within noise, so we claim no winner. The relation extractor is rule-based over spaCy entities (745 triples); its precision was not measured.
 
+
+## 16. System architecture and domain
+
+Domain: financial intelligence (SEC filings of five EV makers, plus Wikipedia context). The system is not a chatbot and has no generative model. It retrieves evidence, checks it across documents and labels how reliable it is.
+
+    RAW DATA: SEC filings (HTML) | Wikipedia (JSON) | PDFs
+            |
+            v
+    INGESTION (src/ingestion): parse, clean text, metadata (company, type, date, period),
+            duplicate detection, chunks (1000 chars, 150 overlap)
+            |
+            v
+    INDEXES (src/retrieval): BM25 (from scratch) | dense (MiniLM + FAISS)
+            |
+            v
+    QUESTION -> ROUTER (filters: company, period, type, latest; weights)
+            |
+            v
+    SEARCH: BM25 / dense / hybrid (RRF)
+            |
+            v
+    INVESTIGATION (src/nlu/investigate.py): split question per company, retrieve evidence,
+            NLI contradiction check, label: entity / unit / period / update / real conflict
+            |
+            v
+    VERIFIER: supported | inference | conflicting evidence | missing information | uncertain
+            |
+            v
+    APP (app/app.py): status, reasons, evidence table, search plan
+
+Stages in short: ingestion builds the corpus and chunks; retrieval offers three methods and a rule-based router; the investigation step splits multi-company questions and checks contradictions with an NLI model; the verifier decides how far the evidence supports an answer; evaluation (src/eval, evaluation/) measures retrieval and the verifier separately. No generation step is used, so every answer stays traceable to source sentences. Adding a generator that may only quote the retrieved evidence, checked by the verifier, is future work.

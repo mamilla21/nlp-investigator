@@ -70,3 +70,6 @@ The index files (*.faiss, *.pkl, *.npz) are not in the zip because of their size
     python -m src.retrieval.dense warmup
 
 The BM25 step takes a few minutes. The dense step encodes all chunks and took about 35 minutes on our machine. Then start the app with: streamlit run app\app.py
+
+## Architecture
+Domain: financial intelligence. Pipeline: raw data (HTML, JSON, PDF) -> ingestion (parse, metadata, duplicates, chunks) -> indexes (BM25 from scratch, dense MiniLM + FAISS) -> router (company, period, type filters) -> search (BM25, dense, hybrid) -> investigation (question split, NLI contradiction check) -> verifier (supported, inference, conflicting evidence, missing information, uncertain) -> Streamlit app. There is no generative model; answers are evidence with a checked status. Details are in Technical_report section 16.
