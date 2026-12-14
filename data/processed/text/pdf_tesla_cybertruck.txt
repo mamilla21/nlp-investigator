@@ -1,0 +1,1284 @@
+Tesla Cybertruck
+2024 Tesla Cybertruck, Foundation Series
+Overview
+Manufacturer
+Tesla, Inc.
+Production
+November 2023 – present
+Model years
+2024–2027
+Assembly
+United States: Austin, Texas
+(Gigafactory Texas)
+Designer
+Franz von Holzhausen
+Body and chassis
+Class
+Full-size pickup truck
+Body style
+4-door crew cab
+Layout
+Rear motor, rear-wheel drive
+Dual- or tri-motor, all-wheel drive
+Powertrain
+Electric motor RWD: Permanent magnet
+AWD: Induction (front),
+permanent magnet (rear)
+Cyberbeast:
+Permanent magnet (front),
+2 × induction (rear)
+Transmission
+Single-speed fixed (15:1 ratio)
+Battery
+123 kWh lithium-ion (816 V,
+150 Ah)
+Tesla Cybertruck
+The Tesla Cybertruck is a battery-electric full-size
+pickup truck manufactured by Tesla, Inc. since 2023.
+It was presented as a prototype concept in November
+2019, with an angular design composed of flat,
+unpainted stainless steel body panels, drawing
+comparisons to low-polygon computer models.
+While scheduled for production in late 2021, the
+vehicle had multiple delays before entering limited
+production at Gigafactory Texas in 2023, with
+customer deliveries beginning in November 2023. As
+of 2026, two variants are available: a tri-motor all-
+wheel
+drive
+(AWD)
+model
+marketed
+as
+the
+"Cyberbeast" with an estimated range of 320 miles
+(515 km) and a dual-motor AWD model with an EPA-
+rated range of 325 miles (525 km).[6]
+As of 2026, the Cybertruck is marketed in the United
+States, Mexico, Canada, South Korea, Qatar, the
+United Arab Emirates, and Saudi Arabia. The
+Cybertruck has been extensively criticized for its
+production quality issues, unusual appearance, and
+safety problems. In response to its disappointing
+sales, multiple news publications have described it as
+an "automotive flop". In November 2026, Tesla
+announced they would wind down Cybertruck
+production at the Austin, Texas, factory starting
+around mid-2027; CNN noted it was not immediately
+clear
+whether
+Tesla
+would
+move
+production
+elsewhere or phase the truck out entirely.[7][8]
+Tesla CEO Elon Musk presented his ideas in 2012,
+envisioning building a "Tesla supertruck with crazy
+torque, dynamic air suspension, and corners like it's
+History
+Background
+
+Electric range 301–362 mi (484–583 km) EPA
+est.
+Plug-
+in charging
+AC onboard charger:
+11.5 kW at 240 V, 48 A
+DC:
+≤250 kW at 400 V[1]
+≤350 kW at 800 V[2]
+NACS connector
+Dimensions
+Wheelbase
+143.11 in (3,635 mm)
+Length
+223.74 in (5,683 mm)
+Width
+79.99 in (2,032 mm)
+Height
+70.7 in (1,796 mm)[3]
+Curb weight
+AWD: 6,660 lb (3,020 kg)[4]
+Cyberbeast: 6,901 lb (3,130 kg)
+[5]
+on rails".[9] In a 2014 interview with CNN, Musk said
+a Tesla pickup equivalent to the Ford F-150 could be
+available in four to five years.[9]
+In mid-2016, the outline for a consumer pickup truck
+was included in part 2 of the Tesla Master Plan.[10][11]
+[12] Musk suggested that the same chassis could be
+used for a van and a pickup truck.[13] In late 2017,
+Musk teased the picture of a "pickup truck that can
+carry a pickup truck" at the official reveal for the Tesla
+Semi and the new Roadster.[9]
+In late 2018, Musk anticipated that a prototype would
+be ready to show in 2019.[14]
+In March 2019, following the Tesla Model Y launch,
+Musk distributed a teaser image of a vehicle described
+as having a cyberpunk or Blade Runner style,
+resembling a futuristic armored personnel carrier. It
+was rumored to be named the Model B.[15][16] In
+November 2019, Tesla filed for a trademark on
+"CYBRTRK", but the United States Patent and Trademark Office application was abandoned in August
+2020 after Tesla did not respond to an office action.[17]
+In mid-2019, the towing capacity of the vehicle was stated to meet or exceed that of a Ford F-150.[18]
+At the same meeting, Musk said Tesla had a design for a "submarine car" that could appear as a show
+car.[18]
+In July 2019, regarding a release date, Musk stated "We're close, but the magic is in the final details.
+Maybe 2 to 3 months", indicating late 2019.[19] The unveiling was then scheduled for November 21,
+2019, at the Tesla Design Studio, next to the SpaceX headquarters in Los Angeles. The truck was
+launched under the graffiti-themed logo of "Cybertruck", and a new trademark request was filed with
+the graffiti logo.[20]
+A Cybertruck concept was unveiled in Los Angeles, California, on November 21, 2019[21] — the same
+month, year, and location in which the 1982 film Blade Runner was set. The Cybertruck was launched
+under a graffiti-themed "Cybertruck" logo.[20]
+During the unveiling, Tesla claimed that the Cybertruck's "Armor Glass" windows were virtually
+unbreakable, but the two windows on the truck shattered when Franz von Holzhausen threw a metal
+ball at each of them.[22] Musk later stated that the windows were damaged because, in an earlier
+demonstration, the door had been hit by a sledgehammer that cracked the base of the glass.[23] Tesla
+released a video of the Cybertruck pulling a rear-wheel-drive Ford F-150 uphill in a tug of war.[24]
+News outlets pointed out this was due to the Cybertruck's heavier weight.[25][26]
+2019 concept
+
+The window damage caused
+by the steel ball impacting
+during the unveiling event
+Cybertruck prototype on display at the
+Petersen Automotive Museum
+In a 2018 interview with Kara Swisher, Musk said Tesla wanted to get
+"gasoline, diesel pickup trucks off the road".[27]
+At the end of the presentation, a Tesla Cyberquad all-terrain vehicle
+(ATV) concept was driven onto the bed of the Cybertruck using a built-in
+ramp in the tailgate. The Cyberquad was plugged into the Cybertruck's
+onboard power outlet to charge its batteries. The ATV was anticipated
+for sale as a Cybertruck option.[28]
+In 2019, many social media commentators criticized the sharp contours
+and unusual exterior shown in the concept vehicle.[29] The prototype
+was exhibited at the Petersen Automotive Museum in June 2020[30] and
+again in November 2022.[31]
+In January 2020, The Automobile magazine named Cybertruck the 2019
+"Concept Car of the Year".[32]
+Beginning in November 2019, Tesla accepted Cybertruck
+reservations with a refundable US$100 deposit.[33] On
+November 26, Musk announced 250,000 preorders in the five
+days since the unveiling.[34]
+In October 2021, Tesla removed the Cybertruck's pricing and
+specifications from its website without explanation, while still
+accepting deposits.[35] At the 2022 annual shareholders
+meeting, Musk stated that final specifications and pricing
+would be different from those unveiled for the concept vehicle
+in 2019.[36]
+Preorders were temporarily shut down prior to the November
+30, 2023, delivery event.[37] The price for a deposit was
+increased to $250 after the event.[38] In August 2024, the
+Cybertruck was readily available for delivery in the U.S., and
+Tesla shut down the reservation process.[39]
+In November 2019, Elon Musk announced that the Cybertruck production would launch in late 2021
+with a starting price of $39,900 and offer more configurations in 2022. The release date was later
+delayed to 2022, and subsequently to late 2023, with an updated base price of US$60,990.[21][36][38]
+In May 2022, Tesla stopped taking orders from customers outside North America, and in December
+2023, it confirmed that the Cybertruck would be available exclusively in North America.[40][41][42]
+While individual imports into the European Union and United Kingdom are possible, type approval
+restrictions prevent registration for public road use in many countries.[43][44]
+Reservations
+Production and offerings
+
+Release Candidate testing in San Mateo,
+California, during October 2023
+In June 2023, chief designer Franz von Holzhausen drove an
+early build Cybertruck to an event at the Petersen Automotive
+Museum.[45] The first unit was assembled at Gigafactory
+Texas in July 2023.[46]
+Serial production began by November 2023, with production-
+specification units appearing in Tesla showrooms later that
+month.[47][48] On November 30, 2023, Tesla hosted a delivery
+event at Gigafactory Texas.[49][50] The event featured a
+demonstration of the vehicle's armored glass withstanding a
+baseball thrown by von Holzhausen,[51] and a promotional
+video showing the Cybertruck winning a drag race against a
+Porsche 911 while towing another 911.[52] Although Musk said
+the race occurred over 1⁄4 mile (0.4 km), analysis of the footage suggested it was likely 1⁄8 mile
+(0.2 km).[53]
+At the same event, Tesla announced pricing and specifications for three variants: a single-motor rear-
+wheel drive (RWD), a dual-motor all-wheel drive (AWD), and a tri-motor AWD model branded as the
+"Cyberbeast". The RWD variant, priced at $60,990, was scheduled for release in 2025 with an
+estimated range of 250 miles (400 km). The dual-motor AWD model was planned for 2024 at
+$79,990, with a range of 340 miles (550 km) and a top speed of 112 mph (180 km/h). The tri-motor
+Cyberbeast, also scheduled for 2024, was priced at $99,990, with a range of 320 miles (510 km) and a
+top speed of 130 mph (210 km/h).[37] Compared to initial projections in 2019, prices had increased by
+$21,000–30,000, representing a 43–60% price increase.[21][54]
+By August 2024, Tesla no longer offered the base RWD model on its website.[39] Until October 2024,
+only the Foundation Series was sold, at a $20,000 premium that bundled Full Self-Driving and a
+credit for Powershare hardware.[55][56]
+Sales of the RWD model, rebranded as the "Long Range" Cybertruck, resumed in April 2025. Now
+with a range of 350 miles (560 km), it cost $72,235 including destination, about $10,000 less than the
+AWD model. The Long Range trim omitted several features: ventilated seats, a rear-seat display,
+motorized tonneau cover, power outlets, and adaptive air suspension. MotorTrend noted that given
+the number of omitted features, further price reductions appeared unlikely, casting doubt on Tesla's
+ability to meet its original $39,900 target.[57] The Long Range trim was discontinued in September
+2025.[58]
+In February 2026, Tesla pushed the estimated delivery date for new orders of the dual-motor AWD to
+April 2027.[59]
+On November 6, 2026, Tesla CEO Elon Musk announced on X that Cybertruck production will end in
+mid-2027 and that the existing factory space in Gigafactory Texas will be used for increased Cybercab
+production.[8]
+Discontinuation
+
+A lineup of preproduction Tesla vehicles,
+including the 2019 Cybertruck prototype,
+the Cyberquad, the second generation
+Roadster, and the Tesla Semi on display
+in September 2020
+According to Musk, the design of the Cybertruck was inspired
+by Blade Runner and "Wet Nellie", the Lotus Esprit driven by
+James Bond in The Spy Who Loved Me, which doubled as a
+submarine.[60]
+In a Musk biography by Walter Isaacson, Musk's son Saxon
+was quoted as asking, "Why doesn't the future look like the
+future?", which Musk used as an inspiration for the design[61]
+and repeated during the delivery event.[50][62] Lars Moravy
+confirmed Musk's involvement: "Elon threw in that it had to
+drive like a sports car but have all the utility of a pick-up
+truck... basically, we were sweating bullets". Franz von
+Holzhausen stated the design process "started [by] unpacking
+existing pick-up trucks and realis[ing] that the market hasn't
+changed at all. [...] Like Gandini, we wanted to do something
+dramatic that changed everything. I had this simple idea right
+in the beginning: this exoskeleton idea, a low-resolution-looking type of truck. And out of that side
+project, we made a full-size clay model to show Elon. And he's like, 'that's what we're doing.' "[2]
+Automotive journalist Jason Torchinsky noted a strong resemblance to 1978 concept drawings by
+Curtis Brubaker (creator of the Brubaker Box).[63]
+Automotive designer Frank Stephenson was critical of the Cybertruck, calling it "almost repulsive" but
+tempered his criticism by noting it "has the potential to be extremely beautiful" by softening the hard
+lines.[64] Fellow designer Adrian Clarke was more unsparing: "The Cybertruck is a low polygon joke
+that only exists in the fever dreams of Tesla fans that stands high on the smell of Elon Musk's
+flatulences."[65] Giorgetto Giugiaro, credited with originating the "origami" car design trend with the
+Lotus Esprit, BMW M1, and DeLorean, stated in 2023 that "when you step outside the norms, it's
+almost always seen as a provocation [...] the Cybertruck will surely be successful [...] I'm convinced it
+will find its admirers".[66]
+The 300-series stainless-steel panels have a thickness of 0.071 and 0.055 in (1.8 and 1.4 mm) for the
+doors and body, respectively, according to a factory tour video.[67] These panels cannot be stamped
+like conventional automobile parts, but instead are laser-cut and then bent along straight lines.[68][67]
+According to Tesla's VP of Vehicle Engineering Lars Moravy, Tesla had to invent a manufacturing
+process called "air bending" which shapes the steel with high air pressure without actually touching
+the surface.[69][67]
+Design
+Inspiration and styling
+Exterior
+
+Production-spec Cybertruck and
+Cyberquad in a Tesla showroom
+(November 2023)
+Tesla Cybertruck in Tokyo, Japan (2024)
+In 2019, Tesla said the Cybertruck would use the same 301
+stainless steel that SpaceX planned for its Starship[70] in
+partnership with Aperam.[68]
+All versions use liquid-cooled AC motors that drive the wheels
+through a single-speed fixed gear with an overall ratio of
+15.02:1.[71]
+The single-motor RWD variant uses a permanent magnet
+motor mounted on the rear axle, .[71] In the dual-motor AWD
+configuration, the same permanent magnet motor is used on
+the rear axle but is downrated to 297 hp (221 kW), paired with
+a front induction motor producing 303 hp (226 kW), resulting
+in a combined output of 600 hp (450 kW).[72] The tri-motor
+AWD model reconfigures the layout by placing the permanent
+magnet motor on the front axle and incorporating two
+induction motors on the rear axle, delivering a peak combined
+output of 845 hp (630 kW) with 276 hp (206 kW) from the
+front motor and 284 hp (212 kW) from each rear motor.[72][73]
+Tesla had considered introducing a quad-motor version in late
+2021.[74]
+Powertrain
+
+Cybertruck trim specifications[73][1][75][76][3]
+Model
+Spec
+Dual Motor All Wheel
+Drive
+Premium All Wheel Drive
+Cyberbeast
+Motors
+2 (front, rear)
+2 (front, rear)
+3 (front, two rear)
+Range (EPA
+est.)*
+314–340 miles (505–
+547 km)
+314–340 miles (505–547 km)
+301–320 miles (484–515 km)
+0 to 60 mph
+(97 km/h)
+4.1 sec.
+4.1 sec.
+2.6 sec.[a]
+Top speed
+112 mph (180 km/h)
+130 mph (209 km/h)
+Power
+600 hp (447 kW)[72]
+600 hp (447 kW)
+845 hp (630 kW)
+Wheel torque
+?
+7,435 lb⋅ft (10,081 N⋅m)
+10,296 lb⋅ft (13,960 N⋅m)
+Suspension
+Coil spring
+Adaptive air suspension
+Payload
+capacity
+2,006 lb (910 kg) (20-
+inch wheels)
+2,200 lb (998 kg) (all season tires)
+2,500 lb (1,134 kg) (all
+terrain tires)
+2,000 lb (907 kg) (all season tires)
+2,270 lb (1,030 kg) (all
+terrain tires)
+Total Cargo
+Space
+117.3 cubic feet
+(3.32 m3)
+120 cubic feet (3.4 m3)
+Towing capacity
+7,500 lb (3,402 kg)
+11,000 lb (4,990 kg)
+*Quoted range estimates differ depending on year and options chosen, particularly wheel size, tire
+size, and tonneau covers[57]
+Air-suspended versions offer up to 12 inches (30 cm) of suspension travel and up to 17.4 inches
+(44 cm) of ground clearance,[2] with a 35° approach angle and 28° departure angle;[77] the 2026 Dual
+Motor AWD trim uses coil springs with adaptive damping instead.[59]
+The Cybertruck uses steer-by-wire,[78] allowing all turns to be completed with less than a full rotation
+of the steering wheel, 340° lock-to-lock, 170° in each direction.[79] Four-wheel steering, with the rear
+wheels able to move up to 10°, reduces the turning circle.[50][80] The steering ratio is variable, the
+front axle has an electronically locking differential, and an off-road "Baja" mode lets the driver adjust
+the front–rear torque split.[2]
+Quoted range estimates for the Cybertruck differ by year and options chosen, particularly the wheel
+and tire size. The RWD "Long Range" configuration has a range of 331–362 miles (533–583 km),[57]
+Tesla's 2023 estimates were up to 340 miles (547 km) for the AWD configuration and 320 miles
+(515 km) for the Cyberbeast.[37]
+Suspension, chassis, and steering
+Range, battery, and charging
+
+Interior view, 2019 prototype
+A Cybertruck charging at a V3
+Supercharger
+The Cybertruck has an 816 V nominal, 150 Ah[72][81]
+structural battery pack with a maximum capacity of 123 kWh.
+[2] The pack serves as a structural member and is composed of
+4680-format lithium-ion battery cells.[72] With a stated
+energy density of 170 Wh/kg for the entire pack, the overall
+battery pack weight is 1,590 lb (720 kg).[72] A "Wade Mode"
+raises the air suspension to its highest setting and uses the
+suspension compressor to pressurize the battery pack to keep
+water out; the on-screen notice gives a maximum depth of 31
+inches (79 cm), and the mode switches off after 30 minutes.
+[82]
+The battery is stated to charge at a maximum rate of 350 kW
+at charging stations capable of supplying 800 V DC power.[2]
+Tesla states that up to 128 or 136 miles (206 or 219 km) (tri-
+motor or dual-motor versions, respectively) of range can be
+added in 15 minutes of charging at 400 V DC.[77] The onboard
+charger can accept AC power at a maximum rate of 11.5 kW at
+240 V, 48 A.[77] The 800 V split-pack battery is composed of
+two 400 V batteries; contactors connect them in parallel for
+compatibility
+with
+widespread
+400
+V
+DC
+charging
+infrastructure.[83][84]
+When the Cybertruck was unveiled in 2019, Tesla said
+versions would be offered with up to 500 miles (800 km) of
+range. However, the production model released only offered a
+range of 340 miles (550 km). To bridge the gap, Tesla announced a future optional "range extender": a
+50 kWh battery pack that would be installed in the truck bed.[2] Occupying about one-third of the
+cargo area, the module was expected to add 120 to 130 miles (190 to 210 km) of range.[79][85]
+At the launch of sales in 2023, Tesla began accepting a $2,000 deposit for the extender. However, by
+April 2025, the option was removed from Tesla's website,[86] and in May, customers were notified by
+email that Tesla no longer planned to offer the range extender and that deposits would be refunded.
+[87]
+The dual-motor and tri-motor Cybertruck configurations provide up to 9.6 kW of continuous vehicle-
+to-load (V2L) AC power through five integrated outlets:[88]
+Four 120 V, 20 A outlets (NEMA 5-20): two located in the cabin and two in the bed
+One 240 V, 40 A outlet (NEMA 14-50): located in the bed[89]
+Cancelled range extender
+Vehicle-provided power
+
+Interior
+Rear view, 2019 prototype
+Rear view, Foundation Series
+Both the AWD and Cyberbeast variants support up to 11.5 kW of vehicle-to-home (V2H) AC output.
+[90][91] Enabling bidirectional energy transfer to a home requires a Tesla Wall Connector and either a
+Tesla Gateway or Powerwall system.[92]
+The Cybertruck uses a 48-volt electrical system; this 48 V DC is fed to electric-powered components
+including power-steering motors, window lift motors, radiator fans, HVAC blowers,[93] accessory
+power feed to the frunk (400 W)[94] and to the tonneau roof (400 W),[94] three domain controller
+ECUs, the touchscreen[95] and a 48-volt lithium-ion battery.[96]
+The Cybertruck has five seats,[97] two in the front and a three-
+seat bench in the back row.[2] The vehicle has an 18.5 in
+(47 cm) touch-screen display in the front for most of the
+climate, media, and vehicle controls.[97][2] AWD and
+Cyberbeast configurations also have a 9.4 in (24 cm) touch-
+screen for the rear seat passengers.[97][2] The steering wheel is
+in the shape of a "squircle," with a flat top and bottom, and
+round sides.[73]
+The Cybertruck's cargo bed measures 6 feet (1.8 m) long and 4
+feet (1.2 m) wide, with 67 ft3 (1.9 m3) of lockable storage.[89]
+The dual-motor and tri-motor configurations include a
+motorized roller shutter-style hard tonneau cover that retracts
+behind the bed's front bulkhead.[2][57]
+When the tonneau cover is closed, the rear window is blocked.
+[98][99] To aid visibility when reversing and towing, the feed
+from rear-facing cameras is displayed on the main
+touchscreen.[98][99][97]
+In the dual-motor and tri-motor configurations, the bed area
+includes additional features such as LED light strips along the
+side walls, a secondary storage compartment located below
+the main bed floor behind the rear wheels, and integrated 120
+V and 240 V AC outlets.[89]
+The Cybertruck uses a gigabit Ethernet loop, which Tesla calls
+"Etherloop", to connect its high-speed controllers. According to Tesla engineer Pete Bannon, this lets
+the truck use 155 wires compared with 490 in the Tesla Model 3, a 68% reduction, even though it has
+Mid-voltage electrical system
+Interior
+Cargo bed
+Network
+
+368 endpoints against the Model 3's 273; high-power harness mass fell by 84%.[100]
+The Cybertruck has been criticized for its poor build quality, malfunctions, safety problems, and price
+hikes following reservations.[65][101][102][103] Conversely, in 2024, Car and Driver magazine gave the
+Cybertruck a score of 8.5 out of 10, saying that "The buzz-worthy Cybertruck leads with show-pony
+party tricks and high-tech features, but it's also a capable workhorse with a practical side."[77]
+CleanTechnica also gave Cybertruck a positive review, calling it "an engineering and technical marvel,
+a joy to drive".[104] Motor Trend shortlisted it for the magazine's 2025 Truck of the Year, praising its
+steer-by-wire system and other tech, but criticizing "the design's many compromises".[105] The
+Cybertruck's design has been described as "post-apocalyptic" and "dystopian", and its marketing as a
+reflection of perceived societal decay within America.[106][107] The vehicle's many detractors have
+given it derogatory names and have associated it with the politics of Elon Musk.[108][109][110][111]
+The Cybertruck's stainless steel finish was found to be prone to surface contamination and surface
+rust,[112] which requires special care, such as drying after rain and avoiding washing the vehicle in
+direct sunlight.[113][114][115][116]
+As of June 2024, a total of 11,688 Tesla Cybertrucks had been sold,[117] and it outsold the Ford F-150
+Lightning in the second quarter of 2024, though the Lightning remained ahead for the year to date.
+[118] By October 2024, industry estimates placed cumulative sales at approximately 27,185.[119] In
+October 2024, Tesla dropped the Foundation Series premium, cutting the AWD model's starting price
+to $79,990.[55] According to Cox Automotive, total sales for 2024 were estimated at 38,965, making it
+the best-selling electric pickup truck in the United States.[120] A recall stated that 46,096 vehicles had
+been produced prior to February 27, 2025.[121]
+In Q1 2025, sales of the Cybertruck fell significantly compared to the two previous quarters, and it lost
+the title of the best-selling electric pickup truck in the United States to the Ford F-150 Lightning.[122]
+Just over 16,000 vehicles were sold in the first three quarters of 2025.[123] In August 2025, Tesla
+started selling the Cybertruck in South Korea.[124] In October 2025, Tesla started selling the
+Cybertruck in the United Arab Emirates, Qatar, and Saudi Arabia.[125]
+In Q4 2025, 1,279 Cybertrucks were sold to SpaceX to be used as fleet vehicles around the company's
+Starbase headquarters and launch facilities. An additional 60 units were sold to other Musk-owned
+companies.[126]
+Initially seen as a market success, the Cybertruck generated significant hype, but this enthusiasm
+quickly faded,[120] leading some industry commentators to describe its commercial performance as
+disappointing and certain analysts labeling it an "undisputable commercial failure".[127][128] In April
+2025, Forbes labeled the Cybertruck as the worst automobile industry "flop" in decades,[129] selling at
+only 10% of production capacity.[130]
+Reception
+Sales
+
+Bloomberg later compared the vehicle in terms of its sales and rejection by mass car consumers to the
+Ford's short-lived Edsel division, stating the Cybertruck "may well be on its way" to becoming the new
+"greatest automotive flop of all time".[131]
+In October 2026, Tesla canceled plans to sell the Cybertruck in Australia and New Zealand, seven
+years after accepting reservations with deposits for the vehicle in those countries.[132]
+In late 2026, the Cybertruck was the fastest-selling used pickup truck in the US, averaging 39.1 days
+on the market compared with 65.5 days for pickup trucks overall.[133]
+In August 2025, the website Futurism said that some insurance policies for Cybertrucks in North
+America would cost about $1,000 more per year than the national average. Hanover Insurance
+terminated existing Cybertruck policies in 2025 citing low production volume and high repair costs.
+[134]
+By December 2024, about a year after its release, the Cybertruck had been the subject of 26
+complaints and seven recalls, according to the National Highway Traffic Safety Administration
+(NHTSA).[135][136]
+The Cybertruck's angular design and stiff stainless-steel exterior raised concerns among safety experts
+that it could hurt pedestrians and cyclists and damage other vehicles on roads.[137] One expert raised
+concerns about limited crumple zones, though he added that other features might make up for that.
+The head of ANCAP said the truck's frontal rake looked "not very forgiving in terms of legs" in a
+collision with a pedestrian.[137][138] As of 2025, the Cybertruck is not allowed on roads in the United
+Kingdom due to safety concerns,[43] and does not meet European Union pedestrian safety standards
+as a type, although registrations may be individually accepted.[44] Tesla defended the design, saying
+that the structures of the Cybertruck would absorb an impact during a crash,[137] and pointing out that
+it passed a U.S. regulatory review, although they also admitted that it would be very hard to meet
+European Union pedestrian safety laws.[137]
+After a fatal crash in Piedmont, California, a witness could not open the Cybertruck's doors to rescue
+the occupants and had to break a window with a tree branch. An engineer noted that the truck's
+manual door releases are in "obscure locations".[139][140][141] In August 2024, Michael Sheehan died
+when his Cybertruck hit a culvert, flipped and caught fire in Baytown, Texas; he had been drinking. A
+lawsuit by his family alleges that the battery went into thermal runaway and that the fire reached
+5,000 °F (2,800 °C).[142][143][144]
+In 2025, Cybertrucks built after April 2025 were crash-tested by the US Insurance Institute for
+Highway Safety (IIHS), and received a "good" rating crashworthiness, indicating that the car provides
+"excellent protection for the driver and solid protection for rear passengers", but receiving
+"acceptable" and "marginal" ratings for other aspects.[145][146]
+Insurance rates
+Safety concerns
+
+Elon Musk said in 2022 that the Cybertruck would be "waterproof enough to serve briefly as a boat"
+and could "cross rivers, lakes & even seas that aren't too choppy",[147][148] but multiple incidents have
+been reported of Cybertrucks getting stuck in water, including one that was fully submerged at
+Ventura Harbor, California, in March 2025.[149][150][151][152]
+Retrofuturism
+a. With rollout subtracted
+1. "Tesla Cybertruck Specs" (https://www.tesla.com/cybertruck). tesla.com. December 1, 2023.
+Archived (https://web.archive.org/web/20231202000655/https://www.tesla.com/cybertruck) from
+the original on December 2, 2023. Retrieved December 1, 2023.
+2. Rix, Jack (December 1, 2023). "Tesla Cybertruck review" (https://www.topgear.com/car-reviews/te
+sla/cybertruck). Top Gear. BBC Worldwide. Archived (https://web.archive.org/web/2023120114400
+9/https://www.topgear.com/car-reviews/tesla/cybertruck) from the original on December 1, 2023.
+Retrieved December 1, 2023.
+3. "Cybertruck Owner's Manual | Tesla" (https://www.tesla.com/ownersmanual/cybertruck/en_us/GUI
+D-12A976DD-EB60-431B-AFF1-5A37E95006DB.html). Tesla. Archived (https://web.archive.org/w
+eb/20240424041827/https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-12A976DD-EB
+60-431B-AFF1-5A37E95006DB.html) from the original on April 24, 2024. Retrieved May 3, 2024.
+4. Walker, William (March 11, 2024). "2024 Tesla Cybertruck Dual Motor Foundation Series First
+Test: You're All Wrong" (https://www.motortrend.com/reviews/2024-tesla-cybertruck-dual-motor-fou
+ndation-series-first-test-review/). Motor Trend. Archived (https://web.archive.org/web/20260223142
+132/https://www.motortrend.com/reviews/2024-tesla-cybertruck-dual-motor-foundation-series-first-
+test-review) from the original on February 23, 2026. Retrieved July 30, 2026.
+5. Dyer, Ezra (May 1, 2024). "2024 Tesla Cybertruck Beast Tested: Space Truckin' " (https://www.car
+anddriver.com/reviews/a60115630/2024-tesla-cybertruck-beast-test/). Car and Driver. Archived (ht
+tps://web.archive.org/web/20260725182540/https://www.caranddriver.com/reviews/a60115630/20
+24-tesla-cybertruck-beast-test/) from the original on July 25, 2026. Retrieved July 30, 2026.
+6. "2026 Tesla Cybertruck Dual Motor AWD" (https://www.fueleconomy.gov/feg/noframes/50460.shtm
+l). fueleconomy.gov. United States Department of Energy / United States Environmental Protection
+Agency. Retrieved November 16, 2026.
+7. Isidore, Chris (November 6, 2026). "Tesla set to wind down production of Cybertruck | CNN
+Business" (https://www.cnn.com/2026/11/06/business/tesla-winding-down-production-of-cybertruc
+k). CNN. Archived (https://web.archive.org/web/20261106153449/https://www.cnn.com/2026/11/0
+6/business/tesla-winding-down-production-of-cybertruck) from the original on November 6, 2026.
+Retrieved November 6, 2026.
+Other concerns
+See also
+Notes
+References
+
+8. O'Kane, Sean (November 6, 2026). "Tesla will stop making the Cybertruck in 2027" (https://techcr
+unch.com/2026/11/06/tesla-will-stop-making-the-cybertruck-in-2027/). TechCrunch. Archived (http
+s://web.archive.org/web/20261106120145/https://techcrunch.com/2026/11/06/tesla-will-stop-makin
+g-the-cybertruck-in-2027/) from the original on November 6, 2026. Retrieved November 6, 2026.
+9. Greenbaum, Aaron (February 26, 2023). "The Tesla Cybertruck's Long And Complicated History
+Explained" (https://www.slashgear.com/1211199/the-tesla-cybertrucks-long-and-complicated-histor
+y-explained/). SlashGear. Static Media. Archived (https://web.archive.org/web/20231230013409/ht
+tps://www.slashgear.com/1211199/the-tesla-cybertrucks-long-and-complicated-history-explained/)
+from the original on December 30, 2023. Retrieved December 30, 2023.
+10. Johnson, Davey G. (July 20, 2016). "Elon Musk's Tesla Master Plan, Part Deux" (https://www.cara
+nddriver.com/news/a15347653/elon-musks-tesla-master-plan-part-deux-semis-and-pickups-solar-r
+oofs-and-car-sharing/). Car and Driver. Hearst Communications. Archived (https://web.archive.org/
+web/20260731105920/https://www.caranddriver.com/news/a15347653/elon-musks-tesla-master-pl
+an-part-deux-semis-and-pickups-solar-roofs-and-car-sharing/) from the original on July 31, 2026.
+Retrieved January 2, 2024.
+11. Nishimoto, Alex (July 20, 2016). "Tesla's Secret Master Plan Part Deux Details Electric Pickup,
+Semis" (https://www.motortrend.com/news/teslas-secret-master-plan-part-deux-details-electric-pic
+kup-semis/). Motor Trend. Motor Trend Group. Archived (https://web.archive.org/web/2024010301
+5856/https://www.motortrend.com/news/teslas-secret-master-plan-part-deux-details-electric-picku
+p-semis/) from the original on January 3, 2024. Retrieved January 2, 2024.
+12. Lassa, Todd (July 27, 2016). "Tesla's Lofty Master Plan, Part Deux, is a Familiar Blueprint" (https://
+www.motortrend.com/features/teslas-lofty-master-plan-part-deux-familiar-blueprint/). Motor Trend.
+Motor Trend Group. Archived (https://web.archive.org/web/20240103015934/https://www.motortre
+nd.com/features/teslas-lofty-master-plan-part-deux-familiar-blueprint/) from the original on January
+3, 2024. Retrieved January 2, 2024.
+13. Zachariah, Ben (December 14, 2022). "Tesla Robovan could arrive in 2024 based on Cybertruck
+platform" (https://www.drive.com.au/news/2024-tesla-robovan-coming-soon-report/). Drive.
+Australia. Archived (https://web.archive.org/web/20260110024216/https://www.drive.com.au/news/
+2024-tesla-robovan-coming-soon-report/) from the original on January 10, 2026. Retrieved
+January 2, 2024.
+14. Korosec, Kirsten (December 11, 2018). "Elon Musk's plans for 2019 might include a Tesla pickup
+truck prototype" (https://techcrunch.com/2018/12/11/elon-musks-plans-for-2019-might-include-a-te
+sla-pickup-truck-prototype/). TechCrunch. Archived (https://web.archive.org/web/2025031914451
+3/https://techcrunch.com/2018/12/11/elon-musks-plans-for-2019-might-include-a-tesla-pickup-truc
+k-prototype/) from the original on March 19, 2025. Retrieved November 16, 2026.
+15. Loveday, Eric (August 6, 2019). "Tesla Electric Pickup Truck To Be Called Model B?" (https://inside
+evs.com/news/363685/tesla-pickup-truck-model-b/). Inside EVs. Archived (https://web.archive.org/
+web/20191130030729/https://insideevs.com/news/363685/tesla-pickup-truck-model-b/) from the
+original on November 30, 2019. Retrieved December 1, 2019.
+16. Adams, Eric (November 21, 2019). "Everything We Know About Tesla's Mysterious New Pickup
+Truck" (https://www.popularmechanics.com/cars/hybrid-electric/a29787807/tesla-cybertruck-electri
+c-pickup-truck-what-we-know/). Popular Mechanics. Archived (https://web.archive.org/web/201911
+26025544/https://www.popularmechanics.com/cars/hybrid-electric/a29787807/tesla-cybertruck-ele
+ctric-pickup-truck-what-we-know/) from the original on November 26, 2019. Retrieved
+December 1, 2019.
+17. "CYBRTRK – Serial No. 88682748" (https://tsdr.uspto.gov/statusview/sn88682748). Trademark
+Status & Document Retrieval. United States Patent and Trademark Office. Retrieved
+November 16, 2026.
+
+18. Lawler, Richard (June 12, 2019). "Elon Musk talks up Tesla's 'Cyberpunk truck,' and 400-mile
+range EVs" (https://www.engadget.com/2019-06-11-tesla-annual-shareholders-meeting-2019.htm
+l). Engadget. Archived (https://web.archive.org/web/20190904021524/https://www.engadget.com/2
+019/06/11/tesla-annual-shareholders-meeting-2019/) from the original on September 4, 2019.
+Retrieved June 8, 2026.
+19. Anderson, Brad (July 29, 2019). "Elon Musk Says Tesla Pickup Will Be Revealed In Two To Three
+Months" (https://www.carscoops.com/2019/07/elon-musk-says-tesla-pickup-will-be-revealed-in-tw
+o-to-three-months/). Carscoops. Retrieved November 16, 2026.
+20. Matsakis, Louise (November 26, 2019). "Cybertruck Swag Has Flooded Amazon and Etsy" (http
+s://www.wired.com/story/cybertruck-swag-floods-amazon-etsy/). Wired. Archived (https://web.archi
+ve.org/web/20191130081124/https://www.wired.com/story/cybertruck-swag-floods-amazon-etsy/)
+from the original on November 30, 2019. Retrieved December 6, 2019.
+21. Kolodny, Lora (November 21, 2019). "Tesla unveils its first electric pickup, the Cybertruck, starting
+at $39,900" (https://www.cnbc.com/amp/2019/11/21/tesla-cybertruck-unveiled.html). CNBC.
+Archived (https://web.archive.org/web/20231230022253/https://www.cnbc.com/amp/2019/11/21/te
+sla-cybertruck-unveiled.html) from the original on December 30, 2023. Retrieved December 30,
+2023.
+22. Mak, Aaron (November 22, 2019). "Here Is What Will and Won't Break Tesla's New Cybertruck" (ht
+tps://slate.com/technology/2019/11/the-windows-on-teslas-cybertruck-are-not-unbreakable.html).
+Slate Magazine. Archived (https://web.archive.org/web/20200513233007/https://slate.com/technol
+ogy/2019/11/the-windows-on-teslas-cybertruck-are-not-unbreakable.html) from the original on May
+13, 2020. Retrieved May 13, 2020.
+23. Vincent, James (November 25, 2019). "Elon Musk explains why Tesla's Cybertruck windows
+smashed during presentation" (https://www.theverge.com/2019/11/25/20981489/tesla-cybertruck-g
+lass-window-fail-elon-musk-explanation). The Verge. Archived (https://web.archive.org/web/20191
+125123816/https://www.theverge.com/2019/11/25/20981489/tesla-cybertruck-glass-window-fail-el
+on-musk-explanation) from the original on November 25, 2019. Retrieved November 25, 2019.
+24. Stoklosa, Alexander (November 26, 2019). "Ford v Tesla: Elon Musk Accepts Ford's Proposed
+Cybertruck/F-150 Tug-of-War Rematch" (https://www.motortrend.com/news/tesla-cybertruck-ford-f
+-150-rematch-accepted-elon-musk/). Motor Trend. Motor Trend Group. Archived (https://web.archi
+ve.org/web/20231230024419/https://www.motortrend.com/news/tesla-cybertruck-ford-f-150-remat
+ch-accepted-elon-musk/) from the original on December 30, 2023. Retrieved December 30, 2023.
+25. Allain, Rhett. "Tesla Cybertruck vs. Ford F-150: It's All About the Friction" (https://www.wired.com/s
+tory/tesla-cybertruck-vs-a-ford-f-150-its-all-about-friction/). Wired. ISSN 1059-1028 (https://search.
+worldcat.org/issn/1059-1028). Archived (https://web.archive.org/web/20201203233332/https://ww
+w.wired.com/story/tesla-cybertruck-vs-a-ford-f-150-its-all-about-friction/) from the original on
+December 3, 2020. Retrieved December 16, 2020.
+26. Burns, Matt (December 2, 2019). "Here's the math behind Tesla's dumb Cybertruck vs F-150 tow
+test" (https://techcrunch.com/2019/12/02/heres-the-math-behind-telsas-dumb-cybertruck-vs-f-150-
+tow-test/). TechCrunch. Archived (https://web.archive.org/web/20200408002755/https://techcrunc
+h.com/2019/12/02/heres-the-math-behind-telsas-dumb-cybertruck-vs-f-150-tow-test/) from the
+original on April 8, 2020. Retrieved December 16, 2020.
+27. Musk, Elon (November 5, 2018). "Elon Musk: The Recode interview" (https://www.vox.com/2018/1
+1/2/18053424/elon-musk-tesla-spacex-boring-company-self-driving-cars-saudi-twitter-kara-swishe
+r-decode-podcast). Recode (Interview). Interviewed by Kara Swisher. Archived (https://web.archiv
+e.org/web/20190912031821/https://www.vox.com/2018/11/2/18053424/elon-musk-tesla-spacex-bo
+ring-company-self-driving-cars-saudi-twitter-kara-swisher-decode-podcast) from the original on
+September 12, 2019. Retrieved September 16, 2019 – via Vox. "personally most excited about the
+pickup truck. [...] futuristic-like cyberpunk, "Blade Runner" pickup truck. [...] don't know if a lot of
+people will buy this pickup truck or not, but I don't care. [...] We wanna get gasoline, diesel pickup
+trucks off the road. [...] it's the thing that I am personally most fired up about"
+
+28. Hawkins, Andrew J. (November 21, 2019). "Tesla made an ATV to complement its futuristic
+Cybertruck" (https://www.theverge.com/2019/11/21/20977300/tesla-atv-electric-features-range-pric
+e-release-date-announcement-elon-musk-all-terrain). The Verge. Archived (https://web.archive.or
+g/web/20191125075008/https://www.theverge.com/2019/11/21/20977300/tesla-atv-electric-feature
+s-range-price-release-date-announcement-elon-musk-all-terrain) from the original on November
+25, 2019. Retrieved December 5, 2019.
+29. McFarland, Matt (November 22, 2019). "Tesla's Cybertruck has become the butt of every internet
+joke" (https://edition.cnn.com/2019/11/22/tech/cybertruck-tesla-pickup-truck-jokes/index.html).
+CNN. US. Archived (https://web.archive.org/web/20191122235642/https://edition.cnn.com/2019/1
+1/22/tech/cybertruck-tesla-pickup-truck-jokes/index.html) from the original on November 22, 2019.
+Retrieved November 27, 2019.
+30. Szymkowski, Sean (June 19, 2020). "Tesla Cybertruck to make public debut at Petersen Museum"
+(https://www.cnet.com/roadshow/news/tesla-cybertruck-public-debut-petersen-automotive-museu
+m/). Road/Show. CNet. Archived (https://web.archive.org/web/20231109151851/https://www.cnet.c
+om/roadshow/news/tesla-cybertruck-public-debut-petersen-automotive-museum/) from the original
+on November 9, 2023. Retrieved November 9, 2023.
+31. Jason Torchinsky (November 21, 2022). "I Saw The Prototype Tesla Cybertruck Up-Close. Here's
+What I Thought" (https://www.theautopian.com/i-saw-the-prototype-tesla-cybertruck-up-close-here
+s-what-i-thought/). The Autopian. Archived (https://web.archive.org/web/20231109151852/https://w
+ww.theautopian.com/i-saw-the-prototype-tesla-cybertruck-up-close-heres-what-i-thought/) from the
+original on November 9, 2023. Retrieved November 9, 2023.
+32. Klender, Joey (January 6, 2020). "Tesla Cybertruck wins Concept Car of the Year award for its
+insanely unique design" (https://www.teslarati.com/tesla-cybertruck-concept-car-of-the-year-awar
+d/). Teslarati. Archived (https://web.archive.org/web/20260302120748/https://www.teslarati.com/te
+sla-cybertruck-concept-car-of-the-year-award/) from the original on March 2, 2026. Retrieved
+June 8, 2026.
+33. Hawkins, Andrew J. (November 21, 2019). "Tesla's Cybertruck is available for preorder with a
+$100 deposit" (https://www.theverge.com/2019/11/22/20977320/tesla-cybertruck-preorder-how-to-
+buy-online-price-date-electric-truck-pickup). The Verge. Archived (https://web.archive.org/web/202
+31106162158/https://www.theverge.com/2019/11/22/20977320/tesla-cybertruck-preorder-how-to-b
+uy-online-price-date-electric-truck-pickup) from the original on November 6, 2023. Retrieved
+November 6, 2023.
+34. Browne, Ryan (November 27, 2019). "Elon Musk suggests Tesla has received 250,000 pre-orders
+for its Cybertruck" (https://www.cnbc.com/amp/2019/11/27/elon-musk-suggests-tesla-received-250
+000-pre-orders-for-cybertruck.html). CNBC. Archived (https://web.archive.org/web/202312310104
+58/https://www.cnbc.com/amp/2019/11/27/elon-musk-suggests-tesla-received-250000-pre-orders-f
+or-cybertruck.html) from the original on December 31, 2023. Retrieved December 31, 2023.
+35. Blanco, Sebastian (October 16, 2021). "Tesla Removes Cybertruck Specs from Website, Still
+Taking Deposits" (https://www.caranddriver.com/news/a37979446/tesla-cybertruck-specs-remove
+d/). Car and Driver. Hearst Autos. Archived (https://web.archive.org/web/20211016180516/https://
+www.caranddriver.com/news/a37979446/tesla-cybertruck-specs-removed/) from the original on
+October 16, 2021. Retrieved October 16, 2021.
+36. Beckford, Andrew (October 24, 2023). "The $40,000 Tesla Cybertruck Isn't Happening and We're
+Not Surprised at All" (https://www.motortrend.com/news/elon-musk-tesla-cybertruck-price-increas
+e/). Motor Trend. Archived (https://web.archive.org/web/20231106160655/https://www.motortrend.
+com/news/elon-musk-tesla-cybertruck-price-increase/) from the original on November 6, 2023.
+Retrieved November 6, 2023.
+37. Shakir, Umar (November 30, 2023). "Tesla delivered the Cybertruck: here's how to preorder one"
+(https://www.theverge.com/2023/11/30/23979812/tesla-cybertruck-order-price-how-to-buy). The
+Verge. Archived (https://web.archive.org/web/20231201204120/https://www.theverge.com/2023/1
+1/30/23979812/tesla-cybertruck-order-price-how-to-buy) from the original on December 1, 2023.
+Retrieved December 2, 2023.
+
+38. Sriram, Akash; Jin, Hyunjoo; Roy, Abhirup. "Starting at $60,990, Tesla's Cybertruck is priced 50%
+higher than initial estimate" (https://www.reuters.com/business/autos-transportation/tesla-deliver-c
+ybertrucks-after-musk-tempers-expectations-2023-11-30/). Reuters. Archived (https://web.archive.
+org/web/20231203140217/https://www.reuters.com/business/autos-transportation/tesla-deliver-cyb
+ertrucks-after-musk-tempers-expectations-2023-11-30/) from the original on December 3, 2023.
+Retrieved December 3, 2023.
+39. Hood, Bryan (August 13, 2024). "Tesla Cybertrucks Can Be Bought Right Now Without
+Reservations" (https://robbreport.com/motors/cars/no-more-wait-time-for-tesla-cybertruck-123580
+7334/). Robb Report. Archived (https://web.archive.org/web/20241003043623/https://robbreport.c
+om/motors/cars/no-more-wait-time-for-tesla-cybertruck-1235807334/) from the original on October
+3, 2024. Retrieved October 10, 2024.
+40. Brown, Frederic J. (May 17, 2022). "Tesla stops taking orders for Cybertruck outside North
+America" (https://www.cnbc.com/2022/05/17/tesla-stops-taking-orders-for-cybertruck-outside-north
+-america.html). CNBC. Archived (https://web.archive.org/web/20231204050945/https://www.cnbc.
+com/2022/05/17/tesla-stops-taking-orders-for-cybertruck-outside-north-america.html) from the
+original on December 4, 2023. Retrieved December 4, 2023.
+41. Carter, Tom (December 2, 2023). "Cybertruck deliveries have finally begun, but Tesla's electric
+truck is unavailable in Europe" (https://www.businessinsider.com/cybertruck-elon-musk-tesla-not-s
+old-europe-anytime-soon-2023-12). Business Insider. Archived (https://web.archive.org/web/2023
+1203235523/https://www.businessinsider.com/cybertruck-elon-musk-tesla-not-sold-europe-anytim
+e-soon-2023-12) from the original on December 3, 2023. Retrieved December 4, 2023.
+42. Misoyannis, Alex (December 4, 2023). "Tesla Cybertruck not coming to Australia – for now" (http
+s://www.drive.com.au/news/tesla-cybertruck-not-coming-to-australia-for-now/). Drive. Archived (htt
+ps://web.archive.org/web/20231204035048/https://www.drive.com.au/news/tesla-cybertruck-not-c
+oming-to-australia-for-now/) from the original on December 4, 2023. Retrieved December 4, 2023.
+43. Jahangir, Rumeana (January 17, 2025). "Tesla Cybertruck: Bury driver stopped in vehicle banned
+in UK" (https://www.bbc.co.uk/news/articles/cz0lldd30xlo). BBC News. Archived (https://web.archiv
+e.org/web/20260806192109/https://www.bbc.co.uk/news/articles/cz0lldd30xlo) from the original on
+August 6, 2026. Retrieved July 30, 2026.
+44. Visconti, Zachary (July 22, 2024). "First Tesla Cybertrucks appear to have been registered in
+Europe" (https://www.teslarati.com/first-tesla-cybertrucks-registered-europe/). TESLARATI.
+Archived (https://web.archive.org/web/20261020154324/https://www.teslarati.com/first-tesla-cybert
+rucks-registered-europe/) from the original on October 20, 2026. Retrieved July 30, 2026.
+45. Agatie, Cristian (June 26, 2023). "Production-Ready Tesla Cybertruck Shows Off Power Tailgate,
+Rear-Wheel Steering, and More" (https://www.autoevolution.com/news/production-ready-tesla-cyb
+ertruck-shows-off-power-tailgate-rear-wheel-steering-and-more-217103.html). Auto Evolution.
+Archived (https://web.archive.org/web/20231109151852/https://www.autoevolution.com/news/prod
+uction-ready-tesla-cybertruck-shows-off-power-tailgate-rear-wheel-steering-and-more-217103.htm
+l) from the original on November 9, 2023. Retrieved November 9, 2023.
+46. Lawler, Richard (July 15, 2023). "Tesla's Texas plant has built (at least) one Cybertruck" (https://w
+ww.theverge.com/2023/7/15/23795843/teslas-texas-plant-has-built-at-least-one-cybertruck). The
+Verge. Archived (https://web.archive.org/web/20231007001023/https://www.theverge.com/2023/7/
+15/23795843/teslas-texas-plant-has-built-at-least-one-cybertruck) from the original on October 7,
+2023. Retrieved October 2, 2023.
+47. Tracy, David (November 26, 2023). "I Saw A Production-Spec Tesla Cybertruck And It Looks
+Good. Here Are A Bunch Of Pics So You Can Judge For Yourself" (https://www.theautopian.com/i-
+saw-a-production-spec-tesla-cybertruck-and-it-looks-decent-here-are-a-bunch-of-pics-so-you-can-j
+udge-for-yourself/). The Autopian. Archived (https://web.archive.org/web/20231126165157/https://
+www.theautopian.com/i-saw-a-production-spec-tesla-cybertruck-and-it-looks-decent-here-are-a-bu
+nch-of-pics-so-you-can-judge-for-yourself/) from the original on November 26, 2023. Retrieved
+November 27, 2023.
+
+48. Jason Torchinsky (November 6, 2023). "Tesla's Head Designer Drove A Black Cybertruck To A Car
+Show And Everyone's Making Fun Of It. Here Are All The Pics So You Can Judge For Yourself" (ht
+tps://www.theautopian.com/tesla-drove-a-black-cybertruck-to-a-car-show-and-everyones-making-f
+un-of-it-here-are-all-the-pics-so-you-can-judge-for-yourself/). The Autopian. Archived (https://web.
+archive.org/web/20231129060544/https://www.theautopian.com/tesla-drove-a-black-cybertruck-to-
+a-car-show-and-everyones-making-fun-of-it-here-are-all-the-pics-so-you-can-judge-for-yourself/)
+from the original on November 29, 2023. Retrieved November 27, 2023.
+49. Schulz, Bailey (November 30, 2023). "What we learned from the Tesla Cybertruck delivery event
+about price, range and more" (https://eu.usatoday.com/story/money/cars/2023/11/30/tesla-cybertru
+ck-event-livestream-how-to-watch/71754394007/). USA Today. US. Archived (https://web.archive.
+org/web/20231130230057/https://eu.usatoday.com/story/money/cars/2023/11/30/tesla-cybertruck-
+event-livestream-how-to-watch/71754394007/) from the original on November 30, 2023. Retrieved
+December 7, 2023.
+50. Krisher, Tom (November 30, 2023). "Tesla delivers about a dozen stainless steel Cybertruck
+pickups as it tries to fix production woes" (https://apnews.com/article/tesla-cybertruck-delivery-stai
+nless-steel-production-delay-f3654502027935dfcb325ac762be86ce). AP News. Archived (https://
+web.archive.org/web/20231202192605/https://apnews.com/article/tesla-cybertruck-delivery-stainle
+ss-steel-production-delay-f3654502027935dfcb325ac762be86ce) from the original on December
+2, 2023. Retrieved December 3, 2023.
+51. "Watch: Musk attempts Cybertruck window stunt again" (https://www.bbc.com/news/av/technology
+-67586213). BBC. December 2, 2023. Archived (https://web.archive.org/web/20231201202250/htt
+ps://www.bbc.com/news/av/technology-67586213) from the original on December 1, 2023.
+Retrieved December 2, 2023.
+52. Silvestro, Brian. "Watch The Tesla Cybertruck Beat A Porsche 911 In A Drag Race While Towing A
+911" (https://www.motor1.com/news/698773/tesla-cybertruck-porsche-911-drag-race/). Motorsport
+Network. Motor1.com. Archived (https://web.archive.org/web/20231203143204/https://www.motor
+1.com/news/698773/tesla-cybertruck-porsche-911-drag-race/) from the original on December 3,
+2023. Retrieved December 3, 2023.
+53. Stumpf, Rob (December 4, 2023). "Tesla Cybertruck's Race Against A Porsche 911 Was
+Apparently An 1/8-Mile Run" (https://insideevs.com/news/699260/tesla-cybertruck-porsche-race/).
+Inside EVs. Archived (https://web.archive.org/web/20231207162210/https://insideevs.com/news/6
+99260/tesla-cybertruck-porsche-race/) from the original on December 7, 2023. Retrieved
+December 8, 2023.
+54. Hawkins, Andrew J. (December 1, 2023). "How the Tesla Cybertruck has changed since 2019" (htt
+ps://www.theverge.com/23984025/tesla-cybertruck-specs-price-change-2019-vs-2023). The
+Verge. Archived (https://web.archive.org/web/20231202191414/https://www.theverge.com/239840
+25/tesla-cybertruck-specs-price-change-2019-vs-2023) from the original on December 2, 2023.
+Retrieved December 3, 2023.
+55. Stumpf, Rob (October 4, 2024). "The Cheaper Tesla Cybertruck Is Finally Here" (https://insideevs.
+com/news/736199/tesla-cybertruck-80k-orders-start/). InsideEVs. Archived (https://web.archive.or
+g/web/20260430183937/https://insideevs.com/news/736199/tesla-cybertruck-80k-orders-start/)
+from the original on April 30, 2026. Retrieved November 16, 2026.
+56. Westbrook, Justin (June 12, 2024). "How Much Is a Tesla Cybertruck EV Pickup? Here's a Pricing
+Breakdown" (https://www.motortrend.com/features/how-much-is-a-tesla-cybertruck/). MotorTrend.
+Archived (https://web.archive.org/web/20250401140223/https://www.motortrend.com/features/how
+-much-is-a-tesla-cybertruck/) from the original on April 1, 2025. Retrieved April 18, 2025.
+57. Evans, Scott (April 11, 2025). "Tesla Releases RWD Cybertruck Long Range: It's Still $72,000 and
+Has Way Less Stuff" (https://www.motortrend.com/news/2025-tesla-cybertruck-rwd-long-range-firs
+t-look-review/). MotorTrend. Archived (https://web.archive.org/web/20250418105334/https://www.
+motortrend.com/news/2025-tesla-cybertruck-rwd-long-range-first-look-review/) from the original on
+April 18, 2025. Retrieved April 18, 2025.
+
+58. Edelstein, Stephen. "Cheapest Tesla Cybertruck Discontinued After Just Months on Sale" (https://
+web.archive.org/web/20250919031652/https://www.autoblog.com/news/cheapest-tesla-cybertruck
+-discontinued-after-just-months-on-sale). Autoblog. Archived from the original (https://www.autoblo
+g.com/news/cheapest-tesla-cybertruck-discontinued-after-just-months-on-sale) on September 19,
+2025. Retrieved February 2, 2026.
+59. Klender, Joey (February 27, 2026). "Tesla drops latest hint that new Cybertruck trim is selling like
+hotcakes" (https://www.teslarati.com/tesla-new-cybertruck-delivery-date-pushed-back-once-agai
+n/). Teslarati. Archived (https://web.archive.org/web/20260523215406/https://www.teslarati.com/te
+sla-new-cybertruck-delivery-date-pushed-back-once-again/) from the original on May 23, 2026.
+Retrieved June 8, 2026.
+60. Huddleston, Tom (November 22, 2019). "This is the James Bond sports car Elon Musk bought for
+nearly $1 million that inspired Tesla Cybertruck" (https://www.cnbc.com/2019/11/22/james-bond-lot
+us-sports-car-elon-musk-bought-inspired-tesla-cybertruck.html). CNBC. Archived (https://web.arch
+ive.org/web/20191127225950/https://www.cnbc.com/2019/11/22/james-bond-lotus-sports-car-elon
+-musk-bought-inspired-tesla-cybertruck.html) from the original on November 27, 2019. Retrieved
+November 22, 2019.
+61. Landy, Heather (September 15, 2023). "Tesla's Cybertruck speaks to a thoughtful question asked
+by Elon Musk's son Saxon" (https://qz.com/teslas-cybertruck-speaks-to-a-thoughtful-question-ask
+ed-1850840420). Quartz. Archived (https://web.archive.org/web/20231202215207/https://qz.com/t
+eslas-cybertruck-speaks-to-a-thoughtful-question-asked-1850840420) from the original on
+December 2, 2023. Retrieved December 1, 2023.
+62. Klee, Miles (November 30, 2023). "Tesla Fans Frustrated by Musk's Reveal of More Expensive,
+Less Impressive Cybertruck" (https://www.rollingstone.com/culture/culture-news/tesla-elon-musk-c
+ybertruck-delivery-event-1234906506/). Rolling Stone. Archived (https://web.archive.org/web/2023
+1202132343/https://www.rollingstone.com/culture/culture-news/tesla-elon-musk-cybertruck-deliver
+y-event-1234906506/) from the original on December 2, 2023. Retrieved December 3, 2023. "In
+his remarks, Musk stressed that 'experts' had called the Cybertruck 'impossible,' adding, 'I think it's
+the most unique thing on the road. And finally, the future will look like the future.' "
+63. Torchinsky, Jason (November 22, 2019). "A Deep Look At The Design Of Tesla's Cybertruck" (http
+s://www.jalopnik.com/a-deep-look-at-the-design-of-tesla-s-cybertruck-1839993654/). Jalopnik.
+Retrieved December 5, 2026.
+64. Berg, Nik (December 15, 2020). "Design guru Frank Stephenson rips into Tesla Cybertruck" (http
+s://www.hagerty.com/media/news/design-guru-frank-stephenson-rips-into-tesla-cybertruck/).
+Hagerty. Archived (https://web.archive.org/web/20231129055042/https://www.hagerty.com/media/
+news/design-guru-frank-stephenson-rips-into-tesla-cybertruck/) from the original on November 29,
+2023. Retrieved November 27, 2023.
+65. Diaz, Jesus (August 28, 2023). "Tesla's Cybertruck has a serious problem that only a complete
+redesign can fix" (https://www.fastcompany.com/90945689/teslas-cybertruck-has-a-serious-proble
+m-that-only-a-complete-redesign-can-fix). Fast Company. Archived (https://web.archive.org/web/2
+0231130192420/https://www.fastcompany.com/90945689/teslas-cybertruck-has-a-serious-problem
+-that-only-a-complete-redesign-can-fix) from the original on November 30, 2023. Retrieved
+November 30, 2023.
+66. Alfonso III, Fernando (November 14, 2023). "The legendary designer of the DeLorean has
+something to say about Tesla's Cybertruck" (https://www.npr.org/2023/11/14/1212575764/tesla-cy
+bertruck-design-delorean-designer-giorgetto-giugiaro-interview). NPR. Archived (https://web.archiv
+e.org/web/20231129004951/https://www.npr.org/2023/11/14/1212575764/tesla-cybertruck-design-
+delorean-designer-giorgetto-giugiaro-interview) from the original on November 29, 2023. Retrieved
+November 27, 2023.
+
+67. Skyforest, Zoe (December 18, 2023). "Exclusive Tesla Cybertruck Factory Tour Shows How The
+Engineers Made it Buildable" (https://www.theautopian.com/exclusive-tesla-cybertruck-factory-tour
+-shows-how-the-engineers-made-it-buildable/). The Autopian. Archived (https://web.archive.org/we
+b/20260614082437/https://www.theautopian.com/exclusive-tesla-cybertruck-factory-tour-shows-ho
+w-the-engineers-made-it-buildable/) from the original on June 14, 2026. Retrieved January 17,
+2024.
+68. Elliott, Rebecca (November 27, 2023). "Behind Tesla's Challenges in Making the Cybertruck:
+Ultrahard Stainless Steel" (https://www.wsj.com/business/autos/behind-teslas-challenges-in-makin
+g-the-cybertruck-ultrahard-stainless-steel-8cb4c1b9). The Wall Street Journal. Archived (https://we
+b.archive.org/web/20231127135603/https://www.wsj.com/business/autos/behind-teslas-challenges
+-in-making-the-cybertruck-ultrahard-stainless-steel-8cb4c1b9) from the original on November 27,
+2023. Retrieved November 27, 2023.
+69. Evers, Andrew (December 13, 2023). "Why Tesla's Cybertruck is so hard to mass produce" (http
+s://www.cnbc.com/2023/12/13/why-the-cybertruck-is-so-hard-to-manufacture.html). CNBC.
+Archived (https://web.archive.org/web/20231229175633/https://www.cnbc.com/2023/12/13/why-th
+e-cybertruck-is-so-hard-to-manufacture.html) from the original on December 29, 2023. Retrieved
+January 1, 2024.
+70. Ireson, Nelson (November 2019). "Is the Tesla Cybertruck *Really* Bulletproof?" (https://www.mot
+ortrend.com/news/tesla-cybertruck-electric-pickup-bulletproof-stainless-steel-body/). Motor Trend.
+Motor Trend Group. Archived (https://web.archive.org/web/20191122155828/https://www.motortre
+nd.com/news/tesla-cybertruck-electric-pickup-bulletproof-stainless-steel-body/) from the original
+on November 22, 2019. Retrieved December 31, 2023.
+71. "Subsystems" (https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-32CD64C8-5661-45
+A8-BFB6-35603858F7FB.html). Cybertruck Owner's Manual. Tesla, Inc. Archived (https://web.arch
+ive.org/web/20250323165733/https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-32CD
+64C8-5661-45A8-BFB6-35603858F7FB.html) from the original on March 23, 2025. Retrieved
+November 16, 2026.
+72. Agatie, Cristian (December 5, 2023). "Tesla Cybertruck's Most Important Technical Details
+Revealed in the EPA Documentation" (https://www.autoevolution.com/news/tesla-cybertruck-s-mo
+st-important-technical-details-revealed-in-the-epa-documentation-225590.html). AutoEvolution.
+Archived (https://web.archive.org/web/20231205163616/https://www.autoevolution.com/news/tesla
+-cybertruck-s-most-important-technical-details-revealed-in-the-epa-documentation-225590.html)
+from the original on December 5, 2023. Retrieved December 6, 2023.
+73. Banner, Justin; Walker, William (November 30, 2023). "2024 Tesla Cybertruck First Look: Really
+Here, Really Looks Like That" (https://www.motortrend.com/news/2024-tesla-cybertruck-first-look-r
+eview/). Motor Trend. Archived (https://web.archive.org/web/20231130233632/https://www.motortr
+end.com/news/2024-tesla-cybertruck-first-look-review/) from the original on November 30, 2023.
+Retrieved November 30, 2023.
+74. "Tesla Cybertruck Will Have Quad-Motor Option, Rear Steering" (https://www.motortrend.com/new
+s/tesla-cybertruck-quad-motor-rear-steering/). Motor Trend. December 3, 2021. Archived (https://w
+eb.archive.org/web/20220521030751/https://www.motortrend.com/news/tesla-cybertruck-quad-mo
+tor-rear-steering/) from the original on May 21, 2022. Retrieved April 4, 2024.
+75. Hawkins, Andrew J. (November 30, 2023). "Tesla Cybertruck is here: electric truck will start at
+$60,990 and get up to 340 miles of range" (https://www.theverge.com/2023/11/30/23982569/tesla-
+cybertruck-delivery-price-specs-features-elon-musk). The Verge. Archived (https://web.archive.or
+g/web/20231130210019/https://www.theverge.com/2023/11/30/23982569/tesla-cybertruck-delivery
+-price-specs-features-elon-musk) from the original on November 30, 2023. Retrieved
+November 30, 2023.
+76. "Tesla Cybertruck Design Studio" (https://www.tesla.com/cybertruck/design). tesla.com. December
+1, 2023. Archived (https://web.archive.org/web/20191122061840/https://www.tesla.com/cybertruc
+k/design) from the original on November 22, 2019. Retrieved December 1, 2023.
+
+77. Stafford, Eric. "2024 Tesla Cybertruck" (https://www.caranddriver.com/tesla/cybertruck). Car and
+Driver. Hearst Communications. Archived (https://web.archive.org/web/20240819000211/https://w
+ww.caranddriver.com/tesla/cybertruck) from the original on August 19, 2024. Retrieved
+December 30, 2023.
+78. Agatie, Cristian (December 5, 2023). "People Are Wary About Tesla Cybertruck's Steer-by-Wire
+System" (https://www.autoevolution.com/news/people-are-wary-about-tesla-cybertruck-s-steer-by-
+wire-system-225607.html). Auto Evolution. Softpedia. Archived (https://web.archive.org/web/20240
+103220543/https://www.autoevolution.com/news/people-are-wary-about-tesla-cybertruck-s-steer-b
+y-wire-system-225607.html) from the original on January 3, 2024. Retrieved January 3, 2024.
+79. Beckford, Andrew; Walker, William (December 1, 2023). "Tesla Cybertruck Range Extender
+Trades 33% of the Bed For 38% More Range" (https://www.motortrend.com/news/tesla-cybertruck
+-range-extender/). Motor Trend. Motor Trend Group. Archived (https://web.archive.org/web/202312
+03070916/https://www.motortrend.com/news/tesla-cybertruck-range-extender/) from the original
+on December 3, 2023. Retrieved December 3, 2023.
+80. Hood, Bryan (February 6, 2023). "Watch the Tesla Cybertruck Use 4-Wheel Steering to Make a
+Super-Tight Turn" (https://robbreport.com/motors/cars/watch-video-tesla-cybertruck-four-wheel-ste
+ering-1234804370/). Robb Report. Penske Media Corporation. Archived (https://web.archive.org/w
+eb/20230328142343/https://robbreport.com/motors/cars/watch-video-tesla-cybertruck-four-wheel-
+steering-1234804370/) from the original on March 28, 2023. Retrieved January 3, 2024.
+81. "Certificate Summary Information for TESLA, INC. 2024 model year test group RTSLD00.0L2C
+evaporative family not listed" (https://dis.epa.gov/otaqpub/display_file.jsp?docid=58895&flag=1).
+epa.gov. December 6, 2023. Archived (https://web.archive.org/web/20231207180250/https://dis.e
+pa.gov/otaqpub/display_file.jsp?docid=58895&flag=1) from the original on December 7, 2023.
+Retrieved December 6, 2023.
+82. Dnistran, Iulian (December 19, 2023). "The Tesla Cybertruck's Wade Mode Uses Air From The
+Suspension To Protect The Battery" (https://insideevs.com/news/701400/tesla-cybertruck-wade-m
+ode-details-video/). InsideEVs. Archived (https://web.archive.org/web/20250923112238/https://insi
+deevs.com/news/701400/tesla-cybertruck-wade-mode-details-video/) from the original on
+September 23, 2025. Retrieved November 16, 2026.
+83. Hull, Dana (November 28, 2023). "Musk's Cybertruck Is Already a Production Nightmare for Tesla"
+(https://www.bloomberg.com/news/articles/2023-11-28/tesla-cybertruck-delivery-event-preview-mu
+sk-warns-of-production-challenges). Bloomberg.com. Archived (https://web.archive.org/web/20231
+201050716/http://www.bloomberg.com/news/articles/2023-11-28/tesla-cybertruck-delivery-event-p
+review-musk-warns-of-production-challenges) from the original on December 1, 2023. Retrieved
+February 25, 2024.(subscription required)
+84. "Tesla's Cybertruck Power Converter Ushers in 800V Innovation" (https://leandesign.com/cybertru
+ck-power-converter-breakthrough/). leandesign.com. December 23, 2023. Archived (https://web.ar
+chive.org/web/20250706101451/https://leandesign.com/cybertruck-power-converter-breakthroug
+h/) from the original on July 6, 2025. Retrieved July 6, 2025.
+85. Mihalascu, Dan (November 30, 2023). "The Tesla Cybertruck's Range Extender Is Something
+Very Different" (https://insideevs.com/news/698791/tesla-cybertruck-optional-range-extender-is-so
+mething-very-different/). InsideEVs. Archived (https://web.archive.org/web/20231130235808/http
+s://insideevs.com/news/698791/tesla-cybertruck-optional-range-extender-is-something-very-differe
+nt/) from the original on November 30, 2023. Retrieved December 1, 2023.
+86. Shakir, Umar (April 7, 2025). "It's not looking good for Tesla's Cybertruck range extender" (https://
+www.theverge.com/news/644901/tesla-cybertruck-battery-range-extender-gone). The Verge.
+Archived (https://web.archive.org/web/20250416130646/https://www.theverge.com/news/644901/t
+esla-cybertruck-battery-range-extender-gone) from the original on April 16, 2025. Retrieved
+April 18, 2025.
+
+87. Wilson, Matt (May 7, 2025). "Tesla Officially Cancels Cybertruck Range Extender, Refunds
+Deposits" (https://driveteslacanada.ca/news/tesla-officially-cancels-cybertruck-range-extender-refu
+nds-deposits/). Drive Tesla. Archived (https://web.archive.org/web/20250507233657/https://drivete
+slacanada.ca/news/tesla-officially-cancels-cybertruck-range-extender-refunds-deposits/) from the
+original on May 7, 2025. Retrieved May 7, 2025.
+88. Smith, Fred (November 30, 2023). "Tesla's Cybertruck Can Output 11.5 kW of Power to Your
+Home" (https://www.roadandtrack.com/news/a46001614/teslas-cybertruck-can-output-115-kw-of-p
+ower-to-your-home/). Road & Track. Archived (https://web.archive.org/web/20231207180228/http
+s://www.roadandtrack.com/news/a46001614/teslas-cybertruck-can-output-115-kw-of-power-to-you
+r-home/) from the original on December 7, 2023. Retrieved December 6, 2023.
+89. Dnistran, Iulian (November 30, 2023). "Tesla Cybertruck: The Full Delivery Specs" (https://insideev
+s.com/news/698764/tesla-cybertruck-delivery-specs-power-range-price/). InsideEVs. Archived (htt
+ps://web.archive.org/web/20231206164134/https://insideevs.com/news/698764/tesla-cybertruck-d
+elivery-specs-power-range-price/) from the original on December 6, 2023. Retrieved
+December 13, 2023.
+90. Dow, Jameson (November 30, 2023). "Tesla releases Powershare bidirectional charging – on
+Cybertruck only, so far" (https://electrek.co/2023/11/30/tesla-releases-powershare-bidirectional-ch
+arging-on-cybertruck-only-so-far/). ElecTrek. Archived (https://web.archive.org/web/202312010034
+58/https://electrek.co/2023/11/30/tesla-releases-powershare-bidirectional-charging-on-cybertruck-
+only-so-far/) from the original on December 1, 2023. Retrieved December 1, 2023.
+91. "Tesla PowerShare" (https://www.tesla.com/powershare). tesla.com. December 3, 2023. Archived
+(https://web.archive.org/web/20231203141305/https://www.tesla.com/powershare) from the
+original on December 3, 2023. Retrieved December 3, 2023.
+92. Hawkins, Andrew J. (November 30, 2023). "Tesla Cybertruck will usher in a new 'Powershare'
+bidirectional charging feature" (https://www.theverge.com/2023/11/30/23983226/tesla-cybertruck-p
+owershare-bidirectional-vehicle-to-load). The Verge. Archived (https://web.archive.org/web/202312
+05202708/https://www.theverge.com/2023/11/30/23983226/tesla-cybertruck-powershare-bidirectio
+nal-vehicle-to-load) from the original on December 5, 2023. Retrieved December 6, 2023.
+93. "Inside the Cybertruck's 48-Volt Architecture Revolution" (https://web.archive.org/web/2025122208
+1959/https://leandesign.com/cybertruck-48-volt-system-analysis/). Munro & Associates.
+September 24, 2024. Archived from the original (https://leandesign.com/cybertruck-48-volt-system
+-analysis/) on December 22, 2025. Retrieved November 16, 2026.
+94. Agatie, Cristian (December 28, 2023). "Tesla Cybertruck Shows Off Makeshift Accessory Pre-
+Wiring, Hidden Air Port" (https://www.autoevolution.com/news/tesla-cybertruck-shows-off-makeshif
+t-accessory-pre-wiring-hidden-air-port-226827.html). autoevolution.com. Auto Evolution. Archived
+(https://web.archive.org/web/20231231001350/https://www.autoevolution.com/news/tesla-cybertru
+ck-shows-off-makeshift-accessory-pre-wiring-hidden-air-port-226827.html) from the original on
+December 31, 2023. Retrieved December 31, 2023.
+95. "Tesla Cybertruck Manual" (https://www.tesla.com/ownersmanual/cybertruck/en_us/GUID-2233D4
+D1-D4E5-4897-9A41-DE8593381CAA.html). service.tesla.com. Retrieved March 12, 2024.
+96. "Tesla Parts Catalogue, Cybertruck, Electrical" (https://epc.tesla.com/en-US/catalogs/2816).
+service.tesla.com. Archived (https://web.archive.org/web/20231217014511/https://epc.tesla.com/e
+n-US/catalogs/2816) from the original on December 17, 2023. Retrieved December 17, 2023.
+97. Westbrook, Justin (November 30, 2023). "Tracking Tesla's Cybertruck Changes from Concept to
+Prototype(s) to Production" (https://www.motortrend.com/features/2024-tesla-cybertruck-electric-pi
+ckup-design-changes-concept-prototype-production/). Motor Trend. Motor Trend Group. Archived
+(https://web.archive.org/web/20240103214927/https://www.motortrend.com/features/2024-tesla-cy
+bertruck-electric-pickup-design-changes-concept-prototype-production/) from the original on
+January 3, 2024. Retrieved January 6, 2024.
+
+98. "11 Surprising Cybertruck Features You Probably Didn't Know About" (https://www.inverse.com/tec
+h/tesla-cybertruck-features-doors-lighting-tires). Inverse. December 19, 2023. Archived (https://we
+b.archive.org/web/20240818131700/https://www.inverse.com/tech/tesla-cybertruck-features-doors
+-lighting-tires) from the original on August 18, 2024. Retrieved August 18, 2024.
+99. Barr, Alistair (December 10, 2023). "I went to see the Tesla Cybertruck in person. It's surprisingly
+different up close" (https://www.businessinsider.com/tesla-cybertruck-in-person-surprisingly-differe
+nt-up-close-2023-12?amp). Business Insider. Archived (https://web.archive.org/web/20240104045
+332/https://www.businessinsider.com/tesla-cybertruck-in-person-surprisingly-different-up-close-20
+23-12?amp) from the original on January 4, 2024. Retrieved January 4, 2024.
+100. Weber, Austin (April 26, 2024). "Tesla's New Cybertruck Features Modular Wiring" (https://www.as
+semblymag.com/articles/98504-teslas-new-cybertruck-features-modular-wiring). ASSEMBLY.
+Archived (https://web.archive.org/web/20260417172653/https://www.assemblymag.com/articles/9
+8504-teslas-new-cybertruck-features-modular-wiring) from the original on April 17, 2026. Retrieved
+November 16, 2026.
+101. Carter, Tom (December 1, 2023). "Disappointed Tesla fans took aim at the Cybertruck over its
+'cringe' launch, with one even saying their 'dream got crushed' by its unexpected price hike" (http
+s://www.businessinsider.com/tesla-fans-slam-cybertruck-disappointing-launch-and-unexpected-pri
+ce-hike-2023-12). Business Insider. Retrieved June 22, 2024.
+102. Paul, Kari (April 20, 2024). "What the Cybertruck's many failures mean for Tesla" (https://www.theg
+uardian.com/technology/2024/apr/20/cybertruck-failures-tesla-elon-musk). The Guardian.
+ISSN 0261-3077 (https://search.worldcat.org/issn/0261-3077). Retrieved April 4, 2025.
+103. "Tesla recalls all Cybertrucks after using wrong glue to stick on steel panels" (https://www.the-inde
+pendent.com/tech/tesla-cybertruck-recall-glue-panels-musk-b2719222.html). The Independent.
+March 21, 2025. Archived (https://web.archive.org/web/20250409132049/https://www.the-indepen
+dent.com/tech/tesla-cybertruck-recall-glue-panels-musk-b2719222.html) from the original on April
+9, 2025. Retrieved April 4, 2025.
+104. "Tesla Cybertruck Review—3,000 Miles in 10 Days" (https://cleantechnica.com/2024/05/01/tesla-c
+ybertruck-review-3000-miles-in-10-days/). CleanTechnica. May 1, 2024. Archived (https://web.arch
+ive.org/web/20260211105132/https://cleantechnica.com/2024/05/01/tesla-cybertruck-review-3000-
+miles-in-10-days/) from the original on February 11, 2026. Retrieved July 30, 2026.
+105. "2024 Tesla Cybertruck Pros and Cons Review: The No-Hype True Truck Test" (https://www.motort
+rend.com/news/2024-tesla-cybertruck-pros-cons-review/). MotorTrend. December 10, 2024.
+Archived (https://web.archive.org/web/20260327213307/https://www.motortrend.com/news/2024-t
+esla-cybertruck-pros-cons-review) from the original on March 27, 2026. Retrieved July 30, 2026.
+106. Scott, Victoria (December 8, 2023). "A Cultural Critique of the Tesla Cybertruck" (https://www.road
+andtrack.com/car-culture/a46076478/a-cultural-critique-of-the-tesla-cybertruck/). Road & Track.
+Archived (https://web.archive.org/web/20260720204219/https://www.roadandtrack.com/car-cultur
+e/a46076478/a-cultural-critique-of-the-tesla-cybertruck/) from the original on July 20, 2026.
+Retrieved June 22, 2024.
+107. Rogers, Adam (December 5, 2023). "Elon Musk's Cybertruck apocalypse" (https://www.businessin
+sider.com/elon-musk-tesla-cybertruck-apocalypse-inequality-2023-12). Business Insider. Archived
+(https://web.archive.org/web/20260920040044/https://www.businessinsider.com/elon-musk-tesla-c
+ybertruck-apocalypse-inequality-2023-12) from the original on September 20, 2026. Retrieved
+June 23, 2024.
+108. Bernstein, Joseph (July 22, 2024). "A Culture War on Wheels" (https://www.nytimes.com/2024/07/
+22/style/elon-musk-tesla-cybertruck.html). The New York Times. ISSN 0362-4331 (https://search.
+worldcat.org/issn/0362-4331). Archived (https://web.archive.org/web/20250405200736/https://ww
+w.nytimes.com/2024/07/22/style/elon-musk-tesla-cybertruck.html) from the original on April 5,
+2025. Retrieved April 4, 2025.
+
+109. Prada, Luis (May 8, 2025). "Tesla Reportedly Has $800 Million Worth of Cybertrucks That Nobody
+Wants" (https://www.vice.com/en/article/tesla-reportedly-has-800-million-worth-of-cybertrucks-that-
+nobody-wants/). Vice. Archived (https://web.archive.org/web/20260528041158/https://www.vice.co
+m/en/article/tesla-reportedly-has-800-million-worth-of-cybertrucks-that-nobody-wants/) from the
+original on May 28, 2026. Retrieved July 30, 2026.
+110. "Cybertruck Driver Goes Berserk With Road Rage After Mild Teasing" (https://tech.yahoo.com/gen
+eral/articles/cybertruck-driver-goes-berserk-road-153153316.html). Yahoo Tech. April 26, 2024.
+Archived (https://web.archive.org/web/20250409005610/https://tech.yahoo.com/general/articles/cy
+bertruck-driver-goes-berserk-road-153153316.html) from the original on April 9, 2025. Retrieved
+April 4, 2025.
+111. Tangermann, Victor (October 29, 2024). "Man Puzzled by Why His Cybertruck Makes Him a
+Public Laughingstock" (https://futurism.com/the-byte/man-puzzled-why-cybertruck-laughingstock).
+Futurism. Archived (https://web.archive.org/web/20250426123527/https://futurism.com/the-byte/m
+an-puzzled-why-cybertruck-laughingstock) from the original on April 26, 2025. Retrieved April 4,
+2025.
+112. Kay, Grace. "Cybertruck engineer addresses claims the Tesla EVs rust in the rain" (https://www.bu
+sinessinsider.com/cybertruck-engineer-addresses-claims-the-tesla-evs-rust-in-rain-2024-2).
+Business Insider. Archived (https://web.archive.org/web/20240922230740/https://www.businessins
+ider.com/cybertruck-engineer-addresses-claims-the-tesla-evs-rust-in-rain-2024-2) from the original
+on September 22, 2024. Retrieved August 17, 2024.
+113. Tangalakis-Lippert, Katherine; Fonseca, Camilo. "Tesla's 'apocalypse-proof' Cybertruck thwarted
+by sand, snow, and regulator recalls" (https://www.businessinsider.com/tesla-cybertruck-apocalyps
+e-vehicle-thwarted-stuck-sand-snow-regulator-recalls-2024-5). Business Insider. Archived (https://
+web.archive.org/web/20260306081045/https://www.businessinsider.com/tesla-cybertruck-apocaly
+pse-vehicle-thwarted-stuck-sand-snow-regulator-recalls-2024-5) from the original on March 6,
+2026. Retrieved June 22, 2024.
+114. Cuthbertson, Anthony (April 24, 2024). "Tesla Cybertruck breaks down after going through car
+wash" (https://www.independent.co.uk/tech/tesla-cybertruck-car-wash-mode-breakdown-b253370
+1.html). The Independent. Archived (https://web.archive.org/web/20261003152035/https://www.ind
+ependent.co.uk/tech/tesla-cybertruck-car-wash-mode-breakdown-b2533701.html) from the original
+on October 3, 2026. Retrieved June 22, 2024.
+115. Kierstein, Alex (February 14, 2024). "Are Brand-New Tesla Cybertrucks Rusting in the Rain?" (http
+s://www.motortrend.com/news/tesla-cybertruck-rust-reports-analysis/). Motor Trend. Retrieved
+June 23, 2024.
+116. DeGeurin, Mack (February 14, 2024). "Owners worry Cybertruck of the future rusts after rain" (http
+s://www.popsci.com/technology/cybertruck-forum-rust/). Popular Science. Archived (https://web.ar
+chive.org/web/20260712150651/https://www.popsci.com/technology/cybertruck-forum-rust/) from
+the original on July 12, 2026. Retrieved June 23, 2024.
+117. Subramanian, Pras (June 26, 2024). "We finally know how many Cybertrucks Tesla has sold so
+far" (https://finance.yahoo.com/news/we-finally-know-how-many-cybertrucks-tesla-has-sold-so-far-
+163314428.html). yahoo!Finance. Archived (https://web.archive.org/web/20240625231228/https://f
+inance.yahoo.com/news/we-finally-know-how-many-cybertrucks-tesla-has-sold-so-far-163314428.
+html) from the original on June 25, 2024. Retrieved June 26, 2024.
+118. Kothari, Suvrat (July 11, 2024). "Tesla Cybertruck Was America's Best-Selling Electric Truck in
+Q2" (https://insideevs.com/news/726278/tesla-cybertruck-best-selling/). InsideEVs. Archived (http
+s://web.archive.org/web/20241203091004/https://insideevs.com/news/726278/tesla-cybertruck-be
+st-selling/) from the original on December 3, 2024. Retrieved December 4, 2024.
+119. Garcia, Karen (October 8, 2024). "Fifth Cybertruck recall within the first year of the vehicle's
+release" (https://www.latimes.com/california/story/2024-10-08/fifth-cybertruck-recall-within-the-first
+-year-of-the-vehicles-release). Los Angeles Times. Archived (https://web.archive.org/web/2025032
+1174840/https://www.latimes.com/california/story/2024-10-08/fifth-cybertruck-recall-within-the-first-
+year-of-the-vehicles-release) from the original on March 21, 2025. Retrieved April 7, 2025.
+
+120. "The Tesla Cybertruck Was A Hit In 2024, But The Hype Is Fading" (https://insideevs.com/news/74
+7195/tesla-cybertruck-sales-demand-2024/). InsideEVs. Archived (https://web.archive.org/web/202
+50218114717/https://insideevs.com/news/747195/tesla-cybertruck-sales-demand-2024/) from the
+original on February 18, 2025. Retrieved February 24, 2025.
+121. Tumin, Remy (March 20, 2025). "Tesla Recalls Nearly All Cybertrucks Over Stainless Steel Panels
+Falling Off" (https://www.nytimes.com/2025/03/20/business/tesla-cybertruck-recall.html). The New
+York Times. ISSN 0362-4331 (https://search.worldcat.org/issn/0362-4331). Archived (https://web.a
+rchive.org/web/20250321012929/https://www.nytimes.com/2025/03/20/business/tesla-cybertruck-r
+ecall.html) from the original on March 21, 2025. Retrieved March 21, 2025.
+122. "The Tesla Cybertruck Is No Longer America's Best-Selling Electric Pickup" (https://insideevs.com/
+news/759788/tesla-cybertruck-q1-registrations-top/). InsideEVs. Archived (https://web.archive.org/
+web/20260131155536/https://insideevs.com/news/759788/tesla-cybertruck-q1-registrations-top/)
+from the original on January 31, 2026. Retrieved July 30, 2026.
+123. Singh, Charles (December 5, 2025). "Is the Cybertruck Tesla's best vehicle ever? These figures
+contradict Elon Musk's claim" (https://www.usatoday.com/story/cars/research/2025/12/05/elon-mu
+sk-cybertruck-tesla-best-vehicle-sales-numbers/87623061007/). USA TODAY. Retrieved
+December 22, 2025.
+124. "Cybertruck steps outside of North America, South Korea is the first to get it" (https://www.arenaev.
+com/cybertruck_steps_out_of_north_america_south_korea_is_the_first_to_get_it-news-5054.ph
+p). ArenaEV. August 26, 2025. Archived (https://web.archive.org/web/20250902005431/https://ww
+w.arenaev.com/cybertruck_steps_out_of_north_america_south_korea_is_the_first_to_get_it-news
+-5054.php) from the original on September 2, 2025. Retrieved September 3, 2025.
+125. "Tesla Launches Cybertruck Sales In UAE, Qatar And Saudi Arabia" (https://web.archive.org/web/
+20251008060133/https://www.rttnews.com/3579629/tesla-launches-cybertruck-sales-in-uae-qatar-
+and-saudi-arabia.aspx). RTTNews. Archived from the original (https://www.rttnews.com/3579629/t
+esla-launches-cybertruck-sales-in-uae-qatar-and-saudi-arabia.aspx) on October 8, 2025.
+Retrieved February 2, 2026.
+126. Lambert, Fred (April 16, 2026). "Tesla Cybertruck sales inflated: SpaceX bought 1,279 units" (http
+s://electrek.co/2026/04/16/tesla-cybertruck-spacex-1279-q4-sales-inflated/). Electrek. 9to5
+Network. Retrieved December 4, 2026.
+127. Normand, Jean-Michel (January 26, 2025). "Le Cybertruck de Tesla fait un « cyberflop »" (https://
+www.lemonde.fr/economie/article/2025/01/26/le-cybertruck-de-tesla-fait-un-cyberflop_6516455_32
+34.html). Le Monde (in French). Archived (https://web.archive.org/web/20250323140404/https://w
+ww.lemonde.fr/economie/article/2025/01/26/le-cybertruck-de-tesla-fait-un-cyberflop_6516455_323
+4.html) from the original on March 23, 2025. Retrieved April 7, 2025.
+128. Collet, Valérie (January 30, 2025). "Échec du Cybertruck, livraisons en baisse... Tesla ne fait plus
+rêver les fans d'automobile" (https://www.lefigaro.fr/societes/echec-du-cybertruck-livraisons-en-bai
+sse-tesla-ne-fait-plus-rever-les-fans-d-automobile-20250130). Le Figaro (in French). Archived (http
+s://web.archive.org/web/20250322071559/https://www.lefigaro.fr/societes/echec-du-cybertruck-livr
+aisons-en-baisse-tesla-ne-fait-plus-rever-les-fans-d-automobile-20250130) from the original on
+March 22, 2025. Retrieved April 7, 2025.
+129. Ohnsman, Alan (April 3, 2025). "Elon's Edsel: Tesla Cybertruck Is The Auto Industry's Biggest Flop
+In Decades" (https://www.forbes.com/sites/alanohnsman/2025/04/03/elons-edsel-tesla-cybertruck-
+is-the-auto-industrys-biggest-flop-in-decades/). Forbes. Retrieved April 7, 2025.
+130. Lambert, Fred (December 22, 2025). "Tesla Cybertruck is going to be a $35,000 truck in 18
+months, expert says" (https://electrek.co/2025/12/22/tesla-cybertruck-35000-truck-18-months-exp
+ert-says/). electrek. Archived (https://web.archive.org/web/20251223205606/https://electrek.co/202
+5/12/22/tesla-cybertruck-35000-truck-18-months-expert-says/) from the original on December 23,
+2025. Retrieved December 25, 2025.
+
+131. "Tesla's Cratering Cybertruck Sales Evoke Ford Edsel Comparisons" (https://www.bloomberg.co
+m/news/features/2026-07-22/tesla-cybertruck-risks-becoming-the-ford-edsel-of-the-ev-era).
+Bloomberg. Archived (https://web.archive.org/web/20261013054344/https://www.bloomberg.com/n
+ews/features/2026-07-22/tesla-cybertruck-risks-becoming-the-ford-edsel-of-the-ev-era) from the
+original on October 13, 2026. Retrieved August 22, 2026.
+132. Lambert, Fred (October 23, 2026). "Tesla cancels Cybertruck in Australia and NZ after 7 years of
+deposits" (https://electrek.co/2026/10/23/tesla-cancels-cybertruck-australia-new-zealand/).
+Electrek. Archived (https://web.archive.org/web/20261027073729/https://electrek.co/2026/10/23/te
+sla-cancels-cybertruck-australia-new-zealand/) from the original on October 27, 2026. Retrieved
+October 27, 2026.
+133. "Tesla's Cybertruck Is the Fastest-Selling Used Truck" (https://www.iseecars.com/articles/teslas-cy
+bertruck-is-the-fastest-selling-used-truck). iSeeCars. US: iSeeCars. November 20, 2026.
+Retrieved November 24, 2026.
+134. Tangermann, Victor (August 20, 2025). "The Cybertruck Is Such a Mess That Insurance
+Companies Are Refusing to Even Cover It" (https://futurism.com/the-byte/cybertruck-mess-insuran
+ce-companies-refusing). Futurism. US. Archived (https://web.archive.org/web/20250822163821/htt
+ps://futurism.com/the-byte/cybertruck-mess-insurance-companies-refusing) from the original on
+August 22, 2025. Retrieved August 23, 2025.
+135. "Tesla Cybertruck Recalls" (https://www.cars.com/research/tesla-cybertruck/recalls/). Cars.com.
+September 25, 2024. Archived (https://web.archive.org/web/20260624195350/https://www.cars.co
+m/research/tesla-cybertruck/recalls/) from the original on June 24, 2026. Retrieved July 30, 2026.
+136. "Vehicle Detail Search – 2024 Tesla Cybertruck PU/CC AWD" (https://www.nhtsa.gov/vehicle/202
+4/TESLA/CYBERTRUCK/PU%252FCC/AWD#recalls). NHTSA. Archived (https://web.archive.org/
+web/20241007222912/https://www.nhtsa.gov/vehicle/2024/TESLA/CYBERTRUCK/PU%252FCC/
+AWD#recalls) from the original on October 7, 2024. Retrieved October 7, 2024.
+137. Sriram, Akash; Jin, Hyunjoo (December 8, 2023). "Tesla Cybertruck's stiff structure, sharp design
+raise safety concerns – experts" (https://www.reuters.com/business/autos-transportation/tesla-cyb
+ertrucks-stiff-structure-sharp-design-raise-safety-concerns-experts-2023-12-08/). Reuters.
+Archived (https://web.archive.org/web/20231212184111/https://www.reuters.com/business/autos-tr
+ansportation/tesla-cybertrucks-stiff-structure-sharp-design-raise-safety-concerns-experts-2023-12-
+08/) from the original on December 12, 2023. Retrieved December 13, 2023.
+138. Hagon, Toby (November 26, 2019). "New Tesla Cybertruck could put other road users at risk" (http
+s://www.news.com.au/technology/motoring/motoring-news/new-tesla-cybertruck-could-put-other-ro
+ad-users-at-risk/news-story/da648cad43ef731ae5dbb45632a6ed41). News.com.au. Australia.
+Archived (https://web.archive.org/web/20210630092420/https://www.news.com.au/technology/mot
+oring/motoring-news/new-tesla-cybertruck-could-put-other-road-users-at-risk/news-story/da648ca
+d43ef731ae5dbb45632a6ed41) from the original on June 30, 2021. Retrieved June 7, 2021.
+139. Brownell, Brad (March 13, 2025). "Three College Kids Burned To Death Inside A Cybertruck
+Because The Doors Wouldn't Open: Highway Patrol" (https://www.jalopnik.com/1810328/college-k
+ids-burn-death-cybertruck-doors-locked/). Jalopnik. Archived (https://web.archive.org/web/202610
+18122223/https://www.jalopnik.com/1810328/college-kids-burn-death-cybertruck-doors-locked/)
+from the original on October 18, 2026. Retrieved July 30, 2026.
+140. Fermoso, Jose (March 18, 2025). "Cybertruck crash report says witness could not open door to
+save victims" (https://oaklandside.org/2025/03/18/cybertruck-crash-report-says-witness-could-not-
+open-door-to-save-victims/). The Oaklandside. Archived (https://web.archive.org/web/2026070903
+1319/https://oaklandside.org/2025/03/18/cybertruck-crash-report-says-witness-could-not-open-doo
+r-to-save-victims/) from the original on July 9, 2026. Retrieved July 30, 2026.
+141. "Rescuer at fatal Tesla Cybertruck crash says car doors wouldn't open" (https://www.newsweek.co
+m/tesla-cybertruck-car-door-malfunction-2043976). Newsweek. March 13, 2025. Archived (https://
+web.archive.org/web/20261018143655/https://www.newsweek.com/tesla-cybertruck-car-door-malf
+unction-2043976) from the original on October 18, 2026. Retrieved July 30, 2026.
+
+142. Kerr, Dara (March 18, 2026). "Inside the fiery, deadly crashes involving the Tesla Cybertruck" (http
+s://www.theguardian.com/technology/2026/mar/18/tesla-cybertruck-crashes-battery-fires). The
+Guardian. Retrieved March 23, 2026.
+143. Rohrlich, Justin (June 17, 2025). " 'Defectively designed' Cybertruck burned so hot in crash that
+the driver's bones literally disintegrated: lawsuit" (https://www.independent.co.uk/news/world/ameri
+cas/tesla-cybertruck-lawsuit-driver-burned-bones-disintegrated-b2771728.html). The Independent.
+Archived (https://web.archive.org/web/20260312160745/https://www.independent.co.uk/news/worl
+d/americas/tesla-cybertruck-lawsuit-driver-burned-bones-disintegrated-b2771728.html) from the
+original on March 12, 2026. Retrieved March 23, 2026.
+144. Prada, Luis (June 17, 2025). " 'Defective' Cybertruck Design Turned a Crash Into a Cremation,
+Lawsuit Alleges" (https://www.vice.com/en/article/cybertruck-poor-design-turned-a-crash-into-a-cre
+mation-lawsuit-alleges/). Vice News. Archived (https://web.archive.org/web/20260308063757/http
+s://www.vice.com/en/article/cybertruck-poor-design-turned-a-crash-into-a-cremation-lawsuit-allege
+s/) from the original on March 8, 2026. Retrieved March 23, 2026.
+145. "IIHS EV Safety Ratings Revealed" (https://theevreport.com/iihs-ev-safety-ratings-revealed). The
+EV Report. US. September 16, 2025. Archived (https://web.archive.org/web/20251015152402/http
+s://theevreport.com/iihs-ev-safety-ratings-revealed) from the original on October 15, 2025.
+Retrieved October 10, 2025.
+146. "2025 Tesla Cybertruck" (https://www.iihs.org/ratings/vehicle/tesla/cybertruck-crew-cab-pickup/202
+5). Insurance Institute for Highway Safety. US. 2025. Archived (https://web.archive.org/web/20251
+016182848/https://www.iihs.org/ratings/vehicle/tesla/cybertruck-crew-cab-pickup/2025) from the
+original on October 16, 2025. Retrieved October 10, 2025.
+147. Kierstein, Alex (November 30, 2023). "Is the Cybertruck the Electric Pickup That Tesla Promised
+Us?" (https://www.motortrend.com/news/tesla-cybertruck-fact-checking-claims-reveal/). Motor
+Trend. Motor Trend Group. Archived (https://web.archive.org/web/20240111114125/https://www.m
+otortrend.com/news/tesla-cybertruck-fact-checking-claims-reveal/) from the original on January 11,
+2024. Retrieved January 1, 2024.
+148. Beckford, Andrew (September 29, 2022). "Elon Musk Says the Tesla Cybertruck Can Float Like a
+Boat" (https://www.motortrend.com/news/elon-musk-tesla-cybertruck-float-water-claim-twitter).
+MotorTrend. Archived (https://web.archive.org/web/20250804094056/https://www.motortrend.com/
+news/elon-musk-tesla-cybertruck-float-water-claim-twitter) from the original on August 4, 2025.
+Retrieved July 19, 2025.
+149. Sherman, Erik (March 30, 2025). "Watch this Tesla Cybertruck get hopelessly stuck in the water
+while pretending to be a boat" (https://www.motorbiscuit.com/watch-tesla-cybertruck-stuck-in-wate
+r/). MotorBiscuit. Archived (https://web.archive.org/web/20251004082537/https://www.motorbiscui
+t.com/watch-tesla-cybertruck-stuck-in-water/) from the original on October 4, 2025. Retrieved
+July 19, 2025.
+150. Lawler, Richard (March 11, 2025). " "Cybertruck will be waterproof enough to serve briefly as a
+boat," – Elon Musk" (https://www.theverge.com/elon-musk/627699/cybertruck-sinks-ventura-ca-jet
+ski). The Verge. Archived (https://web.archive.org/web/20250902083736/https://www.theverge.co
+m/elon-musk/627699/cybertruck-sinks-ventura-ca-jetski) from the original on September 2, 2025.
+Retrieved July 19, 2025.
+151. Tellez, Michael (April 25, 2025). " "You can't park there!" Tesla Cybertruck driver thinks 'Wade
+Mode' can handle lake" (https://kmph.com/news/local/you-cant-park-there-tesla-cybertruck-driver-t
+hinks-wade-mode-can-handle-lake). KMPH. Archived (https://web.archive.org/web/202505022227
+57/https://kmph.com/news/local/you-cant-park-there-tesla-cybertruck-driver-thinks-wade-mode-ca
+n-handle-lake) from the original on May 2, 2025. Retrieved July 19, 2025.
+152. Spectator staff (July 2, 2024). "Bathers help drag a 'cyberstuck' Tesla truck out of Slovak lake" (htt
+ps://spectator.sme.sk/politics-and-society/c/tesla-cybetruck-stuck-slovakia-lake). The Slovak
+Spectator. Slovakia: Petit Press. Archived (https://web.archive.org/web/20251004082721/https://s
+pectator.sme.sk/politics-and-society/c/tesla-cybetruck-stuck-slovakia-lake) from the original on
+October 4, 2025. Retrieved July 19, 2025.
+
+Official website (https://www.tesla.com/cybertruck)
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Tesla_Cybertruck&oldid=1389675935"
+External links

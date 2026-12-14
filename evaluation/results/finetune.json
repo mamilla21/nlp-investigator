@@ -1,0 +1,16 @@
+{
+  "train_pairs": 4500,
+  "eval_pairs": 750,
+  "baseline_acc": 0.8266666666666667,
+  "baseline_per_class": {
+    "neutral": 0.584,
+    "contra": 0.972,
+    "entail": 0.924
+  },
+  "finetuned_acc": 0.9933333333333333,
+  "finetuned_per_class": {
+    "neutral": 0.996,
+    "contra": 0.992,
+    "entail": 0.992
+  }
+}

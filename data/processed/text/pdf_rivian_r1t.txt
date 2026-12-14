@@ -1,0 +1,644 @@
+Rivian R1T
+Overview
+Manufacturer
+Rivian
+Production
+2021–present
+Model years
+2022–present
+Assembly
+United States: Normal, Illinois
+Designer
+Jeff Hammoud[1]
+Body and chassis
+Class
+luxury mid-size pickup truck
+Body style
+4-door crew cab
+Layout
+Dual-motor four-wheel drive with
+differential at each axle
+Quad-motor four-wheel drive,
+individual wheel drive
+Chassis
+Body-on-frame (chassis is
+bolted and glued to body, not
+welded)[2]
+Related
+Rivian R1S
+Powertrain
+Electric motor AC permanent magnet motors
+Power output
+533 hp (397 kW) – Dual-Motor
+665 hp (496 kW) – Dual Motor
+Performance
+835 hp (623 kW) – Quad Motor
+1,025 hp (764 kW) – Quad
+Motor Gen 2
+First production Rivian R1T rolls off the
+Normal, Illinois assembly line, September
+2021.
+Rivian R1T
+The Rivian R1T is a battery electric mid-size pickup
+truck produced by the American company Rivian.[8]
+The first production R1T was manufactured in Illinois
+on September 28, 2021, and was delivered to a
+customer.[9][10] The official EPA range for the Rivian
+R1T (MY 2022–2024) ranges from 255–420 miles
+(410–676 km), depending on drivetrain, battery pack
+capacity and wheel size.[11]
+Rivian unveiled the upcoming truck under the
+working name A1T in May 2018[12] but rebadged the
+vehicle in November 2018 as the R1T.[13] Designed to
+be off-road capable, the 2018 concept design was
+planned to have 14 in (360 mm) of ground clearance,
+feature an 800 hp (600 kW) electric motor, with the
+most expensive models being designed to achieve
+approximately 450 miles (720 km) on a charge.[12]
+The company claimed that early prototype testing
+showed the truck to be able to accelerate from 0–
+60 mph (97 km/h) in under 3.3 seconds, wade
+through 3 ft 7 in (1.1 m) of water and climb a
+45 degree incline.[12] These design objectives were
+largely achieved in the 2021 production vehicle
+History
+
+Transmission
+Single-speed
+Battery
+105, 135 or 149 kWh Li-ion pack
+Electric range
+105 kWh – up to 231 mi
+(372 km) EPA
+135 kWh – up to 314 mi
+(505 km) [3]
+149 kWh – up to 401 mi
+(645 km) [4]
+Plug-
+in charging
+DC: 210 kW, 400 V (135 kWh)
+AC: 1.44 kW, 120V or 11.52 kW,
+240 V[5][6]
+Dimensions
+Wheelbase
+135.9 in (3,452 mm)
+Length
+217.1 in (5,514 mm)
+Width
+81.8 in (2,078 mm) (mirrors
+folded)
+Height
+75.7 in (1,923 mm)[note 1]
+Curb weight
+6,949 lb (3,152 kg)[note 2][7]
+release.[14] Rivian said it was designing the vehicles to
+facilitate
+"car-sharing"
+with
+their
+autonomous
+features.[15][16]
+In 2018, Rivian stated it intended to license its
+electric chassis to other manufacturers as a design
+base for machinery such as cars and other
+components.[17][18] As of 2018, Rivian stated it
+planned to begin production of the R1T in 2020.[17]
+In September 2021, the first customer vehicle rolled
+off the production line and was delivered to a
+customer.[9][10] Rivian began delivering the first R1T
+trucks to customers in October 2021.[19]
+As initially delivered in 2021, the Rivian R1T is an all-
+electric, battery-powered, individual wheel drive light
+duty pickup truck.[20][21]
+Design and specifications
+
+Rivian R1T Launch Edition, rear
+view
+
+Rivian R1T Adventure with the
+Road Trip Package and the
+"Range" wheels - these maximize
+range thanks to low rolling
+resistance tires and aerodynamic
+wheel covers
+The initial version of the R1T features four electric motors, one on each wheel, that combine to
+produce 835 hp (623 kW) and deliver 908 ft⋅lb (1,231 N⋅m) of torque.[22] Each motor is an AC
+permanent magnet motor[23] designed by Robert Bosch GmbH and produced by Rivian under license.
+[24][25] The front two motors produce 415 hp (309 kW) and 413 ft⋅lb (560 N⋅m) of torque while the
+rear two motors produce 420 hp (310 kW) and 495 ft⋅lb (671 N⋅m) of torque.[26] The four motors are
+carried near the centerline of the chassis and use direct-drive transaxles to each wheel;[27] the quad-
+motor setup allows the use of a torque vectoring wheel control system, which senses slip on each
+wheel with millisecond granularity and responds by "distribut[ing] the proper amount of power to
+each wheel, precisely as needed."[23]
+In March 2022, Rivian announced it would develop and sell a dual-motor powertrain for the R1T, with
+one electric motor for each axle. The price of the dual-motor (DM) version would start around the
+same initial price at which the quad-motor (QM) version was offered, while the QM version would
+increase in price by almost 20%. The output of the DM version was expected to be more than 600 hp
+(450 kW) and 600 lb⋅ft (810 N⋅m) of torque,[28] but was later published by Rivian at 533 hp (397 kW)
+and 610 lb⋅ft (830 N⋅m) of torque.[29] The largest ("Max") battery was removed as an option for the
+QM version in December, limiting availability to DM versions only.[30] The "Enduro" traction motors
+for the DM versions were developed by Rivian in-house and reduce the number of semiconductors
+used compared to the QM, alleviating a key component supply restraint;[31] production began in
+February 2023,[24] although most of the initial production were diverted to Rivian EDVs.
+In April 2023, Rivian introduced a "Performance Dual-Motor" option (PDM), which uses software to
+unlock enhanced performance from the DM motors. With the PDM option, the R1T will produce
+approximately 700 hp (520 kW) and 700 lb⋅ft (950 N⋅m) of torque.[32] As tested by Motor Trend,
+each PDM traction motor has a maximum output of 350 hp (260 kW) and 428 lb⋅ft (580 N⋅m);
+Drivetrain
+Quad-Motor
+Dual-Motor
+
+combined output is slightly less than double, at 665 hp (496 kW) and 829 lb⋅ft (1,124 N⋅m).
+Externally, the PDM (silver accented badging, black brake calipers) can be distinguished from the QM
+(yellow accented badging and yellow brake calipers).[33]
+The first R1T DM was completed on May 25, 2023, with deliveries to commence in June.[34]
+R1T configurations[35][36][37][38]
+Motors
+Battery
+(kW-hr)
+[wheel]
+Dual-Motor (DM)
+Performance Dual-
+Motor (PDM)
+Quad-Motor (QM)
+Output
+533 hp (397 kW)
+& 610 lb⋅ft
+(827 N⋅m)[39]
+665 hp (496 kW) &
+829 lb⋅ft (1,124 N⋅m)
+[39]
+835 hp (623 kW) &
+908 lb⋅ft
+(1,231 N⋅m)[39]
+Range
+Standard
+(105)
+[21"]
+270 mi (430 km)
+N/A
+[22"]
+255 mi (410 km)
+[20"AT]
+not yet available
+Standard+
+(121)
+[21"]
+315 mi (507 km)
+[22"]
+300 mi (480 km)
+[20"AT]
+280 mi (450 km)
+Large
+(135)
+[21"]
+352 mi (566 km)
+328 mi (528 km)
+[22"]
+341 mi (549 km)
+303 mi (488 km)
+[20"AT]
+307 mi (494 km)
+274 mi (441 km)
+Max
+(149)
+[21"]
+410 mi (660 km)
+N/A
+[22"]
+380 mi (610 km)
+[20"AT]
+355 mi (571 km)
+
+The Rivian R1T was initially offered with three different batteries sized 105 kWh ("Standard"), 135
+kWh ("Large"), and 180 kWh ("Max") of energy storage.[14] The ("Max") battery pack was later revised
+to 142kWh usable capacity, and that was the capacity that was delivered.[40] Rivian R1T has an
+estimated range of 230 mi (370 km) with the smallest battery, 314 mi (505 km) for the medium
+battery, and over 400 mi (640 km) for the largest battery.[21] Additional batteries can be mounted in
+the R1T's bed for improved range. Those backup/auxiliary batteries can be charged by another R1T, if
+no charging infrastructure is available.[41] The auxiliary pack and Rivian-to-Rivian charging features
+have thus far failed to materialize, however.
+Storage batteries
+
+The "Large" battery pack consists of 7,776 cells (2170 type[23]) in a nine-module assembly for the 135
+kWh battery pack.[21] The Li-ion[22] cells are manufactured by Samsung; battery pack is assembled by
+Rivian in Normal, Illinois.[42] A flashlight is available on the driver-side door containing a Li-ion cell
+identical to the cells used in the main battery, bringing the total cell count in the vehicle to 7,777.[43]
+The "Standard" battery pack will use LiFePO4 chemistry, which eliminates the use of nickel and
+cobalt, reducing costs.[44] R1T vehicles with "Standard" batteries are expected to ship in 2023.[45]
+The U.S. EPA rates the 2022 model year R1T QM at 70 mpg‑e (48 kW⋅h/100 mi) for the combined
+city/highway driving cycle, tying it with the Ford F-150 Lightning as the most efficient "Standard
+Pickup Truck" sold for that model year. City economy is slightly better at 74 mpg‑e (46 kW⋅h/100 mi)
+than the rated highway economy of 66 mpg‑e (51 kW⋅h/100 mi).[46] According to Car and Driver
+magazine, the real world range with the "Large" 129 kWh battery ranges from 220 to 280 miles (355
+to 450 km) highway driving, depending on tire choice.[47] Wheel size also affects estimated range.[38]
+Regenerative braking is possible at up to 0.21 g, which charges the battery with energy dissipated
+during braking.[42] The R1T can charge at up to 225 kW and supports Plug&Charge.[42]
+The chassis includes braking, suspension, and cooling systems with a battery in the center.[48]
+Rivian's relatively flat, low center of gravity chassis is a typical electric vehicle skateboard,[49] which
+enables straightforward modification by the manufacturer for other body types.[50][48] The
+suspension uses a "sophisticated suspension architecture" with dynamic roll control.[23] The air
+suspension allows adjustment of the ride height through a range of 6.5 in (170 mm), giving the R1T a
+variable ground clearance of 7.9–14.4 in (200–370 mm). Adaptive dampers are used for all four
+wheels; the front uses unequal-length double-wishbone suspension while the rear uses a multi-link
+suspension.
+The front-to-rear weight distribution is 51/49.[21] Overall, the vehicle is 217.1 in (5.51 m) long, 81.8 in
+(2.08 m) wide (with mirrors folded), and 72.1–78.3 in (1.83–1.99 m) tall.[22] The gross vehicle weight
+rating is 8,532 lb (3,870 kg) when carrying its maximum load of 1,700 lb (770 kg) (driver + cargo +
+passengers).[22] The coefficient of drag is 0.30.[51]
+Rivian has applied for a patent on a novel tight-turning technique where differential motor torque
+between the turned front wheels and back wheels is applied.[52] Previously referred to as "Tank Turn"
+mode, the software to support the feature was not ready and so it was not included with the initial
+production trucks in late 2021.[23] In June 2023, Rivian announced it would not release the feature, as
+using it could damage roadways and surfaces.[53]
+The R1T QM has a tested acceleration time of 3.0 seconds from 0 to 60 mph (97 km/h).[14][54] Top
+speed is 110 mph (180 km/h).[55]
+Efficiency and range
+Chassis
+Performance
+
+The R1T has four electrical outlets: dual 15A/120V AC outlets in the cargo bed; single 15A/120V AC
+outlet in the frunk and another in the gear tunnel.[22]
+The interior display size is 12 in (30 cm) for the driver's instrument cluster plus a 15 in (38 cm)
+combined display to control infotainment, navigation, climate, comfort functions in the center of
+dashboard.[55]
+Rivian R1T storage and interior
+Storage space underneath
+the cargo bed
+
+The Gear Tunnel runs the full
+width of the vehicle behind
+the rear seating row,
+providing additional storage
+space
+
+The "frunk" (front trunk)
+RJ Scaringe, Rivian CEO, demonstrates
+the Gear Tunnel door strength
+
+Interior and dashboard
+
+Second row seating
+The cargo bed is 4.5 ft (1.4 m) long. Its width at the narrowest point, between the wheel wells, is 50 in
+(1.3 m).[56] Towing capacity is 11,000 lb (4,990 kg), as tested in conditions exceeding 100 °F (38 °C)
+on a desert road that is specified by the Society of Automotive Engineers (SAE) as the standard for
+determining a vehicle's tow rating.[57][58] The Class V tow hitch is hidden behind a removable panel.
+[56]
+The "frunk" — located where the engine would be in an internal-combustion-engine-powered truck —
+offers 11 cu ft (311 L) of additional cargo space, and contains 12 V DC outlets, a 15A/120V AC outlet,
+and a drain.[22]
+Interior features
+Storage and towing
+
+Suspension lowered for street use
+Another storage compartment is the 11.6 cu ft (328 L)[23] 65 in (1.7 m)-long Gear Tunnel, which runs
+the width of the truck and can be used for storing sports equipment[56] or a number of available
+accessories.[59] It also has a 12 V DC outlet and a 15A/120V AC outlet.[22]
+The vehicle has an air suspension which allows for 6.5 inches
+(165 mm) of vertical travel — the ground clearance can be as
+low as 7.9 inches (201 mm) or as high as 14.4 inches
+(366 mm).[55] Depending on the wheel configuration, the
+maximum ground clearance can be even higher, at 14.9 inches
+(378 mm).[55] Maximum wading depth in water is 43.1 inches
+(1,095 mm).[60] Approach, departure, breakover angles are
+35.5, 30 and 26.4 degrees respectively.[61] Custom made
+Pirelli 275/65 R20 all-terrain tires are available as an option.
+[62]
+Custom drive modes—which adjust the suspension, ride-
+height, throttle and steering—include "All-Purpose, Sport, Conserve, Tow and Off-Road", plus sub
+modes for off-road that include "Rock Crawl, Soft Sand and Rally."[55][63]
+Rivian is offering vehicle options for off roading: a reinforced underbody shield with tow hooks,[55] a
+"camp kitchen"—two induction cooking elements (1440W each, Dometic CI20), a sink, plus 30 pieces
+of outdoor cooking/dining equipment—that collapses into the R1T gear tunnel,[59] as well as a rooftop
+tent for three.[55] A winch is available as an option and can be controlled via Rivian's iOS app.[64]
+It is equipped with 11 cameras, 12 ultrasonic sensors, and 5 radar sensors which will be used in
+Rivian's suite of advanced driver assistance systems.[21]
+R1T has safety and driver assistance package called the Driver+. On selected highways the truck is
+capable of self-steering and controlling speed following the instructions of the driver similar to Tesla's
+AutoPilot. During hands-free driving the driver has to keep their eyes on road and Rivian R1T has
+cameras inside the cabin to monitor the driver's activity.[65][66][67] The hands-free feature works well
+in straight roads but needs driver's input when taking corners.[68]
+Second generation R1S/T vehicles adopted a zonal wiring architecture or the earlier ECU/device
+approach. The new approach reduces the total wiring length by 1.6 miles and weight by 20 kg (44 lb),
+reducing material costs by 20% and carbon footprint by 15%.
+The earlier R1s used a domain-based architecture, pairing each category of software with a piece of
+hardware. The result required 17 ECUs. The second generation provides four systems with separate
+ECUs: infotainment, autonomy, vehicle access, drive units, and battery management. The remaining
+functions require only three ECUs.[69]
+Off-road driving and overlanding
+Hands-free driving
+Wiring
+
+The Rivian R1T was awarded the 2022 Truck of the Year by Motor Trend.[70]
+The 2024 model year R1T was awarded "Top Safety Pick+" by IIHS, as it received a Good rating in the
+updated moderate overlap crash test with low risk of injury to the dummy.[71]
+IIHS scores (Gen 1 - 2022)[72]
+Small overlap front
+Good
+Small overlap front: driver-side
+Good
+Small overlap front: passenger-side
+Good
+Moderate overlap front: original test
+Good
+Side: original test
+Good
+Side: updated test
+Good
+Roof Strength
+Good
+Head restraints and seats
+Good
+Seatbelt reminders
+Poor
+LATCH ease of use
+Good
+IIHS scores (Gen 2 - 2024)[73]
+Small overlap front
+Good
+Moderate overlap front (original test)
+Good
+Moderate overlap front (updated test)
+Good
+Side (updated test)
+Good
+Headlights (varies by trim/option)
+Good
+Front crash prevention: vehicle-to-pedestrian
+Acceptable
+Child seat anchors (LATCH) ease of use
+Good
+Calendar year
+U.S.[74]
+2022
+9,900
+2023
+19,410
+2024
+15,799
+Awards
+Safety
+Sales
+
+Rivian R1S, an electric SUV sharing most of its components with the R1T
+1. With antenna.
+2. On-road package, 135 kWh pack, no spare
+1. Burstein, Laura (October 5, 2021). "Design Interview: Rivian's Jeff Hammoud" (https://www.cardes
+ignnews.com/cars/design-interview-rivians-jeff-hammoud/42345.article). cardesignnews.com.
+Retrieved March 8, 2024.
+2. Munro Live (June 17, 2022). Rivian's Unique Body-On-Frame Architecture (https://www.youtube.c
+om/watch?v=hGYY1bC5Ncs). Retrieved September 14, 2025 – via YouTube.
+3. "2022 Rivian R1T" (https://www.fueleconomy.gov/feg/Find.do?action=sbs&id=44462).
+www.fueleconomy.gov. Archived (https://web.archive.org/web/20210909005632/https://www.fuelec
+onomy.gov/feg/Find.do?action=sbs&id=44462) from the original on September 9, 2021. Retrieved
+September 15, 2021.
+4. "Rivian R1T 180 kWh specs, price, photos, offers and incentives" (https://evcompare.io/cars/rivian/
+rivian_r1t_180_kwh/). EVcompare.io. US. Retrieved March 18, 2023.
+5. "EPA Rivian Application for Certification" (https://dis.epa.gov/otaqpub/display_file.jsp?docid=53765
+&flag=1).
+6. "Rivian R1T Full Charging Curve, Cost, & Analysis – Large Pack 135kWh – YouTube" (https://web.
+archive.org/web/20220423231634/https://www.youtube.com/watch?v=mAZKJ8capN8). YouTube.
+April 23, 2022. Archived from the original (https://www.youtube.com/watch?v=mAZKJ8capN8) on
+April 23, 2022. Retrieved April 23, 2022.
+7. Anderson, Brad (December 14, 2021). "Rivian R1T And R1S Lack Heat Pump, Can Charge At Up
+To 210 kW" (https://www.carscoops.com/2021/12/rivian-r1t-and-r1s-lack-heat-pump-can-charge-at
+-up-to-210-kw/). Carscoops. Retrieved January 11, 2023.
+8. "Here's How Big the 2022 Rivian R1T Adventure Truck Actually is" (https://www.thedrive.com/new
+s/40527/heres-how-big-the-2022-rivian-r1t-adventure-truck-actually-is). May 10, 2021.
+9. Channick, Robert (September 15, 2021). "EV truck startup Rivian launches production in Normal"
+(https://www.chicagotribune.com/business/ct-biz-rivian-production-launch-ev-truck-manufacturer-2
+0210915-mu4eanomhfgkdcnrklimc7kw2q-story.html). Chicago Tribune. Archived (https://web.archi
+ve.org/web/20211001134843/https://www.chicagotribune.com/business/ct-biz-rivian-production-lau
+nch-ev-truck-manufacturer-20210915-mu4eanomhfgkdcnrklimc7kw2q-story.html) from the original
+on October 1, 2021. Retrieved September 28, 2021.
+10. Kane, Mark (September 14, 2021). "First Production Rivian R1T Rolls Off Assembly Line" (https://i
+nsideevs.com/news/533085/first-rivian-r1t-assembly-line/). Inside EVs. Archived (https://web.archi
+ve.org/web/20210915214544/https://insideevs.com/news/533085/first-rivian-r1t-assembly-line/)
+from the original on September 15, 2021. Retrieved September 28, 2021.
+See also
+Notes
+References
+
+11. "2022-2024 Rivian R1T" (https://www.fueleconomy.gov/feg/PowerSearch.do?action=PowerSearch
+&year1=2022&year2=2024&cbmkRivian=Rivian&cbmcpickupTrucks=Pickup+Trucks&minmsrpsel
+=0&maxmsrpsel=0&city=0&highway=0&combined=0&YearSel=2022-2024&MakeSel=Rivian&Mar
+ClassSel=Pickup+Trucks&FuelTypeSel=&VehTypeSel=&TranySel=&DriveTypeSel=&CylindersSel
+=&MpgSel=000&sortBy=Comb&Units=&url=SearchServlet&opt=new&minmsrp=0&maxmsrp=0&m
+inmpg=0&maxmpg=0&sCharge=&tCharge=&startstop=&cylDeact=&rowLimit=50).
+www.fueleconomy.gov. Retrieved June 27, 2024.
+12. "Inside the automotive startup taking EVs off-road" (https://www.engadget.com/2018/05/21/rivian-e
+v-truck-suv-detroit/). Engadget. May 21, 2018. Archived (https://web.archive.org/web/2018082106
+2642/https://www.engadget.com/2018/05/21/rivian-ev-truck-suv-detroit/) from the original on
+August 21, 2018. Retrieved September 28, 2021.
+13. "Rivian releases debut video of R1T Electric Adventure Vehicle" (https://media.rivian.com/rivian-rel
+eases-debut-video-of-r1t-electric-adventure-vehicletm/). Rivian (Press release). Archived (https://w
+eb.archive.org/web/20191205132404/https://media.rivian.com/rivian-releases-debut-video-of-r1t-el
+ectric-adventure-vehicletm/) from the original on December 5, 2019. Retrieved November 15,
+2018.
+14. Lin, Kelly (September 10, 2021). "2022 Rivian R1Tk" (https://www.motortrend.com/cars/rivian/r1t/).
+Motor Trend. Archived (https://web.archive.org/web/20210913204921/https://www.motortrend.co
+m/cars/rivian/r1t/) from the original on September 13, 2021. Retrieved September 13, 2021.
+15. Denham, Ryan (December 12, 2017). "Investor Joins Rivian As Electric Automaker Staffs Up" (htt
+ps://www.wglt.org/post/investor-joins-rivian-electric-automaker-staffs). www.wglt.org. Archived (htt
+ps://web.archive.org/web/20190418053224/https://www.wglt.org/post/investor-joins-rivian-electric-
+automaker-staffs) from the original on April 18, 2019. Retrieved April 18, 2019.
+16. "2023 Rivian R1T Review, Pricing, and Specs" (https://evlegacy.com/2023-rivian-r1t/). EvLegacy.
+17. Buedel, Matt. "Rivian in Normal plans November debut for electric off-road vehicles" (https://www.
+pjstar.com/news/20180522/rivian-in-normal-plans-november-debut-for-electric-off-road-vehicles).
+Journal Star. Archived (https://web.archive.org/web/20190418053216/https://www.pjstar.com/new
+s/20180522/rivian-in-normal-plans-november-debut-for-electric-off-road-vehicles) from the original
+on April 18, 2019. Retrieved April 18, 2019.
+18. "Pininfarina's PF1 super-SUV to use Rivian tech" (https://www.autocarindia.com/car-news/pininfari
+nas-pf1-super-suv-to-use-rivian-tech-410688). Autocar India. December 7, 2018. Archived (https://
+web.archive.org/web/20181217062643/https://www.autocarindia.com/car-news/pininfarinas-pf1-su
+per-suv-to-use-rivian-tech-410688) from the original on December 17, 2018. Retrieved
+December 16, 2018.
+19. Foldy, Ben (November 1, 2021). "EV Startups Lucid and Rivian Deliver First Models to Customers"
+(https://www.wsj.com/articles/ev-startups-lucid-and-rivian-deliver-first-models-to-customers-11635
+759002). Wall Street Journal. ISSN 0099-9660 (https://search.worldcat.org/issn/0099-9660).
+Retrieved November 1, 2021.
+20. Sorokanich, Bob (September 28, 2021). "The Rivian R1T Proves That the Perfect Off-Roader Is
+Electric" (https://www.roadandtrack.com/reviews/a37764868/the-rivian-r1t-proves-that-the-perfect-
+off-roader-is-electric/). Road & Track. Archived (https://web.archive.org/web/20210928213735/http
+s://www.roadandtrack.com/reviews/a37764868/the-rivian-r1t-proves-that-the-perfect-off-roader-is-
+electric/) from the original on September 28, 2021. Retrieved September 29, 2021.
+21. Priddle, Alisa (September 28, 2021). "2022 Rivian R1T Second Drive: A More Production-Ready
+Example Only Hardens Our Opinions" (https://www.motortrend.com/reviews/2022-rivian-r1t-electri
+c-pickup-truck-second-drive-review/). Motor Trend. Archived (https://web.archive.org/web/2021092
+8181656/https://www.motortrend.com/reviews/2022-rivian-r1t-electric-pickup-truck-second-drive-re
+view/) from the original on September 28, 2021. Retrieved September 29, 2021.
+
+22. Gitlin, Jonathan (September 28, 2021). "To the mountain and back: Rivian's electric truck and its
+314-mile range" (https://arstechnica.com/cars/2021/09/rivians-67-500-314-mile-electric-adventure-
+truck-put-to-the-test/). Ars Technica. Archived (https://web.archive.org/web/20210929130825/http
+s://arstechnica.com/cars/2021/09/rivians-67-500-314-mile-electric-adventure-truck-put-to-the-test/)
+from the original on September 29, 2021. Retrieved September 30, 2021.
+23. Moloughney, Tom (September 28, 2021). "2022 Rivian R1T First Drive Review: Electric Off-Road
+Dominance" (https://insideevs.com/reviews/536129/2022-rivian-r1t-first-drive-review/). InsideEVs.
+Archived (https://web.archive.org/web/20211005032745/https://insideevs.com/reviews/536129/202
+2-rivian-r1t-first-drive-review/) from the original on October 5, 2021. Retrieved October 5, 2021.
+24. Mihalascu, Dan (February 24, 2023). "Rivian Starts Production Of Enduro Motors For Dual-Motor
+AWD Models" (https://insideevs.com/news/654215/rivian-starts-production-enduro-motors-for-dual
+-motor-awd-models/). Inside EVs. Retrieved May 26, 2023.
+25. Iliff, Laurence (April 14, 2023). "Rivian shifts to in-house motors to boost production" (https://www.
+autonews.com/manufacturing/rivian-will-speed-factory-flow-making-its-own-motors). Automotive
+News. Retrieved May 30, 2023.
+26. Gold, Aaron (August 31, 2021). "The 2022 Rivian R1T Is the Most Remarkable Pickup We've Ever
+Driven" (https://www.motortrend.com/reviews/2022-rivian-r1t-electric-pickup-truck-first-drive-revie
+w/). MotorTrend. Archived (https://web.archive.org/web/20210915222549/https://www.motortrend.c
+om/reviews/2022-rivian-r1t-electric-pickup-truck-first-drive-review/) from the original on September
+15, 2021. Retrieved September 13, 2021.
+27. "Exclusive: We Drive the Rivian R1T Off-Road Across America, Part 2" (https://www.motortrend.co
+m/features/2022-rivian-r1t-exclusive-drive-review-trans-atlantic-trail-off-road-part-2/). Motor Trend.
+September 13, 2021. Archived (https://web.archive.org/web/20210924004539/https://www.motortr
+end.com/features/2022-rivian-r1t-exclusive-drive-review-trans-atlantic-trail-off-road-part-2/) from
+the original on September 24, 2021. Retrieved October 11, 2021.
+28. Golson, Daniel (March 1, 2022). "Rivian Launches 600-HP Dual-Motor R1S and R1T, Raises
+Quad-Motor Pricing" (https://www.cnet.com/roadshow/news/rivian-dual-motor-r1s-r1t-launch-quad-
+motor-price-increase/). Road/Show. CNet. Retrieved May 26, 2023.
+29. "Rivian Drive Systems, Decoded - Rivian Stories" (https://stories.rivian.com/difference-between-r1
+-drive-systems).
+30. Loveday, Steven (December 21, 2022). "Rivian Removes Variant Of Its R1T For 2023, Provides
+Other Updates" (https://insideevs.com/news/627793/rivian-r1t-r1s-no-quad-motor-max-pack-202
+3/). Inside EVs. Retrieved May 26, 2023.
+31. Bell, Sebastien (April 14, 2023). "Rivian Is Making Its Own New Motors To Speed Up Production
+And Reduce Delays" (https://www.carscoops.com/2023/04/rivian-is-making-its-own-new-motors-to
+-speed-up-production-and-reduce-delays/). CarScoops. Retrieved May 30, 2023.
+32. Shakir, Umar (April 7, 2023). "Rivian's new 'Performance' powertrain lets R1T reservation holders
+keep their big battery" (https://www.theverge.com/2023/4/7/23673961/rivian-performance-dual-mot
+or-availability-max-pack-battery). The Verge. Retrieved May 26, 2023.
+33. Evans, Scott; Walker, William (photographer) (July 13, 2023). "2023 Rivian R1T Dual-Motor
+Performance First Test: It's the Same Picture" (https://www.motortrend.com/reviews/2023-rivian-r1
+t-dual-motor-performance-first-test-review/). Motor Trend. Retrieved July 14, 2023.
+34. "First Customer Dual-Motor R1T rolls off the line" (https://stories.rivian.com/dual-motor-r1t-start-of-
+production). Rivian Automotive. May 25, 2023. Retrieved May 26, 2023.
+35. "Rivian drive systems, decoded" (https://stories.rivian.com/difference-between-r1-drive-systems).
+Rivian Automotive. December 22, 2022. Retrieved August 16, 2023.
+36. Banner, Justin (March 2, 2023). "Rivian R1S Gets R1T's Dual-Motor, Max Pack Configuration and
+Nearly Matches Its Big Range" (https://www.motortrend.com/news/rivian-r1s-electric-suv-will-get-
+max-pack-battery-dual-motor-awd/). Motor Trend. Retrieved May 23, 2023.
+37. "Rivian R1T Vehicle Studio" (https://rivian.com/vehicle-studio/r1t). Rivian Automotive. Retrieved
+October 3, 2023.
+
+38. Dnistran, Iulian (April 8, 2023). "Rivian Adds R1T Performance Dual-Motor Option, Details Max
+Pack Battery Ranges" (https://insideevs.com/news/661401/rivian-r1t-performance-dual-motor-max
+-pack-range/). Inside EVs. Retrieved May 26, 2023.
+39. Rimac. "Rivian R1S Specifications" (https://rivian.com/r1t). Retrieved December 12, 2023.
+40. "Rivian Support - Support Center - Rivian" (https://rivian.com/en-CA/support/article/what-is-the-us
+able-kwh-capacity-of-your-battery-packs). rivian.com.
+41. "Rivians will be able to charge each other, auxiliary battery packs confirmed" (https://www.motorau
+thority.com/news/1123515_rivians-will-be-able-to-charge-each-other-auxiliary-battery-packs-confir
+med). Motor Authority. September 17, 2021. Archived (https://web.archive.org/web/202109170214
+51/https://www.motorauthority.com/news/1123515_rivians-will-be-able-to-charge-each-other-auxili
+ary-battery-packs-confirmed) from the original on September 17, 2021. Retrieved September 17,
+2021.
+42. Weintraub, Seth (September 28, 2021). "Rivian R1T first drive: Easily the best pickup I've ever
+driven, both off road and on" (https://electrek.co/2021/09/28/rivian-r1t-first-drive-easily-the-best-pic
+kup-ive-ever-driven-both-off-road-and-on/). Electrek. Archived (https://web.archive.org/web/20210
+928211143/https://electrek.co/2021/09/28/rivian-r1t-first-drive-easily-the-best-pickup-ive-ever-drive
+n-both-off-road-and-on/) from the original on September 28, 2021. Retrieved September 29, 2021.
+43. Gilboy, James (September 28, 2021). "2022 Rivian R1T First Drive Review: The Electric Pickup
+Revolution Is Real, and It's Here" (https://www.thedrive.com/new-cars/42512/2022-rivian-r1t-first-d
+rive-review-the-electric-pickup-revolution-is-real-and-its-here). The Drive. Archived (https://web.arc
+hive.org/web/20210930173842/https://www.thedrive.com/new-cars/42512/2022-rivian-r1t-first-driv
+e-review-the-electric-pickup-revolution-is-real-and-its-here) from the original on September 30,
+2021. Retrieved October 1, 2021.
+44. Kolodny, Lora (March 10, 2022). "Rivian will follow Tesla and change the type of battery cells it
+uses in standard packs" (https://www.cnbc.com/2022/03/10/rivian-changing-battery-cells-to-lfp-foll
+owing-tesla-and-high-nickel.html). CNBC. Retrieved May 26, 2023.
+45. Holderith, Peter (April 6, 2023). "Rivian Battery Switch Could Increase Production but Lower
+Range" (https://www.thedrive.com/news/rivian-battery-switch-could-increase-production-but-lower-
+range). The Drive. Retrieved May 26, 2023.
+46. Fuel Economy Guide, Model Year 2022 (https://www.fueleconomy.gov/feg/pdfs/guides/FEG2022.p
+df) (PDF) (Report). United States Environmental Protection Agency. 2021. p. 9;25. Retrieved
+December 13, 2026.
+47. "2022 Rivian R1T Review, Pricing, and Specs" (https://www.caranddriver.com/rivian/r1t). Car and
+Driver. March 3, 2022. Retrieved June 16, 2022.
+48. Denham, Ryan. "Rivian Reveals 'Skateboard' Chassis At Michigan Conference" (https://www.wglt.
+org/post/rivian-reveals-Skateboard-chassis-michigan-conference). WGLT.org. Archived (https://we
+b.archive.org/web/20190418053225/https://www.wglt.org/post/rivian-reveals-Skateboard-chassis-
+michigan-conference) from the original on April 18, 2019. Retrieved April 18, 2019.
+49. Proeber, David (October 31, 2021). "Inside Rivian's test drive operation in Normal" (https://pantagr
+aph.com/business/inside-rivians-test-drive-operation-in-normal/collection_b01efe1d-4372-54b6-a0
+6e-6eb6637b473b.html#15). The Pantagraph. Retrieved January 2, 2025.
+50. "Electric-Truck Maker Rivian Raises $1.3 Billion in New Funding" (https://www.bloomberg.com/ne
+ws/articles/2019-12-23/electric-truck-maker-rivian-raises-1-3-billion-led-by-t-rowe). Bloomberg
+News. December 23, 2019. Archived (https://web.archive.org/web/20191224142815/https://www.bl
+oomberg.com/news/articles/2019-12-23/electric-truck-maker-rivian-raises-1-3-billion-led-by-t-rowe)
+from the original on December 24, 2019. Retrieved December 24, 2019.
+51. "2022 Rivian R1T (Launch Edition (135 kWh)) Specs" (https://www.motormatchup.com/catalog/Riv
+ian/R1T/2022/Launch-Edition-(135-kWh)). Motor Matchup. Retrieved April 18, 2022.
+
+52. "Rivian patents another maneuverability trick enabled by quad-motor layout" (https://www.greenca
+rreports.com/news/1132844_rivian-patents-another-maneuverability-trick-enabled-by-quad-motor-l
+ayout). Green Car Reports. July 9, 2021. Archived (https://web.archive.org/web/20210807155553/
+https://www.greencarreports.com/news/1132844_rivian-patents-another-maneuverability-trick-ena
+bled-by-quad-motor-layout) from the original on August 7, 2021. Retrieved August 7, 2021.
+53. Iliff, Laurence (June 1, 2023). "Rivian cancels 'tank turn' feature to prevent trail abuse" (https://ww
+w.autonews.com/design/why-rivian-canceled-highly-touted-tank-turn-feature). Automotive News.
+Retrieved June 2, 2023.
+54. "Here Are All The Electric Pickup Trucks Arriving In 2022 And Beyond" (https://www.rategenius.co
+m/electric-pickup-trucks-2022). RateGenius. March 18, 2022. Retrieved June 16, 2022.
+55. Lingeman, Jake (September 28, 2021). "2022 Rivian R1T Truck: Review, Trims, Specs, Price,
+New Interior Features, Exterior Design, and Specifications" (https://carbuzz.com/cars/rivian/r1t).
+CarBuzz. Retrieved October 3, 2021.
+56. Palmer, Zac (May 11, 2021). "Rivian details R1T storage options and dives into the truck's specs"
+(https://www.autoblog.com/2021/05/11/rivian-r1t-storage-solutions). Archived (https://web.archive.
+org/web/20210618192008/https://www.autoblog.com/2021/05/11/rivian-r1t-storage-solutions/) from
+the original on June 18, 2021. Retrieved September 24, 2021.
+57. Cauthier, Michael (September 18, 2020). "Rivian R1T Can Tow Up To 11,000 Lbs, But It Will Cut
+The Range In Half" (https://www.carscoops.com/2020/09/rivian-r1t-can-tow-up-to-11000-lbs-but-it-
+will-cut-the-range-in-half/). CarScoops. Archived (https://web.archive.org/web/20201212221631/htt
+ps://www.carscoops.com/2020/09/rivian-r1t-can-tow-up-to-11000-lbs-but-it-will-cut-the-range-in-hal
+f/) from the original on December 12, 2020. Retrieved September 28, 2021.
+58. "2022 Rivian R1T Review, Pricing, and Specs" (https://www.caranddriver.com/rivian/r1t/specs).
+Car and Driver. March 3, 2022. Retrieved June 16, 2022.
+59. Blanco, Sebastian (July 6, 2021). "Rivian Cooks Up a Built-In Camp Kitchen for Its R1T Electric
+Pickup" (https://www.caranddriver.com/news/a36920073/rivian-r1t-electric-pickup-camp-kitchen-sp
+ecs/). Car and Driver. Archived (https://web.archive.org/web/20210716180154/https://www.carand
+driver.com/news/a36920073/rivian-r1t-electric-pickup-camp-kitchen-specs/) from the original on
+July 16, 2021. Retrieved August 18, 2021.
+60. "Rivian" (https://web.archive.org/web/20211223022126/https://rivian.com/support/article/what-is-th
+e-water-fording-height). December 23, 2021. Archived from the original (https://rivian.com/support/
+article/what-is-the-water-fording-height) on December 23, 2021. Retrieved December 23, 2021.
+61. "R1T - Rivian" (https://web.archive.org/web/20211223023925/https://rivian.com/r1t). December 23,
+2021. Archived from the original (https://rivian.com/r1t) on December 23, 2021. Retrieved
+December 23, 2021.
+62. "Rivian Wheel and Tire Options Revealed - Rivian Stories" (https://web.archive.org/web/20210928
+204614/https://rivianstories.com/rivian-wheel-and-tire-options-revealed/). September 28, 2021.
+Archived from the original (https://rivianstories.com/rivian-wheel-and-tire-options-revealed/) on
+September 28, 2021. Retrieved December 23, 2021.
+63. "Rivian Really Wants Owners To Drive In The Sand" (https://carbuzz.com/news/rivian-really-wants
+-owners-to-drive-in-the-sand). CarBuzz. June 3, 2022. Retrieved June 30, 2022.
+64. Amariei, Florin (April 7, 2022). "Latest Rivian App Update Confirms the Winch, It's an Optional
+Extra" (https://www.autoevolution.com/news/latest-rivian-app-update-confirms-the-winch-it-s-an-op
+tional-extra-185910.html). autoevolution. Retrieved June 30, 2022.
+65. "R1T - Rivian" (https://rivian.com/r1t). rivian.com. Retrieved June 16, 2022.
+66. Gastelu, Gary (October 6, 2021). "Elon Musk laughs at Rivian's 'autonomous' driving feature" (http
+s://www.foxbusiness.com/lifestyle/elon-musk-laughs-rivians-autonomous-driving-feature).
+FOXBusiness. Retrieved June 16, 2022.
+67. "Rivian is making its hands-free driver assistance system standard in 'every vehicle' it builds" (http
+s://techcrunch.com/2020/11/11/rivian-is-making-its-hands-free-driver-assistance-system-standard-i
+n-every-vehicle-it-builds/). TechCrunch. Retrieved June 16, 2022.
+
+68. "Rivian Driver+ Vs Ford BlueCruise Vs Tesla AutoPilot - Car, Truck And Vehicle How To Guides -
+Vehicle Freak" (https://vehiclefreak.com/rivian-driver-vs-ford-bluecruise-vs-tesla-autopilot/).
+December 15, 2021. Retrieved June 16, 2022.
+69. Shaw, Kristin (August 6, 2024). "How Rivian reduced electrical wiring by 1.6 miles and 44 pounds"
+(https://www.popsci.com/technology/rivian-zonal-electrical-architecture/). Popular Science.
+Retrieved August 8, 2024.
+70. Evans, Scott (December 13, 2021). "The Rivian R1T Is the 2022 MotorTrend Truck of the Year" (ht
+tps://www.motortrend.com/news/rivian-r1t-2022-truck-of-the-year/). Motor Trend. Retrieved
+December 13, 2021.
+71. "Strong back seat protection boosts Rivian R1T to Top Safety Pick+" (https://www.iihs.org/news/de
+tail/strong-back-seat-protection-boosts-rivian-r1t-to-top-safety-pick-). IIHS-HLDI crash testing and
+highway safety. April 2, 2024. Retrieved July 11, 2024.
+72. "2022 Rivian R1T Crew cab pickup" (https://www.iihs.org/ratings/vehicle/rivian/r1t-crew-cab-picku
+p/2022). IIHS-HLDI crash testing and highway safety. Retrieved February 23, 2025.
+73. "2024 Rivian R1T Crew cab pickup" (https://www.iihs.org/ratings/vehicle/rivian/r1t-crew-cab-picku
+p/2024). IIHS-HLDI crash testing and highway safety. Retrieved July 11, 2024.
+74. "Rivian R1T U.S Sales Data & Charts" (https://www.goodcarbadcar.net/rivian-r1t-sales-figures/).
+Good Car Bad Car. July 4, 2024.
+Official website (https://rivian.com/r1t)
+Retrieved from "https://en.wikipedia.org/w/index.php?title=Rivian_R1T&oldid=1381285354"
+External links

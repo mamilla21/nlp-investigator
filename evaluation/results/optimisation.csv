@@ -1,0 +1,39 @@
+build_s,experiment,ms_per_query,overlap_with_exact,recall,setting
+,depth/mode MiniLM,45.9,,0.206,bm25 k=1
+,depth/mode MiniLM,37.6,,0.382,bm25 k=3
+,depth/mode MiniLM,30.8,,0.382,bm25 k=5
+,depth/mode MiniLM,25.4,,0.588,bm25 k=10
+,depth/mode MiniLM,30.0,,0.824,bm25 k=20
+,depth/mode MiniLM,32.3,,0.059,dense k=1
+,depth/mode MiniLM,22.3,,0.118,dense k=3
+,depth/mode MiniLM,20.1,,0.206,dense k=5
+,depth/mode MiniLM,21.4,,0.294,dense k=10
+,depth/mode MiniLM,20.0,,0.412,dense k=20
+,depth/mode MiniLM,71.8,,0.088,hybrid k=1
+,depth/mode MiniLM,71.5,,0.382,hybrid k=3
+,depth/mode MiniLM,72.9,,0.529,hybrid k=5
+,depth/mode MiniLM,73.0,,0.618,hybrid k=10
+,depth/mode MiniLM,74.8,,0.735,hybrid k=20
+,depth/mode MiniLM,84.9,,0.471,router k=1
+,depth/mode MiniLM,68.3,,0.647,router k=3
+,depth/mode MiniLM,71.1,,0.735,router k=5
+,depth/mode MiniLM,77.2,,0.824,router k=10
+,depth/mode MiniLM,75.5,,0.824,router k=20
+0.0,index type,0.972,1.0,0.294,Flat (exact)
+1.2,index type,0.223,1.0,0.294,HNSW M=32 ef=64
+0.2,index type,0.202,0.982,0.353,IVF nlist=128 nprobe=8
+,depth/mode bge-small,41.1,,0.118,dense k=1
+,depth/mode bge-small,37.4,,0.206,dense k=3
+,depth/mode bge-small,38.0,,0.324,dense k=5
+,depth/mode bge-small,39.3,,0.382,dense k=10
+,depth/mode bge-small,39.9,,0.618,dense k=20
+,depth/mode bge-small,102.4,,0.382,hybrid k=1
+,depth/mode bge-small,86.4,,0.441,hybrid k=3
+,depth/mode bge-small,90.6,,0.441,hybrid k=5
+,depth/mode bge-small,91.3,,0.588,hybrid k=10
+,depth/mode bge-small,74.8,,0.794,hybrid k=20
+,depth/mode bge-small,71.2,,0.5,router k=1
+,depth/mode bge-small,74.9,,0.618,router k=3
+,depth/mode bge-small,106.0,,0.706,router k=5
+,depth/mode bge-small,118.2,,0.735,router k=10
+,depth/mode bge-small,140.1,,0.824,router k=20

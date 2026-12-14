@@ -1,0 +1,586 @@
+
+
+######## Tesla | chief executive officer appointed
+
+--- 10-K_2026-01-29_000162828026003952::0523  [Tesla, annual_report, period FY2025]  score 20.5
+Tesla, Inc.
+Date: January 28, 2026
+/s/ Elon Musk
+Elon Musk
+Chief Executive Officer
+(Principal Executive Officer)
+Pursuant to the requirements of the Securities Exchange Act of 1934, this report has been signed below by the following persons on behalf of the registrant and in the capacities and on the dates indicated.
+Signature | Title | Date
+/s/ Elon Musk | Chief Executive Officer and Director (Principal Executive Officer) | January 28, 2026
+Elon Musk
+/s/ Vaibhav Taneja | Chief Financial Officer (Principal Financial Officer and Principal Accounting Officer) | January 28, 2026
+Vaibhav Taneja
+/s/ Robyn Denholm | Director | January 28, 2026
+Robyn Denholm
+/s/ Ira Ehrenpreis | Director | January 28, 2026
+Ira Ehrenpreis
+/s/ Joseph Gebbia | Director | January 28, 2026
+Joseph Gebbia
+/s/ Jack Hartung | Director | January 28, 2026
+Jack Hartung
+/s/ James Murdoch | Director | January 28, 2026
+James Murdoch
+/s/ Kimbal Musk | Director | January 28, 2026
+Kimbal Musk
+
+--- 10-Q_2026-10-22_000162828026066775::0179  [Tesla, quarterly_report, period Q3 2026]  score 19.9
+Based on this evaluation, our Chief Executive Officer and our Chief Financial Officer concluded that, as of September 30, 2026, our disclosure controls and procedures were designed at a reasonable assurance level and were effective to provide reasonable assurance that the information we are required to disclose in reports that we file or submit under the Exchange Act is recorded, processed, summarized and reported within the time periods specified in the SEC rules and forms, and that such information is accumulated and communicated to our management, including our Chief Executive Officer and our Chief Financial Officer, as appropriate, to allow timely decisions regarding required disclosures.
+Changes in Internal Control over Financial Reporting
+
+
+######## Tesla | joint venture partnership agreement
+
+--- wiki_Tesla__Inc_::0061  [Tesla, background_article, period None]  score 11.6
+In March 2021, the outgoing CEO of Panasonic stated that the company plans to reduce its reliance on Tesla as its battery partnership evolves.
+=== Other current partners ===
+Tesla has long-term contracts in place for lithium supply. In September 2020, Tesla signed a sales agreement with Piedmont Lithium to buy high-purity lithium ore for up to ten years, specifically to supply "spodumene concentrate from Piedmont's North Carolina mineral deposit". In 2022, Tesla contracted for 110,000 tonnes of spodumene concentrate over four years from Core Lithium's lithium mine in the Northern Territory of Australia.
+Tesla also has a range of minor partnerships, for instance, working with Airbnb and hotel chains to install destination chargers at selected locations. Another minor partnership would include Tesla's partnership with insurance company, Lemonade, to launch autonomous car insurance.
+=== Former partners ===
+==== Daimler ====
+
+--- wiki_Tesla__Inc_::0065  [Tesla, background_article, period None]  score 10.1
+According to Bloomberg News, the partnership between Tesla and Toyota was "marred by clashes between engineers". Toyota engineers rejected designs that Tesla had proposed for an enclosure to protect the RAV4 EV's battery pack. Toyota took over responsibility for the enclosure's design and strengthened it. In 2014, Tesla ended up adding a titanium plate to protect the Model S sedan's battery after some debris-related crashes led to cars catching fire. On June 5, 2017, Toyota announced that it had sold all of its shares in Tesla and halted the partnership.
+==== Mobileye ====
+Initial versions of Autopilot were developed in partnership with Mobileye beginning in 2014. Mobileye ended the partnership on July 26, 2016, citing "disagreements about how the technology was deployed".
+== Lawsuits and controversies ==
+=== Failed lawsuit alleging unfair review ===
+
+
+######## Tesla | recall
+
+--- wiki_Tesla__Inc_::0099  [Tesla, background_article, period None]  score 6.1
+On December 30, 2021, Tesla announced that it was recalling more than 475,000 US model vehicles. This included 356,309 Model 3 Tesla vehicles from 2017 to 2020 due to rear-view camera issues and a further 119,009 Tesla Model S vehicles due to potential problems with the trunk or boot. The Model S recall includes vehicles manufactured between 2014 and 2021. Around 1% of recalled Model 3s may have a defective rear-view camera, and around 14% of recalled Model S may have the defect. The recall was not linked to a contemporaneous issue regarding the "Passenger Play" feature, which allowed games to be played on the touchscreen while the car is in motion. After an investigation was launched by the NHTSA covering 585,000 vehicles, Tesla agreed to make changes where the feature would be locked and unusable while the car is moving.
+
+--- wiki_Tesla__Inc_::0096  [Tesla, background_article, period None]  score 6.1
+In 2022, Tesla won S&P Global Automotive Loyalty Awards in 7 categories.
+In 2025, TIME magazine named Model S as one of the best inventions of the past 25 years, praising it as a "game-changing advance for electric vehicles".
+Motor Trend has shortlisted Cybertruck for the magazine's 2025 Truck of the Year, praising its steer-by-wire system and other tech, but criticizing "the design's many compromises".
+== Vehicle product issues ==
+=== Recalls ===
+On April 20, 2017, Tesla issued a worldwide recall of 53,000 (~70%) of the 76,000 vehicles it sold in 2016 due to faulty parking brakes which could become stuck and "prevent the vehicles from moving". On March 29, 2018, Tesla issued a worldwide recall of 123,000 Model S cars built before April 2016 due to corrosion-susceptible power steering bolts, which could fail and require the driver to use "increased force" to control the vehicle.
+
+
+######## Tesla | tariffs impact
+
+--- 10-Q_2026-04-23_000162828026026673::0116  [Tesla, quarterly_report, period Q1 2026]  score 9.4
+Changes in government and economic policies, incentives or tariffs may also impact our production, cost structure and the competitive landscape. For instance, while the final scope and application of recently announced changes in trade policy remain uncertain at this time, tariffs on imports and subsequent retaliatory tariffs could impact consumer spending and demand for durable goods and related services. Furthermore, certain provisions of the OBBBA, including the removal of tax credits for electric vehicles, may also impact consumer demand for electric vehicles in general. We will continue to adjust accordingly to such developments, and we believe our ongoing cost reduction efforts, including through production innovation, process improvements and logistics optimization, and focus on operating leverage, vertical integration and supply chain localization will continue to benefit us in relation to our competitors.
+
+--- 10-Q_2025-10-23_000162828025045968::0114  [Tesla, quarterly_report, period Q3 2025]  score 9.4
+Changes in government and economic policies, incentives or tariffs may also impact our production, cost structure and the competitive landscape. While the final scope and application of recently announced changes in trade policy remain uncertain at this time, higher tariffs on imports and subsequent retaliatory tariffs could adversely impact consumer spending and demand for durable goods and related services. Furthermore, certain provisions of the OBBBA, including the removal of tax credits for electric vehicles, may also impact consumer demand for electric vehicles in general. We will continue to adjust accordingly to such developments, and we believe our ongoing cost reduction efforts, including through production innovation, process improvements and logistics optimization, and focus on operating leverage, vertical integration and supply chain localization will continue to benefit us in relation to our competitors.
+
+
+######## Tesla | restructuring layoffs
+
+--- 10-K_2025-01-30_000162828025003063::0244  [Tesla, annual_report, period FY2024]  score 6.8
+Restructuring and Other
+Year Ended December 31, | 2024 vs. 2023 Change | 2023 vs. 2022 Change
+(Dollars in millions) | 2024 | 2023 | 2022%%
+Restructuring and other | 684 | — | 176 | 684 | Not meaningful | (176) | (100)%
+In the second quarter of 2024, we initiated and substantially completed certain restructuring actions to reduce costs and improve efficiency. As a result, we recognized $583 million of employee termination expenses in Restructuring and other in our consolidated income statement. These expenses were substantially paid with an immaterial accrual remaining in Accrued liabilities and other in our consolidated balance sheet as of December 31, 2024.
+Interest Income
+Year Ended December 31, | 2024 vs. 2023 Change | 2023 vs. 2022 Change
+(Dollars in millions) | 2024 | 2023 | 2022%%
+Interest income | 1,569 | 1,066 | 297 | 503 | 47% | 769 | 259%
+
+--- 10-K_2026-01-29_000162828026003952::0254  [Tesla, annual_report, period FY2025]  score 6.6
+Restructuring and Other
+Year Ended December 31, | 2025 vs. 2024 Change | 2024 vs. 2023 Change
+(Dollars in millions) | 2025 | 2024 | 2023%%
+Restructuring and other | 494 | 684 | — | (190) | (28)% | 684 | Not meaningful
+In the second quarter of 2024, we initiated and substantially completed certain restructuring actions to reduce costs and improve efficiency. As a result, we recognized $583 million of employee termination expenses in Restructuring and other in our consolidated statement of operations.
+In the third quarter of 2025, we initiated certain actions in order to reduce costs and improve efficiency through convergence of AI chip design efforts. As a result, we recognized $390 million of expenses within our automotive segment in the second half of 2025, related to charges for supercomputer assets, contract terminations and employee terminations.
+Interest Income
+Year Ended December 31, | 2025 vs. 2024 Change | 2024 vs. 2023 Change
+(Dollars in millions) | 2025 | 2024 | 2023%%
+
+
+######## Tesla | new plant factory production
+
+--- wiki_Tesla__Inc_::0056  [Tesla, background_article, period None]  score 19.7
+As part of the acquisition of SolarCity in 2016, Tesla gained control of Gigafactory New York in Buffalo on the site of a former Republic Steel plant. The state of New York spent cash to build and equip the factory through the Buffalo Billion program. In 2017, the factory started production of the Tesla Solar Roof, but faced multiple production challenges. Since 2020, Tesla has also assembled Superchargers in New York. The plant has been criticized for offering little economic benefit for the state funding.
+In 2018, Tesla assembled tension fabric buildings at the Fremont plant to meet production goals of 5,000 cars produced a month. The structure was assembled in two weeks and measured 53 feet high, 150 feet wide, and 900 feet long.
+
+--- wiki_Tesla__Inc_::0054  [Tesla, background_article, period None]  score 13.9
+=== North America ===
+Tesla was founded in San Carlos, California in 2003. In 2008, the company opened its first production facility at a former Chevrolet dealership in Menlo Park, California. The original Roadster was assembled inside the service bays until 2012 and used the company's showroom as a retail store. Another retail store was opened in Los Angeles the same year. In 2010, Tesla moved its corporate headquarters and opened a powertrain development facility in Palo Alto.
+Tesla's first major assembly plant occupies the former NUMMI plant in Fremont, California, known as the Tesla Fremont Factory. The factory was originally opened by General Motors in 1962, and then operated by NUMMI, a joint venture of GM and Toyota from 1984. The joint venture ended when GM entered bankruptcy in 2009. In 2010, Toyota agreed to sell the plant to Tesla at a significant discount.
+
+
+######## Tesla | competitors compete with
+
+--- 10-K_2025-01-30_000162828025003063::0056  [Tesla, annual_report, period FY2024]  score 11.9
+Solar Energy Systems
+The primary competitors to our solar energy business are the traditional local utility companies that supply energy to our potential customers. We compete with these traditional utility companies primarily based on price and the ease by which customers can switch to electricity generated by our solar energy systems. We also compete with solar energy companies that provide products and services similar to ours. Many solar energy companies only install solar energy systems, while others only provide financing for these installations. We believe we have a significant expansion opportunity with our offerings and that the regulatory environment is increasingly conducive to the adoption of renewable energy systems.
+Intellectual Property
+
+--- 10-K_2026-01-29_000162828026003952::0062  [Tesla, annual_report, period FY2025]  score 11.2
+10
+Table of Contents
+Energy Generation Systems
+The primary competitors to our energy generation business are the traditional local utility companies that supply energy to our potential customers. We compete with these traditional utility companies primarily based on price and the ease by which customers can switch to electricity generated by our energy generation systems. We also compete with solar energy companies that provide products and services similar to ours. Many solar energy companies only install solar energy systems, while others only provide financing for these installations. We believe we have a significant expansion opportunity with our offerings, including in terms of the aesthetics, superior performance and ease of installation and integration with Powerwall of our solar panels, and that the environment is increasingly conducive to the adoption of renewable energy systems.
+Intellectual Property
+
+
+######## Tesla | founded headquartered history
+
+--- 10-K_2026-01-29_000162828026003952::0193  [Tesla, annual_report, period FY2025]  score 6.8
+ITEM 2. PROPERTIES
+We are headquartered in Austin, Texas. Our principal facilities include a large number of properties in North America, Europe and Asia utilized for manufacturing and assembly, warehousing, engineering, retail and service locations, Supercharger sites and administrative and sales offices. Our facilities are used to support both of our reporting segments, and are suitable and adequate for the conduct of our business. We generally lease such facilities with the primary exception of some manufacturing facilities. The following table sets forth the location of our primary owned and leased manufacturing facilities.
+Primary Manufacturing Facilities | Location | Owned or Leased
+Gigafactory Texas | Austin, Texas | Owned
+Fremont Factory | Fremont, California | Owned
+Gigafactory Nevada | Sparks, Nevada | Owned
+Gigafactory Berlin-Brandenburg | Grunheide, Germany | Owned
+Gigafactory Shanghai | Shanghai, China | *
+Megafactory Shanghai | Shanghai, China | *
+
+--- 10-K_2025-01-30_000162828025003063::0192  [Tesla, annual_report, period FY2024]  score 6.8
+ITEM 2. PROPERTIES
+We are headquartered in Austin, Texas. Our principal facilities include a large number of properties in North America, Europe and Asia utilized for manufacturing and assembly, warehousing, engineering, retail and service locations, Supercharger sites and administrative and sales offices. Our facilities are used to support both of our reporting segments, and are suitable and adequate for the conduct of our business. We generally lease such facilities with the primary exception of some manufacturing facilities. The following table sets forth the location of our primary owned and leased manufacturing facilities.
+Primary Manufacturing Facilities | Location | Owned or Leased
+Gigafactory Texas | Austin, Texas | Owned
+Fremont Factory | Fremont, California | Owned
+Gigafactory Nevada | Sparks, Nevada | Owned
+Gigafactory Berlin-Brandenburg | Grunheide, Germany | Owned
+Gigafactory Shanghai | Shanghai, China | *
+Megafactory Shanghai | Shanghai, China | *
+
+
+######## Ford | chief executive officer appointed
+
+--- wiki_Ford_Motor_Company::0009  [Ford, background_article, period None]  score 23.2
+=== 21st century ===
+William Clay Ford Jr., the great-grandson of Henry Ford (better known as "Bill"), was appointed executive chairman in 1998, and also became chief executive officer of the company in 2001, with the departure of Jacques Nasser, becoming the first member of the Ford family to head the company since the retirement of his uncle, Henry Ford II, in 1982. Ford sold motorsport engineering company Cosworth to Gerald Forsythe and Kevin Kalkhoven in 2004, the start of a decrease in Ford's motorsport involvement. Upon the retirement of president and chief operations officer Jim Padilla in April 2006, Bill Ford assumed his roles as well. Five months later, in September, Ford named Alan Mulally as president and CEO, with Ford continuing as executive chairman.
+
+--- 10-K_2025-02-06_000003799625000013::0265  [Ford, annual_report, period FY2024]  score 22.7
+ITEM 4. Mine Safety Disclosures.
+Not applicable.
+37
+ITEM 4A. Information About Our Executive Officers.
+Our executive officers are as follows, along with each executive officer’s position and age at February 1, 2025:
+Name | Position | Position Held Since | Age
+William Clay Ford, Jr. (a) | Executive Chair and Chair of the Board | September 2006 | 67
+James D. Farley, Jr. (b) | President and Chief Executive Officer | October 2020 | 62
+John Lawler (c) | Vice Chair and Chief Financial Officer | October 2020 | 58
+Ashwani (“Kumar”) Galhotra | Chief Operating Officer | October 2023 | 59
+Michael Amend | Chief Enterprise Technology Officer | September 2021 | 47
+Steven P. Croley | Chief Policy Officer and General Counsel | July 2021 | 59
+J. Doug Field | Chief EV, Digital, and Design Officer | October 2023 | 59
+Andrew Frick | President, Ford Blue and Ford Customer Service Division | October 2023 | 51
+Marin Gjaja | Chief Operating Officer, Ford Model e | September 2023 | 55
+
+
+######## Ford | joint venture partnership agreement
+
+--- 10-K_2026-02-11_000003799626000015::0251  [Ford, annual_report, period FY2025]  score 15.3
+•AutoAlliance (Thailand) Co., Ltd. (“AAT”) — a 50/50 joint venture between Ford and Mazda that owns and operates a manufacturing plant in Rayong, Thailand. AAT produces Ford and Mazda products for domestic and export sales.
+•BlueOval SK, LLC (“BOSK”) — a 50/50 joint venture among Ford, SK On Co., Ltd. (“SK On”), and SK Battery America, Inc. (“SKBA,” a wholly owned subsidiary of SK On) formed to build and operate an EV battery plant in Tennessee and two EV battery plants in Kentucky to supply batteries to Ford and Ford affiliates. On December 9, 2025, Ford, SK On, SKBA and BOSK entered into a Joint Venture Disposition Agreement, pursuant to which Ford’s membership interest in BOSK will be redeemed and a Ford subsidiary will receive the two BOSK plants and related assets in Kentucky and will assume the related liabilities. Closing on the transactions contemplated by the Joint Venture Disposition Agreement is expected in the first half of 2026.
+
+--- 10-Q_2026-10-29_000003799626000191::0063  [Ford, quarterly_report, period Q3 2026]  score 14.0
+FORD MOTOR COMPANY AND SUBSIDIARIES
+NOTES TO THE FINANCIAL STATEMENTS
+NOTE 12. DEBT (Continued)
+U.S. Department of Energy Loan
+In May 2026, we and the U.S. Department of Energy (“DOE”) entered into a Loan Arrangement and Reimbursement Agreement (the “Ford DOE Loan Agreement”), and we assumed from BlueOval SK, LLC (“BOSK”), our former joint venture, all obligations under a $3.8 billion promissory note payable to the DOE for advances previously made to BOSK. The advances were made for the construction of one of two plants in Kentucky that we acquired from BOSK upon the closing of the BOSK Joint Venture Disposition Agreement (“JVDA”). See Note 16 for more information on the BOSK JVDA. The two Kentucky plants we acquired from BOSK are subject to existing liens in favor of the DOE.
+
+
+######## Ford | recall
+
+--- 10-K_2026-02-11_000003799626000015::0117  [Ford, annual_report, period FY2025]  score 8.3
+Ford’s products have been and could continue to be affected by defects that result in recall campaigns, increased warranty costs, or delays in new model launches, and the time it takes to improve the quality of our products and services and reduce the costs associated therewith could continue to have an adverse effect on our business. Government safety standards require manufacturers to remedy defects related to vehicle safety through safety recall campaigns, and a manufacturer is obligated to recall vehicles if it determines that the vehicles do not comply with a safety standard. We may also be obligated to remedy defects or potentially recall our products due to defective components provided to us by our suppliers, arising from their quality issues or otherwise.
+
+--- 10-K_2025-02-06_000003799625000013::0118  [Ford, annual_report, period FY2024]  score 8.0
+Should NHTSA determine that these inflators contain a safety defect, Ford and other manufacturers could potentially face significant incremental recall costs. Further, to the extent recall and customer satisfaction actions relate to defective components we receive from suppliers, our ability to recover from the suppliers may be limited by the suppliers’ financial condition.
+
+
+######## Ford | tariffs impact
+
+--- 10-K_2025-02-06_000003799625000013::0169  [Ford, annual_report, period FY2024]  score 10.5
+Further, any additional tariffs in the United States or retaliatory tariffs imposed by other governments would exacerbate the impact.
+
+--- 10-Q_2025-10-24_000003799625000186::0128  [Ford, quarterly_report, period Q3 2025]  score 8.9
+Although there is uncertainty regarding the application, scope, duration, and timing for implementation of tariffs (including related offsets), those that have been implemented and any additional tariffs or other measures that are implemented in the United States and retaliatory tariffs or other measures or restrictions that are implemented by other governments and the potential related market impacts, should they be sustained for an extended period of time, would have a significant adverse effect, including both operationally and financially, on the overall automotive industry, Ford, and our supply chain in 2025 and beyond.
+For additional information regarding the impact and potential impact of trade policy and tariffs on our business, see the Outlook section on page 56 of this 10-Q Report and Item 1A. Risk Factors in our 2024 Form 10-K Report as updated by Item 1A. Risk Factors in our Quarterly Report on Form 10-Q for the period ended March 31, 2025.
+35
+
+
+######## Ford | restructuring layoffs
+
+--- wiki_Ford_Motor_Company::0023  [Ford, background_article, period None]  score 10.0
+In March 2022, Ford announced that it would restructure the company into three separate divisions. Ford Model E is to focus on electric vehicles; Ford Blue is to focus on internal combustion vehicles; and the existing commercial division is to be rebranded as Ford Pro, to focus on vehicle distribution and service. In August 2022, Ford announced it planned layoffs of roughly 3,000 employees and contract workers, confirming earlier reporting. The cuts would mostly affect divisions in the US, Canada, and India, which Jim Farley said would allow the company to prepare for the future of electric, software-heavy vehicles.
+
+--- 10-K_2026-02-11_000003799626000015::0339  [Ford, annual_report, period FY2025]  score 6.3
+2023 | 2024
+Restructuring (by Geography)
+Europe | (978) | (716)
+North America Hourly Buyouts | — | (260)
+China | (958) | (16)
+Other (a) | (87) | —
+Subtotal Restructuring | (2,023) | (992)
+Other Items
+All-electric three-row SUV program cancellation and resulting actions | — | (1,200)
+Transit Connect customs matter | (396) | —
+Extended Oakville Assembly Plant changeover | — | (181)
+EV program dispute | (143) | 19
+Other (including gains/(losses) on investments) | (188) | 22
+Subtotal Other Items | (727) | (1,340)
+Pension and OPEB Gain/(Loss)
+Pension and OPEB remeasurement | (2,058) | 687
+Pension settlements, curtailments, and separations costs | (339) | (215)
+Subtotal Pension and OPEB Gain/(Loss) | (2,397) | 472
+Total EBIT Special Items | (5,147) | (1,860)
+Provision for/(Benefit from) tax special items (b) | (1,273) | (323)
+__________
+(a)2023 includes $28 million related to restructuring charges in India and $41 million in North America.
+
+
+######## Ford | new plant factory production
+
+--- wiki_Ford_Motor_Company::0028  [Ford, background_article, period None]  score 14.7
+In July 2026, amid the Dieselgate scandal, British courts dismissed the allegations against five manufacturers, including Ford, ruling in their favor.
+On December 1, 2026, Ford announced that it would end vehicle production at its Cologne Niehl plant in Germany in June 2028, affecting about 2,300 jobs and resulting in special charges of up to $2.2 billion. The company cited high costs and competition from Chinese manufacturers. Parts production at the site will continue, and Ford will keep its engineering, parts, sales and marketing operations at its Merkenich campus in Cologne. The move follows the end of vehicle production at Ford's other German plant, in Saarlouis, in 2025. Ford said it planned to launch five new passenger vehicles in Europe by 2029, including two small electric cars to be built at a Renault factory in France.
+=== Logo history ===
+== Corporate affairs ==
+=== Business trends ===
+
+--- wiki_Ford_Motor_Company::0093  [Ford, background_article, period None]  score 14.1
+==== 2025 investment ====
+In August 2025, Ford announced that it was investing almost $5 billion to produce lower-cost EV products. $2 billion will be directed towards its Louisville factory to develop lower-cost electric vehicle components as well as a new "assembly tree" manufacturing process. Rather than one long conveyor, three subassembly lines will operate simultaneously and then converge together. The first vehicle from the Louisville factory is set to launch in 2027 and will be a medium, four-door pickup truck at a starting price of $30,000. The Louisville location will also stop production of the Ford Escape and Lincoln Corsair by 2026. Meanwhile, $3 billion is intended to build a new battery plant in Michigan. The announcement follows Ford's electric vehicle division losing $12 billion over the last two and a half years, including $2.2 billion in the first half of 2025. Low utilization of the battery factories motivated Ford to create a new division for containerized grid batteries in 2026.
+
+
+######## Ford | competitors compete with
+
+--- 10-K_2026-02-11_000003799626000015::0182  [Ford, annual_report, period FY2025]  score 10.2
+Traditional competitors are expanding their offerings, and new types of competitors (particularly in our areas of strength, e.g., pickup trucks, utilities, and commercial vehicles) that may possess superior technology, may have business models with certain aspects that are more efficient, are not subject to the same level of fixed costs as us, and/or have the support of domestic government mandates that advantage them and hinder our ability to compete, are entering the market. For example, Chinese electrified vehicle producers are exporting their products to some key markets in which we operate. This level of competition necessitates that we invest in and integrate emerging technologies into our business and increases the importance of our ability to anticipate, develop, and deliver products and services that customers desire on a timely basis, in quantities in line with demand, with the quality they expect, and at costs low enough to be profitable.
+
+--- wiki_Ford_Motor_Company::0005  [Ford, background_article, period None]  score 7.5
+In an attempt to compete with General Motors' mid-priced Pontiac, Oldsmobile, and Buick, Ford created the Mercury in 1939 as a higher-priced companion car to Ford. Henry Ford purchased the Lincoln Motor Company in 1922, in order to compete with such brands as Cadillac and Packard for the luxury segment of the automobile market.
+In 1929, Ford was contracted by the government of the Soviet Union to set up the Gorky Automobile Plant in Russia initially producing Ford Model A and AAs, thereby playing an important role in the industrialization of that country and consequently the Soviet war effort during World War II. To that end, in 1944, Stalin wrote a letter to the U.S. Chamber of Commerce stating that Henry Ford was "one of the world's greatest industrialists".
+
+
+######## Ford | founded headquartered history
+
+--- wiki_Ford_Motor_Company::0000  [Ford, background_article, period None]  score 16.2
+The Ford Motor Company (commonly known as Ford, sometimes abbreviated as FoMoCo) is an American multinational automobile manufacturer headquartered in Dearborn, Michigan, United States. It was founded by Henry Ford and incorporated on June 16, 1903. The company sells automobiles and commercial vehicles under the Ford brand, and luxury cars under its Lincoln brand. It is listed on the New York Stock Exchange under the single-letter ticker symbol F. The Ford family holds a minority stake but, through special Class B shares, retains 40 percent of the voting rights.
+
+--- wiki_Ford_Motor_Company::0002  [Ford, background_article, period None]  score 13.7
+== History ==
+=== 20th century ===
+The Henry Ford Company was Henry Ford's first attempt at a car manufacturing company and was established on November 3, 1901. This became the Cadillac Motor Company on August 22, 1902, after Ford left with the rights to his name. In 1903, the Ford Motor Company was launched in a converted factory, with $28,000, equivalent to $1,003,000 in 2025, in cash from twelve investors, most notably John and Horace Dodge, who later founded the Dodge Brothers Motor Vehicle Company.
+
+
+######## General Motors | chief executive officer appointed
+
+--- 10-K_2026-01-27_000146785826000013::0046  [General Motors, annual_report, period FY2025]  score 23.2
+Name (Age) | Present GM Position (Effective Date) | Positions Held During the Past Five Years (Effective Date)
+Sterling J. Anderson (42) | Executive Vice President, Global Product and Chief Product Officer (2025) | Aurora Innovation, Co-Founder and Chief Product Officer (2017)
+Mary T. Barra (64) | Chair and Chief Executive Officer (2016)
+Grant M. Dixton (52) | Executive Vice President, Chief Legal and Public Policy Officer, and Corporate Secretary (2024) | Activision Blizzard, Chief Legal Officer (2021) Boeing, Senior Vice President, General Counsel, and Corporate Secretary (2020)
+Rory V. Harvey (58) | Executive Vice President and President, Global Markets (2024) | Executive Vice President and President, North America (2023) Vice President, Global Cadillac (2020)
+Christopher T. Hatto (55) | Vice President, Global Business Solutions and Chief Accounting Officer (2020)
+Paul A. Jacobson (54) | Executive Vice President and Chief Financial Officer (2020)
+
+--- 10-K_2025-01-28_000146785825000032::0049  [General Motors, annual_report, period FY2024]  score 22.0
+Name (Age) | Present GM Position (Effective Date) | Positions Held During the Past Five Years (Effective Date)
+Mary T. Barra (63) | Chair and Chief Executive Officer (2016)
+Grant Dixton (51) | Executive Vice President, Chief Legal, Public Policy Officer and Corporate Secretary (2024) | Activision Blizzard, Chief Legal Officer (2021) Boeing, Senior Vice President, General Counsel and Corporate Secretary (2020)
+Rory V. Harvey (57) | Executive Vice President and President, Global Markets (2024) | Executive Vice President and President, North America (2023) Vice President, Global Cadillac (2020) Vice President, Cadillac North America Sales, Service and Marketing (2018)
+Christopher T. Hatto (54) | Vice President, Global Business Solutions and Chief Accounting Officer (2020) | Vice President, Controller and Chief Accounting Officer (2018)
+
+
+######## General Motors | joint venture partnership agreement
+
+--- 10-K_2026-01-27_000146785826000013::0119  [General Motors, annual_report, period FY2025]  score 15.6
+In addition, many of our operations, primarily in China and Korea as well as certain of our battery manufacturing and raw material sourcing operations in the U.S. and Canada, are carried out by joint ventures. Our primary joint venture agreement for our China JVs expires in 2027, and we are in negotiations with our partner for a new agreement. In joint ventures, we share ownership and management of a company with one or more parties who may not have the same goals, strategies, priorities, business incentives, or resources as we do and may compete with us outside the joint venture. Joint ventures are intended to be operated for the benefit of all co-owners, rather than for our exclusive benefit. Operating a business as a joint venture often requires additional organizational formalities as well as time-consuming procedures for sharing information and making decisions that must further take into consideration our partners' interests.
+
+--- 10-K_2025-01-28_000146785825000032::0121  [General Motors, annual_report, period FY2024]  score 15.5
+In addition, many of our operations, primarily in China and Korea as well as certain of our battery manufacturing and raw material sourcing operations in the U.S. and Canada, are carried out by joint ventures. Our primary joint venture agreement for our China JVs expires in 2027, and we expect to shortly begin negotiations with our partner for a new agreement. In joint ventures, we share ownership and management of a company with one or more parties who may not have the same goals, strategies, priorities, business incentives or resources as we do and may compete with us outside the joint venture. Joint ventures are intended to be operated for the benefit of all co-owners, rather than for our exclusive benefit. Operating a business as a joint venture often requires additional organizational formalities as well as time-consuming procedures for sharing information and making decisions that must further take into consideration our partners' interests.
+
+
+######## General Motors | recall
+
+--- 10-K_2026-01-27_000146785826000013::0384  [General Motors, annual_report, period FY2025]  score 9.3
+The estimated costs related to recall campaigns are accrued when probable and estimable. In GMNA, we estimate the costs related to recall campaigns by applying a paid loss approach that considers the number of historical recall campaigns and the estimated cost for each recall campaign. The estimated costs associated with recall campaigns in other geographical regions are determined using the estimated costs of repairs and the estimated number of vehicles to be repaired. Costs associated with recall campaigns are charged to Automotive and other cost of sales. Revisions are made when necessary based on changes in these factors.
+63
+Table of Contents
+GENERAL MOTORS COMPANY AND SUBSIDIARIES
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+
+--- 10-K_2025-01-28_000146785825000032::0258  [General Motors, annual_report, period FY2024]  score 9.2
+The estimated amount accrued for recall campaigns at the time of vehicle sale is most sensitive to the estimated number of recall events, the number of vehicles per recall event, the assumed number of vehicles that will be brought in by customers for repair (take rate) and the cost per vehicle for each recall event. The estimated cost of a recall campaign that is accrued on an individual basis is most sensitive to our estimated assumed take rate that is primarily developed based on our historical take rate
+39
+Table of Contents
+GENERAL MOTORS COMPANY AND SUBSIDIARIES
+experience. A 10% increase in the estimated take rate for all recall campaigns would increase the estimated cost by approximately $0.4 billion.
+
+
+######## General Motors | tariffs impact
+
+--- 10-Q_2025-10-21_000146785825000143::0245  [General Motors, quarterly_report, period Q3 2025]  score 11.0
+Import tariffs charged by other countries in which GM does business may also change.
+We believe the tariffs currently in place will have a $3.5 billion to $4.5 billion impact on our 2025 EBIT-adjusted results, but we cannot predict with complete precision the breadth of tariffs and related costs that will ultimately impact GM this year and beyond. As a result, the ultimate impact of tariffs on our business could exceed our current estimates, which could have a material adverse effect on our financial condition, results of operations and cash flows, and our expected financial results. Our efforts to mitigate the impact of tariffs including, but not limited to, making changes to our U.S. production plan and reducing or pausing certain imports, may not be successful, and we do not expect such actions to fully offset the impact of tariffs in the near term.
+
+--- 10-K_2026-01-27_000146785826000013::0111  [General Motors, annual_report, period FY2025]  score 10.0
+We cannot predict with complete precision the breadth of tariffs and related costs that will impact GM in the future. As a result, the ultimate impact of tariffs on our business could exceed our current estimates, which could have a material adverse effect on our financial condition, results of operations and cash flows, and our expected financial results. Our efforts to mitigate the impact of tariffs, including, but not limited to, making changes to our U.S. production plan and reducing or pausing certain imports, may not be successful, and we do not expect such actions to fully offset the impact of tariffs in the near term. We have made and may need to make additional changes to our global production footprint and workforce, which could require significant capital expenditures and could result in asset impairments and other charges, including restructuring charges, any of which could be material.
+
+
+######## General Motors | restructuring layoffs
+
+--- 10-K_2026-01-27_000146785826000013::0536  [General Motors, annual_report, period FY2025]  score 7.3
+96
+Table of Contents
+GENERAL MOTORS COMPANY AND SUBSIDIARIES
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS – (Continued)
+31, 2025, we incurred $347 million of cash outflows and reversed $76 million of restructuring accruals associated with Cruise. Cumulatively, we have incurred $633 million of cash outflows resulting from these restructuring activities. These restructuring activities are complete as of December 31, 2025.
+
+--- 10-K_2026-01-27_000146785826000013::0113  [General Motors, annual_report, period FY2025]  score 7.2
+As a result of certain restructuring actions previously announced in December 2024, we recorded an other-than-temporary impairment of our equity interests of $2.1 billion and additional equity losses of $2.0 billion in the year ended December 31, 2024, and we recorded charges of $0.6 billion in the year ended December 31, 2025. We expect SAIC General Motors Corp., Ltd. (SGM) will likely incur additional restructuring charges in 2026. We cannot guarantee that the restructuring actions will be successful in our China JVs achieving long-term profitability or that additional, material restructuring actions will not be required.
+
+
+######## General Motors | new plant factory production
+
+--- 10-K_2025-01-28_000146785825000032::0013  [General Motors, annual_report, period FY2024]  score 11.6
+To support our expanding portfolio of EVs, we have made significant investments in our plants across North America. GM’s Factory ZERO Detroit-Hamtramck Assembly Center is a fully dedicated EV facility which produces a variety of vehicles, including the GMC HUMMER EV Pickup and SUV, the Chevrolet Silverado EV and the recently launched Cadillac ESCALADE IQ, with globally sourced parts. GM's CAMI Assembly is Canada's first full-scale EV manufacturing facility. We plan to convert Orion Assembly in Orion Township, Michigan to build electric pickups, with the plant slated to begin production in 2026. GM is also investing in our propulsion, stamping and components plants to support EV production.
+
+--- wiki_General_Motors::0035  [General Motors, background_article, period None]  score 11.4
+In October 2016, GM began production of the Chevrolet Bolt EV, the first-ever mass market all-electric car with a range of more than 200 miles (320 km). The battery pack and most drivetrain components were built by LG Corporation and assembled in GM's plant in Lake Orion, Michigan.
+In 2017, GM sold General Motors Europe, which produced the German Opel and British Vauxhall brands, to the French PSA Group (owners of the Peugeot and Citroën brands), after having posted 16 years of consecutive losses. The deal was worth US$2.2 billion. Three years later, in 2020, PSA merged with Fiat Chrysler Automobiles and the new entity was named Stellantis.
+In December 2017, GM ceased vehicle sales in India and sold its Gujarat plant to SAIC Motor. The Talegaon plant remained operational for export production until December 2020. In January 2024, the Talegaon plant was acquired by Hyundai Motor India.
+
+
+######## General Motors | competitors compete with
+
+--- 8-K_2024-12-10_000119312524274336::0007  [General Motors, press_release, period None]  score 6.3
+(16) the possibility that competitors may independently develop products and services similar to ours, or that our intellectual property rights are not sufficient to prevent competitors from developing or selling those products or services;
+(17) our ability to manage risks related to security breaches and other disruptions to our information technology systems and networked products; (18) our ability to comply with increasingly complex, restrictive and punitive regulations
+relating to our enterprise data practices; (19) our ability to comply with extensive laws, regulations and policies applicable to our operations and products, including those relating to fuel economy, emissions and AVs; (20) costs and
+risks associated with litigation and government investigations; (21) the costs and effect on our reputation of product safety recalls and alleged defects in products and services; (22) any additional tax expense or exposure or failure to
+
+--- 10-K_2025-01-28_000146785825000032::0079  [General Motors, annual_report, period FY2024]  score 5.8
+Risks related to our competition and strategy
+If we do not deliver new products, services, technologies and customer experiences in response to increased competition and changing consumer needs and preferences, our business could suffer. We believe that the automotive industry will continue to experience significant change in the coming years, particularly as traditional automotive original equipment manufacturers (OEMs) continue to shift resources to the development of EVs. In addition to our traditional competitors, we must also be responsive to the entrance of start-ups and other non-traditional competitors in the automotive industry, such as software and ridesharing services supported by large technology companies. These new competitors, as well as established industry participants, are disrupting the historic business model of our industry through the introduction of new technologies, products, services, direct-to-consumer sales channels, methods of transportation and vehicle ownership.
+
+
+######## General Motors | founded headquartered history
+
+--- wiki_General_Motors::0011  [General Motors, background_article, period None]  score 10.9
+In 1939, the company founded Motors Insurance Corporation and entered the vehicle insurance market. The same year, GM introduced the Hydramatic, the first affordable and successful automatic transmission, for the 1940 Oldsmobile.
+
+--- wiki_General_Motors::0004  [General Motors, background_article, period None]  score 10.0
+GM was reincorporated in Detroit in 1916 as General Motors Corporation and became a public company via an initial public offering. By 1917, Chevrolet had become successful enough that Durant, with the backing of Samuel McLaughlin and Pierre S. du Pont, reacquired a controlling interest in GM. The same year, GM acquired Samson Tractor. Chevrolet Motor Company was consolidated into GM on May 2, 1918, and the same year GM acquired United Motors, a parts supplier founded by Durant and headed by Alfred P. Sloan for $45 million, and the McLaughlin Motor Car Company, founded by R. S. McLaughlin, became General Motors of Canada Limited. In 1919, GM acquired Guardian Frigerator Company, part-owned by Durant, which was renamed Frigidaire. Also in 1919, the General Motors Acceptance Corporation (GMAC), which provides financing to automotive customers, was formed.
+
+
+######## Rivian | chief executive officer appointed
+
+--- 10-Q_2026-04-30_000187417826000035::0511  [Rivian, quarterly_report, period Q1 2026]  score 22.7
+Robert J. Scaringe
+Chief Executive Officer
+Dated: April 30, 2026 | (Principal Executive Officer)
+By: | /s/ Claire McDonough
+Claire McDonough
+Chief Financial Officer
+Dated: April 30, 2026 | (Principal Financial Officer)
+84
+
+--- 10-Q_2026-10-29_000187417826000066::0531  [Rivian, quarterly_report, period Q3 2026]  score 22.2
+RIVIAN AUTOMOTIVE, INC.
+By: | /s/ Robert J. Scaringe
+Robert J. Scaringe
+Chief Executive Officer
+Dated: October 29, 2026 | (Principal Executive Officer)
+By: | /s/ Claire McDonough
+Claire McDonough
+Chief Financial Officer
+Dated: October 29, 2026 | (Principal Financial Officer)
+86
+
+
+######## Rivian | joint venture partnership agreement
+
+--- 10-K_2026-02-12_000187417826000008::0501  [Rivian, annual_report, period FY2025]  score 16.7
+The Company and Volkswagen Group each contributed working capital, certain assets, and personnel to the Joint Venture in exchange for 50% each of the equity interests in the Joint Venture, with the net cash and non-cash contribution from Volkswagen Group totaling $92 million. The Joint Venture is a consolidated variable interest entity. See Note 19 "Variable Interest Entities” for more information.
+As part of the formation of the Joint Venture, the Company received $1,295 million for intellectual property licensed to Volkswagen Group, enabling them to benefit from the Company’s existing technologies in conjunction with further development by the Joint Venture (see Note 4 "Revenues" for more information). In addition, the Company and Volkswagen Group entered into an investment agreement (“Investment Agreement”) for three additional equity investments in the Company, pursuant to the achievement of the following milestones:
+
+--- 10-K_2025-02-24_000187417825000007::0534  [Rivian, annual_report, period FY2024]  score 16.7
+The Company and Volkswagen Group each contributed working capital, certain assets, and personnel to the Joint Venture in exchange for 50% each of the equity interests in the Joint Venture, with the net cash and non-cash contribution from Volkswagen Group totaling $92 million. The Joint Venture is a consolidated variable interest entity. See Note 19 "Variable Interest Entities” for more information.
+As part of the formation of the Joint Venture, the Company received $1,295 million for intellectual property licensed to Volkswagen Group, enabling them to benefit from the Company’s existing technologies in conjunction with further development by the Joint Venture (see Note 4 "Revenues" for more information). In addition, the Company and Volkswagen Group entered into an investment agreement (“Investment Agreement”) for three additional equity investments in the Company, pursuant to the achievement of the following milestones:
+
+
+######## Rivian | recall
+
+--- 10-K_2025-02-24_000187417825000007::0392  [Rivian, annual_report, period FY2024]  score 4.9
+Further, insurance coverage may not continue to be available to us, such as product recall insurance, or, if available, may be at a significantly higher cost, such as earthquake insurance, based on insurance market conditions, our specific industry, and/or a change in our risk profile. This may require a change in our insurance purchasing philosophy and strategy, which can result in the assumption of greater risks to offset insurance market fluctuations.
+General business and economic conditions could reduce our orders and sales, which could have a material adverse effect on our business, prospects, financial condition, results of operations, and cash flows.
+
+--- 10-Q_2025-11-04_000187417825000052::0507  [Rivian, quarterly_report, period Q3 2025]  score 4.9
+Further, insurance coverage may not continue to be available to us, such as product recall insurance, or, if available, may be at a significantly higher cost, such as earthquake insurance, based on insurance market conditions, our specific industry, and/or a change in our risk profile. This
+82
+may require a change in our insurance purchasing philosophy and strategy, which can result in the assumption of greater risks to offset insurance market fluctuations.
+General business and economic conditions could reduce our orders and sales, which could have a material adverse effect on our business, prospects, financial condition, results of operations, and cash flows.
+
+
+######## Rivian | tariffs impact
+
+--- 10-K_2026-02-12_000187417826000008::0128  [Rivian, annual_report, period FY2025]  score 8.4
+Changes in business or economic conditions, governmental regulations, currency fluctuations, increased United States tariffs, non-United States retaliatory tariffs and non-tariff trade barriers including export restrictions in supplier countries, shortages in raw materials, and changes in geopolitical conditions, and other factors beyond our control or that we do not presently anticipate could result in significant increases in freight charges and raw material and component costs which could significantly impact our ability to receive raw materials or components. For example, China's changes to its export control requirements on certain materials, including rare earth minerals have caused, and could continue to cause, impact on our ability to receive raw materials and components, costs and production.
+
+--- 10-Q_2026-07-30_000187417826000054::0268  [Rivian, quarterly_report, period Q2 2026]  score 8.3
+Changes in business or economic conditions, governmental regulations, currency fluctuations, increased United States tariffs, non-United States retaliatory and/or reciprocal tariffs and non-tariff trade barriers including export restrictions in supplier countries, shortages in raw materials, and changes in geopolitical conditions, and other factors beyond our control or that we do not presently anticipate could result in significant increases in freight charges and raw material and component costs which could significantly impact our ability to receive raw materials or components. For example, China's changes to its export control requirements on certain materials, including rare earth minerals, have impacted, and could continue to impact, our ability to receive raw materials and components, costs and production.
+
+
+######## Rivian | restructuring layoffs
+
+--- 8-K_2026-10-29_000187417826000065::0024  [Rivian, press_release, period Q3 2026]  score 5.2
+Reconciliation of Non-GAAP
+Financial Measures Continued
+(in millions, except per share amounts)
+(unaudited)
+Three Months Ended
+September 30, 2025 | December 31, 2025 | March 31, 2026 | June 30, 2026 | September 30, 2026
+Adjusted Net Loss
+Net loss attributable to common stockholders, basic and diluted | (1,173) | (811) | (416) | (833) | (913)
+Stock-based compensation expense | 175 | 188 | 207 | 226 | 201
+Other expense (income), net¹ | 191 | (32) | (478) | (18) | 8
+Restructuring expenses | 15 | — | — | — | —
+Adjusted net loss attributable to common stockholders, basic and diluted (non-GAAP) | (792) | (655) | (687) | (625) | (704)
+Adjusted Net Loss Per Share
+Net loss per share attributable to common stockholders, basic and diluted | (0.96) | (0.66) | (0.33) | (0.63) | (0.63)
+Stock-based compensation expense per share | 0.14 | 0.15 | 0.17 | 0.17 | 0.14
+Other expense (income), net per share¹ | 0.16 | (0.03) | (0.38) | (0.01) | 0.01
+Restructuring expenses per share | 0.01 | — | — | — | —
+
+--- 8-K_2026-10-29_000187417826000065::0039  [Rivian, press_release, period Q3 2026]  score 4.1
+Special items is comprised of (i) cost of revenue efficiency initiatives which include costs incurred as we transition between major vehicle programs, cost incurred for negotiations with major suppliers regarding changing demand forecasts or design modifications, and other costs for enhancing capital and cost optimization of the Company (ii) restructuring expenses for significant actions taken by the Company, (iii) significant asset impairments and write-offs, and (iv) other items that we do not necessarily consider to be indicative of earnings from ongoing operating activities, including fair value gain or loss on convertible note, net, and joint venture formation expenses.
+
+
+######## Rivian | new plant factory production
+
+--- wiki_Rivian::0003  [Rivian, background_article, period None]  score 18.8
+=== Setting up production (2016) ===
+By September 2016, Rivian was negotiating to buy a manufacturing plant formerly owned by Mitsubishi Motors in Normal, Illinois. In January 2017, Rivian acquired the plant and its manufacturing machinery for $16 million, with the plant to become Rivian's primary North American manufacturing facility. Rivian's acquisition of a near production-ready facility instead of building a new factory has been likened to Tesla's acquisition of the NUMMI plant in California.
+
+--- 10-K_2025-02-24_000187417825000007::0436  [Rivian, annual_report, period FY2024]  score 16.8
+•Ability to Manage Costs. Selling our vehicles profitably requires successful and timely execution against multiple cost reduction objectives across the vehicle and our manufacturing operations. The production capacity at our manufacturing facility in Normal, Illinois (“Normal Factory”) is operating significantly below full vehicle production rate capacity. This lower utilization of plant capacity results in the cost of revenues to operate the plant being much higher per unit of production than would be the case if we were manufacturing at capacity. In the first quarter of 2024, we announced that initial production of R2 will be at our Normal Factory, resulting in the expansion of production capacity to approximately 215,000 units of annual production. Significant capital expenditures will be required to support the integration of R2 into our Normal Factory.
+
+
+######## Rivian | competitors compete with
+
+--- 10-K_2025-02-24_000187417825000007::0102  [Rivian, annual_report, period FY2024]  score 11.2
+Other factors affecting competition include product performance and quality, technological innovation, customer experience, brand differentiation, product design, pricing and TCO, and manufacturing scale and efficiency. In addition, through the creation of the Joint Venture, the electrical architecture and vertically integrated software used in our vehicles will be integrated into vehicles outside of Rivian, which could negatively impact our ability to compete.
+We also compete with numerous and varied competitors in our Software and Services segment, including those who have much greater financial, technical, marketing, and industry experience than we have, and who may devote greater resources to their respective products and services than we may be able to devote to our competing products and services.
+
+--- 10-Q_2026-04-30_000187417826000035::0211  [Rivian, quarterly_report, period Q1 2026]  score 11.1
+Other factors affecting competition include product performance and quality, technological innovation, customer experience, brand differentiation, product design, pricing and total cost of ownership (“TCO”), and manufacturing scale and efficiency. In addition, through the creation of the Joint Venture, the electrical architecture and vertically integrated software used in our vehicles will be integrated into vehicles outside of Rivian, which could negatively impact our ability to compete.
+We also compete with numerous and varied competitors for our software and services, including those who have much greater financial, technical, marketing, and industry experience than we have, and who may devote greater resources to their respective products and services than we may be able to devote to our competing products and services.
+
+
+######## Rivian | founded headquartered history
+
+--- wiki_Rivian::0001  [Rivian, background_article, period None]  score 11.9
+Rivian is based in Irvine, California, with its manufacturing plant in Normal, Illinois, and other facilities in Palo Alto, California; Carson, California; Plymouth, Michigan; Vancouver, British Columbia; Wittmann, Arizona; Woking, England; and Belgrade, Serbia. Rivian has plans to build another US$5 billion factory in Social Circle, Georgia. The company raised over US$13.5 billion in financing following its initial public offering in November 2021.
+== History ==
+=== Beginnings (2009) ===
+The company was founded in Rockledge, Florida in 2009 as Mainstream Motors by RJ Scaringe. After being renamed as Avera Automotive or Avera Motors, and finally Rivian Automotive in 2011 (a word play on the Indian River in Florida, where Scaringe grew up), the company began focusing on autonomous and electric vehicles.
+
+--- wiki_Rivian::0000  [Rivian, background_article, period None]  score 7.6
+Rivian Automotive, Inc., is an American electric vehicle manufacturer and automotive technology company founded in 2009. It produces an electric sport utility vehicle (SUV) and a pickup truck, both on a "skateboard" platform that can support future vehicles and be adopted by other companies. They also produce an electric delivery van, the Rivian EDV. The EDV is sold to Amazon for its deliveries. It started deliveries of its R1T pickup truck in late 2021, R1S sport utility vehicle in 2023, and R2 midsize SUV in June 2026. The company also operates the Rivian Adventure Network, an open DC fast charging network in the United States.
+
+
+######## Lucid | chief executive officer appointed
+
+--- 10-Q_2025-11-05_000162828025049571::0565  [Lucid, quarterly_report, period Q3 2025]  score 27.3
+On February 21, 2025, our former Chief Executive Officer and Chief Technology Officer, Peter Rawlinson, resigned from his positions and as a member of our Board of Directors. Our Board of Directors appointed our Chief Operating Officer, Marc Winterhoff, to serve as Interim CEO until a qualified replacement is found. Mr. Rawlinson is available as Strategic Technical Advisor to the Chairman of the Board through February 21, 2027.
+
+--- 10-K_2026-02-24_000162828026011053::0349  [Lucid, annual_report, period FY2025]  score 26.8
+On February 21, 2025, our former Chief Executive Officer and Chief Technology Officer, Peter Rawlinson, resigned from his positions and as a member of our board of directors (“Board of Directors” or “Board”). Our Board of Directors appointed our Chief Operating Officer, Marc Winterhoff, to serve as Interim CEO until a qualified replacement is found. Mr. Rawlinson is available as Strategic Technical Advisor to the Chairman of the Board through February 21, 2027.
+
+
+######## Lucid | joint venture partnership agreement
+
+--- 10-K_2025-02-25_000162828025007725::0933  [Lucid, annual_report, period FY2024]  score 10.5
+Human Resources Development Fund (“HRDF”) Joint Cooperation Agreement
+In March 2023, Lucid LLC entered into a joint cooperation agreement with HRDF, a related party of the PIF, which is an affiliate of Ayar. Pursuant to the agreement, Lucid LLC will train and develop local personnel in Saudi Arabia, and HRDF agreed to reimburse the Company training related costs in an aggregate maximum amount of SAR 29.3 million (approximately $7.8 million) during the program.
+
+--- 10-K_2025-02-25_000162828025007725::0932  [Lucid, annual_report, period FY2024]  score 9.7
+Common stock acquired by Ayar under the 2022 Subscription Agreement, 2023 Subscription Agreement, 2024 Subscription Agreement, the Redeemable Convertible Preferred Stock acquired by Ayar under the Series A Subscription Agreement and the Series B Subscription Agreement, and the common stock issuable upon conversion thereof are subject to the Investor Rights Agreement dated February 22, 2021 (as amended from time-to-time, the “Investor Rights Agreement”), which governs the registration for resale of such common stock and the Redeemable Convertible Preferred Stock.
+Human Resources Development Fund (“HRDF”) Joint Cooperation Agreement
+
+
+######## Lucid | recall
+
+--- 10-K_2026-02-24_000162828026011053::0094  [Lucid, annual_report, period FY2025]  score 7.2
+Numerous FMVSS will apply to our vehicles, such as crash-worthiness requirements, crash avoidance requirements and EV-specific requirements. We are also required to comply with other federal laws and regulations administered by NHTSA, including, among other things, ensuring our vehicles do not contain defects related to motor vehicle safety, recall requirements, the CAFE standards, Theft Prevention Act standards, consumer information labeling requirements, reporting required notices, bulletins and other communications, Early Warning Reporting, foreign recall reporting, parts content disclosures and owner’s manual requirements.
+
+--- 10-K_2025-02-25_000162828025007725::0096  [Lucid, annual_report, period FY2024]  score 6.6
+15
+We must self-certify that our vehicles meet all applicable FMVSS, as well as the NHTSA bumper standard, or otherwise are exempt, before our vehicles can be sold in the United States. Numerous FMVSS will apply to our vehicles, such as crash-worthiness requirements, crash avoidance requirements and EV-specific requirements. We are also required to comply with other federal laws and regulations administered by NHTSA, including, among other things, ensuring our vehicles do not contain defects related to motor vehicle safety, recall requirements, the CAFE standards, Theft Prevention Act standards, consumer information labeling requirements, reporting required notices, bulletins and other communications, Early Warning Reporting, foreign recall reporting, and owner’s manual requirements.
+
+
+######## Lucid | tariffs impact
+
+--- 10-Q_2026-08-04_000162828026052606::0623  [Lucid, quarterly_report, period Q2 2026]  score 8.2
+For example, Canada has announced countermeasure tariffs on select U.S.-manufactured vehicles. Further, the current U.S. presidential administration has imposed tariffs on goods imported from China on top of existing tariffs, and has expanded its export and transfer restrictions on foreign companies and subsidiaries involving sensitive technology, which has resulted in uncertainty regarding the future of international trade between the U.S. and China. In response, China has imposed retaliatory tariffs and implemented export restrictions on certain rare-earth minerals and semiconductor-related products, including microchips. Despite recent negotiations, U.S.-China trade relations remain volatile and uncertain, and there can be no assurance that further actions by the U.S., China or another country will not have an adverse impact on our business, operations and access to products manufactured in China or elsewhere outside the U.S.
+
+--- 10-Q_2026-05-05_000162828026030517::0577  [Lucid, quarterly_report, period Q1 2026]  score 8.2
+For example, Canada has announced countermeasure tariffs on select U.S.-manufactured vehicles. Further, the current U.S. presidential administration has imposed tariffs on goods imported from China on top of existing tariffs, and has expanded its export and transfer restrictions on foreign companies and subsidiaries involving sensitive technology, which has resulted in uncertainty regarding the future of international trade between the U.S. and China. In response, China has imposed retaliatory tariffs and implemented export restrictions on certain rare-earth minerals and semiconductor-related products, including microchips. Despite recent negotiations, U.S.-China trade relations remain volatile and uncertain, and there can be no assurance that further actions by the U.S., China or another country will not have an adverse impact on our business, operations and access to products manufactured in China or elsewhere outside the U.S.
+
+
+######## Lucid | restructuring layoffs
+
+--- 10-Q_2025-11-05_000162828025049571::0096  [Lucid, quarterly_report, period Q3 2025]  score 8.1
+On March 28, 2023, the Company announced a restructuring plan (the “2023 Restructuring Plan”) intended to reduce operating expenses in response to evolving business needs and productivity improvement through a reduction in workforce. The Company completed the 2023 Restructuring Plan during the first quarter of 2024.
+A summary of restructuring liabilities associated with the restructuring plans was as follows (in thousands):
+Three Months Ended September 30, | Nine Months Ended September 30,
+2025 | 2024 | 2025 | 2024
+Restructuring liabilities - beginning of period | — | 17,567 | 267 | 54
+Restructuring charges excluding non-cash items (1) | — | 76 | — | 21,784
+Cash payments | — | ( 16,405 ) | ( 267 ) | ( 20,600 )
+Restructuring liabilities - end of period | — | 1,238 | — | 1,238
+
+--- 10-K_2026-02-24_000162828026011053::0792  [Lucid, annual_report, period FY2025]  score 8.1
+NOTE 3 - RESTRUCTURING
+On May 24, 2024, the Company announced the 2024 Restructuring Plan intended to optimize operating expenses in response to evolving business needs and productivity improvement through a reduction in workforce. The Company completed the 2024 Restructuring Plan during the first quarter of 2025. During the year ended December 31, 2024, the Company recorded restructuring charges of $20.3 million.
+On March 28, 2023, the Company announced a restructuring plan (the “2023 Restructuring Plan”) intended to reduce operating expenses in response to evolving business needs and productivity improvement through a reduction in workforce. The Company completed the 2023 Restructuring Plan during the first quarter of 2024. During the year ended December 31, 2023, the Company recorded restructuring charges of $24.5 million.
+A summary of restructuring liabilities associated with the restructuring plans was as follows (in thousands):
+Year Ended December 31,
+2025 | 2024
+
+
+######## Lucid | new plant factory production
+
+--- wiki_Lucid_Motors::0012  [Lucid, background_article, period None]  score 13.3
+Lucid opened orders for the Gravity on November 7, 2024, with the first production unit completing production at Lucid's Casa Grande factory on December 5, 2024. Lucid also does final assembly of the Gravity with parts shipped from the Casa Grande factory at the Lucid plant in the KAEC in Saudi Arabia, for the Saudi market.
+On January 6, 2025, Lucid Motors announced that Gravity would use Panasonic Energy's Latest-Generation High-Performance EV batteries. The Lucid Gravity Grand Touring offers 828 horsepower, can accelerate from 0 to 60 miles per hour (97 km/h) in under 3.5 seconds, and has an EPA-rated range of up to 450 miles (720 km).
+=== Upcoming midsize SUVs ===
+
+--- wiki_Lucid_Motors::0003  [Lucid, background_article, period None]  score 13.1
+On September 17, 2018, Lucid Motors announced talks with the Public Investment Fund for $1 billion in funding. The investment was completed in April 2019. The investment would fund the final engineering, testing, and production of the Lucid Air, the first-phase construction of its manufacturing plant in Arizona, and its worldwide retail strategy, beginning in North America. Construction of the plant began in late 2019, and the first phase was completed in December 2020. The second phase of construction began in late 2021 to increase production capacity from 34,000 to 90,000 vehicles a year. The completed four phases of the factory are intended to have a combined manufacturing capacity of 400,000 cars per year.
+
+
+######## Lucid | competitors compete with
+
+--- 10-K_2026-02-24_000162828026011053::0113  [Lucid, annual_report, period FY2025]  score 13.1
+These competitors also compete with us in recruiting and retaining qualified research and development, sales, marketing and management personnel, as well as in acquiring technologies complementary to, or necessary for, our products. Additional mergers and acquisitions or joint venture agreements in the EV and luxury automotive markets may result in even more resources being concentrated in our competitors.
+Intellectual Property
+
+--- 10-K_2025-02-25_000162828025007725::0114  [Lucid, annual_report, period FY2024]  score 13.1
+These competitors also compete with us in recruiting and retaining qualified research and development, sales, marketing and management personnel, as well as in acquiring technologies complementary to, or necessary for, our products. Additional mergers and acquisitions or joint venture agreements in the EV and luxury automotive markets may result in even more resources being concentrated in our competitors.
+Intellectual Property
+
+
+######## Lucid | founded headquartered history
+
+--- wiki_Lucid_Motors::0000  [Lucid, background_article, period None]  score 11.9
+Lucid Group, Inc. is an American automotive and technology company that manufactures electric vehicles and supplies advanced electric vehicle powertrain systems. The company is headquartered in Newark, California. In September 2021, the company began producing the Lucid Air sedan at its factory in Casa Grande, Arizona. Production of its second model, the Lucid Gravity SUV, started in December 2024, with customer deliveries ramping through 2025 and into 2026. Lucid also supplies and develops powertrain technology to other automakers, including Aston Martin.
+Since April 2019, the majority shareholder of Lucid has been Saudi Arabia's sovereign wealth fund. Other investors include large index fund managers like Vanguard Group, BlackRock, and State Street Corporation.
+== History ==
+
+--- wiki_Lucid_Motors::0001  [Lucid, background_article, period None]  score 10.8
+== History ==
+In 2007, Tesla Motors Vice President Bernard Tse, co-founder of Astoria Networks Sam Weng, and inventor Sheaupyng Lin founded a company named Atieva to build electric vehicle batteries and powertrains for vehicle manufacturers. In 2011, Atieva began working with lithium-ion cell maker Lishen to build battery packs for electric buses in China. In 2014, Beijing Automotive Industry Holding (BAIC), a state-owned carmaker, acquired a 25 percent stake in Atieva. Atieva received investments from Tsing Capital, Mitsui, Venrock, JAFCO, and others.
+British engineer and businessman Peter Rawlinson, formerly Vice President of Engineering and Chief Engineer of the Model S at Tesla, Inc., joined Atieva in 2013 as Chief Technology Officer (CTO) and board member. Rawlinson and the team rebranded the company Lucid Motors in October 2016 and officially announced the company's intent to develop an all-electric, long-range, high-performance vehicle.

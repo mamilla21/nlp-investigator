@@ -1,0 +1,301 @@
+split,mode,id,type,first_ranks,recall@5,recall@10,mrr,ndcg@10
+test,bm25,q008,period_trap,[10],0.0,1.0,0.1,0.289
+test,bm25,q009,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,bm25,q011,period_trap,[null],0.0,0.0,0.0,0.0
+test,bm25,q012,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,bm25,q014,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,bm25,q015,multi_step,"[2, null]",0.5,0.5,0.5,0.387
+test,bm25,q020,terminology_trap,[null],0.0,0.0,0.0,0.0
+test,bm25,q021,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,bm25,q022,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,bm25,q023,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,bm25,q025,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,bm25,q026,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,bm25,q028,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,bm25,q029,exact_lookup,[4],1.0,1.0,0.25,0.431
+test,bm25,q030,period_trap,[null],0.0,0.0,0.0,0.0
+test,bm25,q031,period_trap,[2],1.0,1.0,0.5,0.631
+test,bm25,q032,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,bm25,q033,period_trap,[1],1.0,1.0,1.0,1.0
+test,bm25,q034,period_trap,[2],1.0,1.0,0.5,0.631
+test,bm25,q035,relationship,[1],1.0,1.0,1.0,1.0
+test,bm25,q036,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,bm25,q037,exact_lookup,[3],1.0,1.0,0.333,0.5
+test,bm25,q038,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,bm25,q039,period_trap,[null],0.0,0.0,0.0,0.0
+test,bm25,q040,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,bm25,q042,relationship,[null],0.0,0.0,0.0,0.0
+test,bm25,q044,terminology_trap,"[null, null]",0.0,0.0,0.0,0.0
+test,bm25,q045,units_trap,[9],0.0,1.0,0.111,0.301
+test,bm25,q046,units_trap,"[2, 1]",1.0,1.0,1.0,1.0
+test,bm25,q047,units_trap,[null],0.0,0.0,0.0,0.0
+test,bm25,q048,units_trap,[null],0.0,0.0,0.0,0.0
+test,bm25,q049,multi_step,"[null, 5]",0.5,0.5,0.2,0.237
+test,bm25,q017,period_trap,"[null, null]",0.0,0.0,0.0,0.0
+test,bm25,q018,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,bm25,q055,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,bm25,q057,exact_lookup,[2],1.0,1.0,0.5,0.631
+test,bm25,q058,multi_source,"[5, 1]",1.0,1.0,1.0,0.85
+test,bm25,q060,temporal_update,"[1, 2]",1.0,1.0,1.0,1.0
+test,bm25,q061,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,bm25,q062,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,bm25,q063,relationship,[1],1.0,1.0,1.0,1.0
+test,bm25,q064,period_trap,[null],0.0,0.0,0.0,0.0
+test,bm25,q065,relationship,[1],1.0,1.0,1.0,1.0
+test,bm25,q066,multi_source,"[6, 7]",0.0,1.0,0.167,0.423
+test,bm25,q068,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,bm25,q069,multi_source,"[1, 2]",1.0,1.0,1.0,1.0
+test,bm25,q070,relationship,[null],0.0,0.0,0.0,0.0
+test,bm25,q071,relationship,[1],1.0,1.0,1.0,1.0
+test,bm25,q072,relationship,[1],1.0,1.0,1.0,1.0
+test,bm25,q073,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,dense,q008,period_trap,[null],0.0,0.0,0.0,0.0
+test,dense,q009,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,dense,q011,period_trap,[null],0.0,0.0,0.0,0.0
+test,dense,q012,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,dense,q014,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,dense,q015,multi_step,"[null, null]",0.0,0.0,0.0,0.0
+test,dense,q020,terminology_trap,[null],0.0,0.0,0.0,0.0
+test,dense,q021,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,dense,q022,numeric_fact,[2],1.0,1.0,0.5,0.631
+test,dense,q023,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,dense,q025,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,dense,q026,numeric_fact,[5],1.0,1.0,0.2,0.387
+test,dense,q028,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,dense,q029,exact_lookup,[null],0.0,0.0,0.0,0.0
+test,dense,q030,period_trap,[null],0.0,0.0,0.0,0.0
+test,dense,q031,period_trap,[null],0.0,0.0,0.0,0.0
+test,dense,q032,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,dense,q033,period_trap,[8],0.0,1.0,0.125,0.315
+test,dense,q034,period_trap,[null],0.0,0.0,0.0,0.0
+test,dense,q035,relationship,[4],1.0,1.0,0.25,0.431
+test,dense,q036,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,dense,q037,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,dense,q038,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,dense,q039,period_trap,[null],0.0,0.0,0.0,0.0
+test,dense,q040,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,dense,q042,relationship,[null],0.0,0.0,0.0,0.0
+test,dense,q044,terminology_trap,"[null, null]",0.0,0.0,0.0,0.0
+test,dense,q045,units_trap,[null],0.0,0.0,0.0,0.0
+test,dense,q046,units_trap,"[1, null]",0.5,0.5,1.0,0.613
+test,dense,q047,units_trap,[null],0.0,0.0,0.0,0.0
+test,dense,q048,units_trap,[null],0.0,0.0,0.0,0.0
+test,dense,q049,multi_step,"[null, null]",0.0,0.0,0.0,0.0
+test,dense,q017,period_trap,"[null, null]",0.0,0.0,0.0,0.0
+test,dense,q018,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,dense,q055,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,dense,q057,exact_lookup,[2],1.0,1.0,0.5,0.631
+test,dense,q058,multi_source,"[4, 1]",1.0,1.0,1.0,0.877
+test,dense,q060,temporal_update,"[2, 1]",1.0,1.0,1.0,1.0
+test,dense,q061,numeric_fact,[3],1.0,1.0,0.333,0.5
+test,dense,q062,numeric_fact,[2],1.0,1.0,0.5,0.631
+test,dense,q063,relationship,[2],1.0,1.0,0.5,0.631
+test,dense,q064,period_trap,[null],0.0,0.0,0.0,0.0
+test,dense,q065,relationship,[1],1.0,1.0,1.0,1.0
+test,dense,q066,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,dense,q068,exact_lookup,[null],0.0,0.0,0.0,0.0
+test,dense,q069,multi_source,"[1, 2]",1.0,1.0,1.0,1.0
+test,dense,q070,relationship,[2],1.0,1.0,0.5,0.631
+test,dense,q071,relationship,[1],1.0,1.0,1.0,1.0
+test,dense,q072,relationship,[1],1.0,1.0,1.0,1.0
+test,dense,q073,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,hybrid,q008,period_trap,[2],1.0,1.0,0.5,0.631
+test,hybrid,q009,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,hybrid,q011,period_trap,[null],0.0,0.0,0.0,0.0
+test,hybrid,q012,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,hybrid,q014,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,hybrid,q015,multi_step,"[1, null]",0.5,0.5,1.0,0.613
+test,hybrid,q020,terminology_trap,[null],0.0,0.0,0.0,0.0
+test,hybrid,q021,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,hybrid,q022,numeric_fact,[4],1.0,1.0,0.25,0.431
+test,hybrid,q023,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,hybrid,q025,numeric_fact,[3],1.0,1.0,0.333,0.5
+test,hybrid,q026,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,hybrid,q028,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,hybrid,q029,exact_lookup,[9],0.0,1.0,0.111,0.301
+test,hybrid,q030,period_trap,[null],0.0,0.0,0.0,0.0
+test,hybrid,q031,period_trap,[1],1.0,1.0,1.0,1.0
+test,hybrid,q032,numeric_fact,[9],0.0,1.0,0.111,0.301
+test,hybrid,q033,period_trap,[1],1.0,1.0,1.0,1.0
+test,hybrid,q034,period_trap,[6],0.0,1.0,0.167,0.356
+test,hybrid,q035,relationship,[2],1.0,1.0,0.5,0.631
+test,hybrid,q036,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,hybrid,q037,exact_lookup,[2],1.0,1.0,0.5,0.631
+test,hybrid,q038,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,hybrid,q039,period_trap,[null],0.0,0.0,0.0,0.0
+test,hybrid,q040,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,hybrid,q042,relationship,[null],0.0,0.0,0.0,0.0
+test,hybrid,q044,terminology_trap,"[null, null]",0.0,0.0,0.0,0.0
+test,hybrid,q045,units_trap,[null],0.0,0.0,0.0,0.0
+test,hybrid,q046,units_trap,"[1, 5]",1.0,1.0,1.0,0.85
+test,hybrid,q047,units_trap,[null],0.0,0.0,0.0,0.0
+test,hybrid,q048,units_trap,[null],0.0,0.0,0.0,0.0
+test,hybrid,q049,multi_step,"[null, 3]",0.5,0.5,0.333,0.307
+test,hybrid,q017,period_trap,"[2, null]",0.5,0.5,0.5,0.387
+test,hybrid,q018,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,hybrid,q055,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,hybrid,q057,exact_lookup,[2],1.0,1.0,0.5,0.631
+test,hybrid,q058,multi_source,"[5, 1]",1.0,1.0,1.0,0.85
+test,hybrid,q060,temporal_update,"[1, 2]",1.0,1.0,1.0,1.0
+test,hybrid,q061,numeric_fact,[2],1.0,1.0,0.5,0.631
+test,hybrid,q062,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,hybrid,q063,relationship,[1],1.0,1.0,1.0,1.0
+test,hybrid,q064,period_trap,[null],0.0,0.0,0.0,0.0
+test,hybrid,q065,relationship,[1],1.0,1.0,1.0,1.0
+test,hybrid,q066,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,hybrid,q068,exact_lookup,[4],1.0,1.0,0.25,0.431
+test,hybrid,q069,multi_source,"[1, 2]",1.0,1.0,1.0,1.0
+test,hybrid,q070,relationship,[1],1.0,1.0,1.0,1.0
+test,hybrid,q071,relationship,[1],1.0,1.0,1.0,1.0
+test,hybrid,q072,relationship,[1],1.0,1.0,1.0,1.0
+test,hybrid,q073,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router_no_filters,q008,period_trap,[3],1.0,1.0,0.333,0.5
+test,router_no_filters,q009,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q011,period_trap,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q012,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q014,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q015,multi_step,"[6, null]",0.0,0.5,0.167,0.218
+test,router_no_filters,q020,terminology_trap,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q021,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q022,numeric_fact,[2],1.0,1.0,0.5,0.631
+test,router_no_filters,q023,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q025,numeric_fact,[4],1.0,1.0,0.25,0.431
+test,router_no_filters,q026,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q028,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q029,exact_lookup,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q030,period_trap,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q031,period_trap,[2],1.0,1.0,0.5,0.631
+test,router_no_filters,q032,numeric_fact,[8],0.0,1.0,0.125,0.315
+test,router_no_filters,q033,period_trap,[1],1.0,1.0,1.0,1.0
+test,router_no_filters,q034,period_trap,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q035,relationship,[4],1.0,1.0,0.25,0.431
+test,router_no_filters,q036,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,router_no_filters,q037,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,router_no_filters,q038,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router_no_filters,q039,period_trap,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q040,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q042,relationship,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q044,terminology_trap,"[null, null]",0.0,0.0,0.0,0.0
+test,router_no_filters,q045,units_trap,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q046,units_trap,"[1, null]",0.5,0.5,1.0,0.613
+test,router_no_filters,q047,units_trap,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q048,units_trap,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q049,multi_step,"[null, 4]",0.5,0.5,0.25,0.264
+test,router_no_filters,q017,period_trap,"[4, null]",0.5,0.5,0.25,0.264
+test,router_no_filters,q018,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,router_no_filters,q055,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,router_no_filters,q057,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,router_no_filters,q058,multi_source,"[4, 1]",1.0,1.0,1.0,0.877
+test,router_no_filters,q060,temporal_update,"[2, 1]",1.0,1.0,1.0,1.0
+test,router_no_filters,q061,numeric_fact,[2],1.0,1.0,0.5,0.631
+test,router_no_filters,q062,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router_no_filters,q063,relationship,[1],1.0,1.0,1.0,1.0
+test,router_no_filters,q064,period_trap,[null],0.0,0.0,0.0,0.0
+test,router_no_filters,q065,relationship,[1],1.0,1.0,1.0,1.0
+test,router_no_filters,q066,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,router_no_filters,q068,exact_lookup,[6],0.0,1.0,0.167,0.356
+test,router_no_filters,q069,multi_source,"[1, 2]",1.0,1.0,1.0,1.0
+test,router_no_filters,q070,relationship,[1],1.0,1.0,1.0,1.0
+test,router_no_filters,q071,relationship,[1],1.0,1.0,1.0,1.0
+test,router_no_filters,q072,relationship,[1],1.0,1.0,1.0,1.0
+test,router_no_filters,q073,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q008,period_trap,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q009,numeric_fact,[9],0.0,1.0,0.111,0.301
+test,router_no_weights,q011,period_trap,[6],0.0,1.0,0.167,0.356
+test,router_no_weights,q012,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router_no_weights,q014,numeric_fact,[3],1.0,1.0,0.333,0.5
+test,router_no_weights,q015,multi_step,"[1, null]",0.5,0.5,1.0,0.613
+test,router_no_weights,q020,terminology_trap,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q021,numeric_fact,[7],0.0,1.0,0.143,0.333
+test,router_no_weights,q022,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q023,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router_no_weights,q025,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q026,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q028,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q029,exact_lookup,[2],1.0,1.0,0.5,0.631
+test,router_no_weights,q030,period_trap,[8],0.0,1.0,0.125,0.315
+test,router_no_weights,q031,period_trap,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q032,numeric_fact,[3],1.0,1.0,0.333,0.5
+test,router_no_weights,q033,period_trap,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q034,period_trap,[10],0.0,1.0,0.1,0.289
+test,router_no_weights,q035,relationship,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q036,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,router_no_weights,q037,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q038,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q039,period_trap,[null],0.0,0.0,0.0,0.0
+test,router_no_weights,q040,numeric_fact,[6],0.0,1.0,0.167,0.356
+test,router_no_weights,q042,relationship,[null],0.0,0.0,0.0,0.0
+test,router_no_weights,q044,terminology_trap,"[null, null]",0.0,0.0,0.0,0.0
+test,router_no_weights,q045,units_trap,[8],0.0,1.0,0.125,0.315
+test,router_no_weights,q046,units_trap,"[1, 9]",0.5,1.0,1.0,0.798
+test,router_no_weights,q047,units_trap,[7],0.0,1.0,0.143,0.333
+test,router_no_weights,q048,units_trap,[null],0.0,0.0,0.0,0.0
+test,router_no_weights,q049,multi_step,"[null, null]",0.0,0.0,0.0,0.0
+test,router_no_weights,q017,period_trap,"[2, null]",0.5,0.5,0.5,0.387
+test,router_no_weights,q018,multi_source,"[5, null]",0.5,0.5,0.2,0.237
+test,router_no_weights,q055,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q057,exact_lookup,[2],1.0,1.0,0.5,0.631
+test,router_no_weights,q058,multi_source,"[1, null]",0.5,0.5,1.0,0.613
+test,router_no_weights,q060,temporal_update,"[1, 2]",1.0,1.0,1.0,1.0
+test,router_no_weights,q061,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q062,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q063,relationship,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q064,period_trap,[null],0.0,0.0,0.0,0.0
+test,router_no_weights,q065,relationship,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q066,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,router_no_weights,q068,exact_lookup,[4],1.0,1.0,0.25,0.431
+test,router_no_weights,q069,multi_source,"[1, 2]",1.0,1.0,1.0,1.0
+test,router_no_weights,q070,relationship,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q071,relationship,[null],0.0,0.0,0.0,0.0
+test,router_no_weights,q072,relationship,[1],1.0,1.0,1.0,1.0
+test,router_no_weights,q073,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router,q008,period_trap,[1],1.0,1.0,1.0,1.0
+test,router,q009,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router,q011,period_trap,[9],0.0,1.0,0.111,0.301
+test,router,q012,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router,q014,numeric_fact,[3],1.0,1.0,0.333,0.5
+test,router,q015,multi_step,"[2, null]",0.5,0.5,0.5,0.387
+test,router,q020,terminology_trap,[1],1.0,1.0,1.0,1.0
+test,router,q021,numeric_fact,[8],0.0,1.0,0.125,0.315
+test,router,q022,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router,q023,numeric_fact,[null],0.0,0.0,0.0,0.0
+test,router,q025,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router,q026,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router,q028,numeric_fact,[2],1.0,1.0,0.5,0.631
+test,router,q029,exact_lookup,[5],1.0,1.0,0.2,0.387
+test,router,q030,period_trap,[10],0.0,1.0,0.1,0.289
+test,router,q031,period_trap,[1],1.0,1.0,1.0,1.0
+test,router,q032,numeric_fact,[5],1.0,1.0,0.2,0.387
+test,router,q033,period_trap,[1],1.0,1.0,1.0,1.0
+test,router,q034,period_trap,[null],0.0,0.0,0.0,0.0
+test,router,q035,relationship,[2],1.0,1.0,0.5,0.631
+test,router,q036,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,router,q037,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,router,q038,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router,q039,period_trap,[null],0.0,0.0,0.0,0.0
+test,router,q040,numeric_fact,[5],1.0,1.0,0.2,0.387
+test,router,q042,relationship,[null],0.0,0.0,0.0,0.0
+test,router,q044,terminology_trap,"[null, null]",0.0,0.0,0.0,0.0
+test,router,q045,units_trap,[null],0.0,0.0,0.0,0.0
+test,router,q046,units_trap,"[1, null]",0.5,0.5,1.0,0.613
+test,router,q047,units_trap,[9],0.0,1.0,0.111,0.301
+test,router,q048,units_trap,[null],0.0,0.0,0.0,0.0
+test,router,q049,multi_step,"[null, null]",0.0,0.0,0.0,0.0
+test,router,q017,period_trap,"[3, null]",0.5,0.5,0.333,0.307
+test,router,q018,multi_source,"[4, null]",0.5,0.5,0.25,0.264
+test,router,q055,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,router,q057,exact_lookup,[1],1.0,1.0,1.0,1.0
+test,router,q058,multi_source,"[1, null]",0.5,0.5,1.0,0.613
+test,router,q060,temporal_update,"[2, 1]",1.0,1.0,1.0,1.0
+test,router,q061,numeric_fact,[2],1.0,1.0,0.5,0.631
+test,router,q062,numeric_fact,[1],1.0,1.0,1.0,1.0
+test,router,q063,relationship,[1],1.0,1.0,1.0,1.0
+test,router,q064,period_trap,[null],0.0,0.0,0.0,0.0
+test,router,q065,relationship,[1],1.0,1.0,1.0,1.0
+test,router,q066,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+test,router,q068,exact_lookup,[6],0.0,1.0,0.167,0.356
+test,router,q069,multi_source,"[1, 2]",1.0,1.0,1.0,1.0
+test,router,q070,relationship,[1],1.0,1.0,1.0,1.0
+test,router,q071,relationship,[null],0.0,0.0,0.0,0.0
+test,router,q072,relationship,[1],1.0,1.0,1.0,1.0
+test,router,q073,numeric_fact,[null],0.0,0.0,0.0,0.0

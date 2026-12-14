@@ -1,0 +1,11 @@
+doc_id,source,url,revision_id,path,chars,downloaded_at
+Tesla__Inc_,Wikipedia,https://en.wikipedia.org/?curid=5533631,1391071000,data\raw\wiki\Tesla__Inc_.json,96973,2026-12-12T18:52:44+00:00
+Ford_Motor_Company,Wikipedia,https://en.wikipedia.org/?curid=30433662,1390877065,data\raw\wiki\Ford_Motor_Company.json,77865,2026-12-12T18:52:45+00:00
+General_Motors,Wikipedia,https://en.wikipedia.org/?curid=12102,1390431247,data\raw\wiki\General_Motors.json,49374,2026-12-12T18:52:46+00:00
+Rivian,Wikipedia,https://en.wikipedia.org/?curid=31211177,1390882347,data\raw\wiki\Rivian.json,31538,2026-12-12T18:52:48+00:00
+Lucid_Motors,Wikipedia,https://en.wikipedia.org/?curid=52187393,1390874231,data\raw\wiki\Lucid_Motors.json,15358,2026-12-12T18:52:49+00:00
+Lucid_Air,Wikipedia,https://en.wikipedia.org/?curid=53868881,1389528662,data\raw\wiki\Lucid_Air.json,11295,2026-12-12T18:52:50+00:00
+Rivian_R1T,Wikipedia,https://en.wikipedia.org/?curid=59709702,1381285354,data\raw\wiki\Rivian_R1T.json,12158,2026-12-12T18:52:51+00:00
+Ford_F_150_Lightning,Wikipedia,https://en.wikipedia.org/?curid=67941394,1389732071,data\raw\wiki\Ford_F_150_Lightning.json,9376,2026-12-12T18:52:53+00:00
+Electric_vehicle,Wikipedia,https://en.wikipedia.org/?curid=279350,1391053346,data\raw\wiki\Electric_vehicle.json,53382,2026-12-12T18:52:54+00:00
+Tesla_Cybertruck,Wikipedia,https://en.wikipedia.org/?curid=60275585,1389675935,data\raw\wiki\Tesla_Cybertruck.json,24132,2026-12-12T18:52:55+00:00

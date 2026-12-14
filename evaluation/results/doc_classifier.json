@@ -1,0 +1,12 @@
+{
+  "tfidf_baseline": {
+    "accuracy": 0.864,
+    "macro_f1": 0.833,
+    "errors": 9
+  },
+  "minilm_embeddings": {
+    "accuracy": 0.833,
+    "macro_f1": 0.685,
+    "errors": 11
+  }
+}

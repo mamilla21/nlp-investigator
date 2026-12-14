@@ -1,0 +1,103 @@
+split,mode,id,type,first_ranks,recall@5,recall@10,mrr,ndcg@10
+dev,bm25,q001,numeric_fact,[10],0.0,1.0,0.1,0.289
+dev,bm25,q002,numeric_fact,[2],1.0,1.0,0.5,0.631
+dev,bm25,q003,multi_source,"[8, null]",0.0,0.5,0.125,0.193
+dev,bm25,q004,exact_lookup,[1],1.0,1.0,1.0,1.0
+dev,bm25,q006,numeric_fact,[8],0.0,1.0,0.125,0.315
+dev,bm25,q007,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,bm25,q010,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,bm25,q013,numeric_fact,[2],1.0,1.0,0.5,0.631
+dev,bm25,q019,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,bm25,q024,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,bm25,q027,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,bm25,q041,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,bm25,q043,units_trap,[null],0.0,0.0,0.0,0.0
+dev,bm25,q016,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+dev,bm25,q056,temporal_update,"[1, null]",0.5,0.5,1.0,0.613
+dev,bm25,q059,exact_lookup,[7],0.0,1.0,0.143,0.333
+dev,bm25,q067,relationship,[2],1.0,1.0,0.5,0.631
+dev,dense,q001,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,dense,q002,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,dense,q003,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+dev,dense,q004,exact_lookup,[5],1.0,1.0,0.2,0.387
+dev,dense,q006,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,dense,q007,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,dense,q010,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,dense,q013,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,dense,q019,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,dense,q024,numeric_fact,[10],0.0,1.0,0.1,0.289
+dev,dense,q027,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,dense,q041,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,dense,q043,units_trap,[null],0.0,0.0,0.0,0.0
+dev,dense,q016,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+dev,dense,q056,temporal_update,"[4, 7]",0.5,1.0,0.25,0.468
+dev,dense,q059,exact_lookup,[2],1.0,1.0,0.5,0.631
+dev,dense,q067,relationship,[1],1.0,1.0,1.0,1.0
+dev,hybrid,q001,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,hybrid,q002,numeric_fact,[4],1.0,1.0,0.25,0.431
+dev,hybrid,q003,multi_source,"[null, 7]",0.0,0.5,0.143,0.204
+dev,hybrid,q004,exact_lookup,[3],1.0,1.0,0.333,0.5
+dev,hybrid,q006,numeric_fact,[3],1.0,1.0,0.333,0.5
+dev,hybrid,q007,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,hybrid,q010,numeric_fact,[2],1.0,1.0,0.5,0.631
+dev,hybrid,q013,numeric_fact,[3],1.0,1.0,0.333,0.5
+dev,hybrid,q019,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,hybrid,q024,numeric_fact,[2],1.0,1.0,0.5,0.631
+dev,hybrid,q027,numeric_fact,[7],0.0,1.0,0.143,0.333
+dev,hybrid,q041,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,hybrid,q043,units_trap,[null],0.0,0.0,0.0,0.0
+dev,hybrid,q016,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+dev,hybrid,q056,temporal_update,"[1, 4]",1.0,1.0,1.0,0.877
+dev,hybrid,q059,exact_lookup,[3],1.0,1.0,0.333,0.5
+dev,hybrid,q067,relationship,[1],1.0,1.0,1.0,1.0
+dev,router_no_filters,q001,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,router_no_filters,q002,numeric_fact,[7],0.0,1.0,0.143,0.333
+dev,router_no_filters,q003,multi_source,"[null, 7]",0.0,0.5,0.143,0.204
+dev,router_no_filters,q004,exact_lookup,[3],1.0,1.0,0.333,0.5
+dev,router_no_filters,q006,numeric_fact,[5],1.0,1.0,0.2,0.387
+dev,router_no_filters,q007,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,router_no_filters,q010,numeric_fact,[2],1.0,1.0,0.5,0.631
+dev,router_no_filters,q013,numeric_fact,[7],0.0,1.0,0.143,0.333
+dev,router_no_filters,q019,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,router_no_filters,q024,numeric_fact,[2],1.0,1.0,0.5,0.631
+dev,router_no_filters,q027,numeric_fact,[7],0.0,1.0,0.143,0.333
+dev,router_no_filters,q041,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,router_no_filters,q043,units_trap,[null],0.0,0.0,0.0,0.0
+dev,router_no_filters,q016,multi_source,"[null, null]",0.0,0.0,0.0,0.0
+dev,router_no_filters,q056,temporal_update,"[1, 3]",1.0,1.0,1.0,0.92
+dev,router_no_filters,q059,exact_lookup,[2],1.0,1.0,0.5,0.631
+dev,router_no_filters,q067,relationship,[1],1.0,1.0,1.0,1.0
+dev,router_no_weights,q001,numeric_fact,[6],0.0,1.0,0.167,0.356
+dev,router_no_weights,q002,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,router_no_weights,q003,multi_source,"[3, 6]",0.5,1.0,0.333,0.525
+dev,router_no_weights,q004,exact_lookup,[3],1.0,1.0,0.333,0.5
+dev,router_no_weights,q006,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,router_no_weights,q007,numeric_fact,[2],1.0,1.0,0.5,0.631
+dev,router_no_weights,q010,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,router_no_weights,q013,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,router_no_weights,q019,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,router_no_weights,q024,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,router_no_weights,q027,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,router_no_weights,q041,numeric_fact,[2],1.0,1.0,0.5,0.631
+dev,router_no_weights,q043,units_trap,[null],0.0,0.0,0.0,0.0
+dev,router_no_weights,q016,multi_source,"[1, null]",0.5,0.5,1.0,0.613
+dev,router_no_weights,q056,temporal_update,"[null, 1]",0.5,0.5,1.0,0.613
+dev,router_no_weights,q059,exact_lookup,[1],1.0,1.0,1.0,1.0
+dev,router_no_weights,q067,relationship,[1],1.0,1.0,1.0,1.0
+dev,router,q001,numeric_fact,[7],0.0,1.0,0.143,0.333
+dev,router,q002,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,router,q003,multi_source,"[5, 6]",0.5,1.0,0.2,0.456
+dev,router,q004,exact_lookup,[3],1.0,1.0,0.333,0.5
+dev,router,q006,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,router,q007,numeric_fact,[4],1.0,1.0,0.25,0.431
+dev,router,q010,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,router,q013,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,router,q019,numeric_fact,[null],0.0,0.0,0.0,0.0
+dev,router,q024,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,router,q027,numeric_fact,[1],1.0,1.0,1.0,1.0
+dev,router,q041,numeric_fact,[4],1.0,1.0,0.25,0.431
+dev,router,q043,units_trap,[null],0.0,0.0,0.0,0.0
+dev,router,q016,multi_source,"[1, null]",0.5,0.5,1.0,0.613
+dev,router,q056,temporal_update,"[null, 1]",0.5,0.5,1.0,0.613
+dev,router,q059,exact_lookup,[2],1.0,1.0,0.5,0.631
+dev,router,q067,relationship,[1],1.0,1.0,1.0,1.0

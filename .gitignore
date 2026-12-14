@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+*.faiss
+*.pkl
+*.npz
+.env
+Technical_report.html
